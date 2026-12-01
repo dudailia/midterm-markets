@@ -1,0 +1,26 @@
+[
+ {
+  "claim_paraphrase": "Polymarket said that the outcomes it priced as most likely on election eve were right in 419 of the 426 midterm markets settled by then, or 98.4%, with 78 markets still open.",
+  "source_name": "TokenPost, reporting a Polymarket statement",
+  "url": "https://www.tokenpost.com/news/investing/49706",
+  "date": "2026-11-05",
+  "fetched_at": "2026-12-01T04:10Z",
+  "note": "Polymarket's own figure; its market set and snapshot differ from this study's."
+ },
+ {
+  "claim_paraphrase": "A summary of CoinDesk's State of Crypto review says market favorites on Polymarket and Kalshi won about 98% of settled races, citing Kalshi's tally of 479 wins in 487 races, and that Iowa's Senate race was the clearest miss.",
+  "source_name": "Crypto Briefing, summarizing CoinDesk",
+  "url": "https://cryptobriefing.com/prediction-markets-polls-2026-midterms-accuracy/",
+  "date": "2026-11-16",
+  "fetched_at": "2026-12-01T04:05Z",
+  "note": "The CoinDesk original (https://www.coindesk.com/policy/2026/11/15/did-prediction-markets-call-the-u-s-midterm-election-state-of-crypto, 2026-11-15) was fetched; the part of its text that was fetched discusses misses but does not state the 98% figure, so the figure is cited to Crypto Briefing."
+ },
+ {
+  "claim_paraphrase": "Kalshi's research team reports that, for races called by the morning after the election, the candidate favored on Kalshi won 98.2% of races at poll close, up from 93.8% three months out, and that its Brier score fell from 0.040 to 0.016.",
+  "source_name": "Kalshi Research (working paper, Kagan and Baiocchi)",
+  "url": "https://kalshi.com/research/publications/midterms-calibration-and-accuracy",
+  "date": "2026-11",
+  "fetched_at": "2026-12-01T04:05Z",
+  "note": "Kalshi's own research, cited as press context only. The page and the PDF give the month only ('Published November 2026'), so the date is month-only."
+ }
+]

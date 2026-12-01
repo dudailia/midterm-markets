@@ -98,3 +98,18 @@ Ten equal-width bins. Wilson 95% interval. Empty bins are included with `n: 0` a
 ```
 
 The eventual winner's contract price from T-30d to T-0, in 6-hour steps (unix seconds, price). Keep the file under 4 MB. If it doesn't fit, raise the step to 12 hours and record that in `meta`.
+
+## Changes (research side, 2026-11-30)
+
+The study is Polymarket only (Kalshi dropped over its data terms; H4 dropped before `prereg-v1`). Both copies of this file carry this section.
+
+- `meta.venues` has one entry, `polymarket`. `meta.counts.races_on_both` is 0.
+- `cross_venue` and `verdicts.h4` are left out of the bundle. A reader must treat both as optional.
+- `races[].venues` is `["polymarket"]` and `races[].gap_t0` is `null`.
+- Card keys in `verdicts`: `supported`, `not-supported`, `inconclusive-low-power`.
+- `races[]` lists every included race. `favorite_won_t0` and `contested_t0` are `null` for a race with no single favorite at T-0 (a tie; one race). `headline.accuracy_*.n` counts only races where they are not null.
+- `contracts[]` lists exactly the contracts used for calibration and Brier (traded in the 24 hours before T-0). Binning their `p.t0` reproduces `calibration.t0.all`.
+- `calibration.<snapshot>.contested` uses races contested at that snapshot, so only the T-0 panel can be rebuilt from `races[].contested_t0`.
+- `liquidity[].accuracy` is a contract-level directional hit rate (price above 0.5 and won, or below 0.5 and lost), descriptive only.
+- `meta.press_context[].date` is `YYYY-MM-DD`, or `YYYY-MM` when the source gives only a month.
+- Probabilities are stored unrounded (for example 0.5099999987 from 1 - p); the site formats them.

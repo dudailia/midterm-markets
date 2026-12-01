@@ -95,7 +95,7 @@ def h1_block(fav):
     if share_safe["value"] > 0.5 and hi < 0:
         verdict = "supported"
     elif share_safe["value"] > 0.5 and lo <= 0 <= hi:
-        verdict = "inconclusive"
+        verdict = "inconclusive-low-power"
     else:
         verdict = "not-supported"
     return {"share_safe": share_safe, "accuracy_all": acc_all, "accuracy_contested": acc_c,
@@ -112,7 +112,7 @@ def h2_block(p, y, sims=2000):
     elif mde is not None and mde <= 0.10:
         verdict = "supported"
     else:
-        verdict = "inconclusive"
+        verdict = "inconclusive-low-power"
     return {"n": int(len(p)), "z": z, "p_value": pval, "mde": mde, "mde_definition":
             "smallest shift d toward 0.5 (overconfidence) detected with 80% power at alpha 0.05, 2,000 simulations",
             "power_curve": powers, "mean_price": float(np.mean(p)), "win_rate": float(np.mean(y)), "verdict": verdict}
@@ -137,7 +137,7 @@ def h3_block(cs, vol_key="vol24h_usd", price_key="p"):
                          "mean_price": float(p.mean()), "win_rate": float(y.mean())})
     lo, hi = stats.bootstrap(lambda a, b: a.mean() - b.mean(), [arrays["thin"], arrays["thick"]], n_boot=N_BOOT, seed=SEED)
     d = float(arrays["thin"].mean() - arrays["thick"].mean())
-    verdict = "supported" if lo > 0 else ("not-supported" if hi < 0 else "inconclusive")
+    verdict = "supported" if lo > 0 else ("not-supported" if hi < 0 else "inconclusive-low-power")
     return {"terciles": terciles, "diff_thin_minus_thick": {"value": d, "ci": [lo, hi], "n_boot": N_BOOT, "seed": SEED},
             "verdict": verdict}
 
@@ -184,6 +184,14 @@ def by_snapshot(contracts_all, inc_ids):
             "contracts_contested": contract_metrics([c["p"][snap] for c in con], [float(c["won"]) for c in con]),
         }
     return out
+
+
+def power_note(h2):
+    if h2["mde"] is None:
+        return (f"With {h2['n']} contested contracts, the test cannot detect even a 0.30 overconfidence shift "
+                f"with 80% power, so a non-significant result says little.")
+    return (f"With {h2['n']} contested contracts, the smallest overconfidence shift the test detects with 80% power "
+            f"is {h2['mde']:.3f} (prices pulled that far toward 0.5).")
 
 
 def by_office(fav0):
@@ -244,6 +252,9 @@ def main():
                       "coverage_note": "Polymarket international exchange (on-chain, Polygon) via the public Gamma, Data and CLOB APIs. Polymarket US is a separate exchange and is not covered. Kalshi is not covered (its API terms limit use to a member's own trading)."},
             "thresholds": {"safe": SAFE, "contested": CONTESTED},
             "seeds": {"bootstrap": SEED, "groundtruth": 20261104},
+            "brier_coinflip": 0.25,
+            "series_step_hours": 6,
+            "synthetic": False,
         },
         "counts": {
             "races": len(races_built), "races_with_favorite_t0": primary["h1"]["share_safe"]["n"],
@@ -263,6 +274,7 @@ def main():
             "window_168h": rob_168,
             "price_history_series": rob_hist,
         },
+        "power_note": power_note(primary["h2"]),
         "verdicts": {"h1": primary["h1"]["verdict"], "h2": primary["h2"]["verdict"], "h3": primary["h3"]["verdict"]},
         "races": race_rows,
         "contracts": contract_rows,

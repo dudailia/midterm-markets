@@ -1,0 +1,91 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "midterm-markets-series.json (SCHEMA.md)",
+ "type": "object",
+ "required": [
+  "meta",
+  "series"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "meta": {
+   "type": "object",
+   "required": [
+    "synthetic",
+    "research_commit",
+    "step_hours"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "synthetic": {
+     "const": false
+    },
+    "research_commit": {
+     "type": "string",
+     "pattern": "^[0-9a-f]{40}$"
+    },
+    "step_hours": {
+     "enum": [
+      6,
+      12
+     ]
+    }
+   }
+  },
+  "series": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "object",
+    "required": [
+     "winner_outcome_label"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "winner_outcome_label": {
+      "type": "string"
+     },
+     "kalshi": {
+      "type": "array",
+      "items": {
+       "type": "array",
+       "prefixItems": [
+        {
+         "type": "integer"
+        },
+        {
+         "type": [
+          "number"
+         ],
+         "minimum": 0,
+         "maximum": 1
+        }
+       ],
+       "minItems": 2,
+       "maxItems": 2
+      }
+     },
+     "polymarket": {
+      "type": "array",
+      "items": {
+       "type": "array",
+       "prefixItems": [
+        {
+         "type": "integer"
+        },
+        {
+         "type": [
+          "number"
+         ],
+         "minimum": 0,
+         "maximum": 1
+        }
+       ],
+       "minItems": 2,
+       "maxItems": 2
+      }
+     }
+    }
+   }
+  }
+ }
+}
