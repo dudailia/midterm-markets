@@ -1,0 +1,89 @@
+PYTHONPATH=src uv run python -m mm.discover
+polymarket markets=4508 unmatched_slugs=764
+PYTHONPATH=src uv run python -m mm.races
+senate    races=  35 contracts=   79
+governor  races=  36 contracts=  115
+house     races= 432 contracts=  866
+excluded at listing: duplicate_event: 54
+excluded at listing: never_traded: 3392
+excluded at listing: unsettled: 2
+PYTHONPATH=src uv run python -m mm.pull_prices
+  pm5m: 250/3234 done
+  pm5m: 500/3234 done
+  pm5m: 750/3234 done
+  pm5m: 1000/3234 done
+  pm5m: 1250/3234 done
+  pm5m: 1500/3234 done
+  pm5m: 1750/3234 done
+  pm5m: 2000/3234 done
+  pm5m: 2250/3234 done
+  pm5m: 2500/3234 done
+  pm5m: 2750/3234 done
+  pm5m: 3000/3234 done
+pm5m: jobs=3234 ok=3234 failed=0
+  pm_asof: 250/4312 done
+  pm_asof: 500/4312 done
+  pm_asof: 750/4312 done
+  pm_asof: 1000/4312 done
+  pm_asof: 1250/4312 done
+  pm_asof: 1500/4312 done
+  pm_asof: 1750/4312 done
+  pm_asof: 2000/4312 done
+  pm_asof: 2250/4312 done
+  pm_asof: 2500/4312 done
+  pm_asof: 2750/4312 done
+  pm_asof: 3000/4312 done
+  pm_asof: 3250/4312 done
+  pm_asof: 3500/4312 done
+  pm_asof: 3750/4312 done
+  pm_asof: 4000/4312 done
+  pm_asof: 4250/4312 done
+pm_asof: jobs=4312 ok=4312 failed=0
+  pm3h: 250/1078 done
+  pm3h: 500/1078 done
+  pm3h: 750/1078 done
+  pm3h: 1000/1078 done
+pm3h: jobs=1078 ok=1078 failed=0
+  pmtrades: 250/1078 done
+  pmtrades: 500/1078 done
+  pmtrades: 750/1078 done
+  pmtrades: 1000/1078 done
+pmtrades: jobs=1078 ok=1078 failed=0
+PYTHONPATH=src uv run python -m mm.verify_raw
+pm_asof         files=  4312 empty=    0 rows=     4312 MB=     0.6 range=2026-10-04T22:55Z..2026-11-03T22:55Z {300: 4312}
+pm_hist_10800   files=  1078 empty=    0 rows=  1383112 MB=    91.4 range=2025-10-10T00:00Z..2026-12-01T03:21Z {10800: 1382032, 0: 1080}
+pm_hist_300     files=  3234 empty=    0 rows=  9935847 MB=   638.6 range=2026-10-02T23:00Z..2026-11-03T23:00Z {300: 9932619, 0: 3228}
+pm_trades       files=  1769 empty=    0 rows=  1016933 MB=   851.8 range=2025-10-10T05:29Z..2026-11-30T21:54Z 
+failures logged: 0
+PYTHONPATH=src uv run python -m mm.races
+senate    races=  35 contracts=   79
+governor  races=  36 contracts=  115
+house     races= 432 contracts=  866
+excluded at listing: duplicate_event: 54
+excluded at listing: never_traded: 3392
+excluded at listing: unsettled: 2
+PYTHONPATH=src uv run python -m mm.build
+contracts built=1060 included_24h=810 races=503
+  excluded build/no_trade_24h_before_t0: 250
+  excluded build/race_tie_t0: 1
+  excluded listing/duplicate_event: 54
+  excluded listing/never_traded: 3392
+  excluded listing/out_of_scope_event: 764
+  excluded listing/unsettled: 2
+PYTHONPATH=src uv run python -m mm.analyze
+verdicts {'h1': 'supported', 'h2': 'inconclusive-low-power', 'h3': 'inconclusive-low-power'}
+share_safe {'value': 0.796812749003984, 'k': 400, 'n': 502} 
+acc_all {'value': 0.950199203187251, 'k': 477, 'n': 502, 'ci': [0.9275176093754554, 0.9660429956682302]} 
+acc_contested {'value': 0.7066666666666667, 'k': 53, 'n': 75, 'ci': [0.5955955483261394, 0.7975985967809675]}
+diff {'value': -0.24353253652058438, 'ci': [-0.3346113126718479, -0.15852531901379985], 'n_boot': 10000, 'seed': 20261103, 'n_resamples_without_contested': 0}
+h2 {'n': 154, 'z': -1.4419338406606197, 'p_value': 0.14932103843088182, 'mde': 0.11, 'mde_definition': 'smallest shift d toward 0.5 (overconfidence) detected with 80% power at alpha 0.05, 2,000 simulations', 'mean_price': 0.4867502766844155, 'win_rate': 0.487012987012987, 'verdict': 'inconclusive-low-power'}
+h3 {'terciles': [{'tercile': 'thin', 'n': 52, 'vol_range_usd': [1.77, 1714.1549969941054], 'brier': 0.14285195810433254, 'directional_hit_rate': 0.7884615384615384, 'mean_price': 0.4710256395749999, 'win_rate': 0.5384615384615384}, {'tercile': 'mid', 'n': 51, 'vol_range_usd': [1746.3623000000912, 8720.726387017523], 'brier': 0.20279014321292954, 'directional_hit_rate': 0.6862745098039216, 'mean_price': 0.4671713425098039, 'win_rate': 0.39215686274509803}, {'tercile': 'thick', 'n': 51, 'vol_range_usd': [8793.633581955211, 992501.5733435231], 'brier': 0.17764622897077773, 'directional_hit_rate': 0.6666666666666666, 'mean_price': 0.5223621741862745, 'win_rate': 0.5294117647058824}], 'diff_thin_minus_thick': {'value': -0.03479427086644518, 'ci': [-0.09619661303837679, 0.026651022167084572], 'n_boot': 10000, 'seed': 20261103}, 'verdict': 'inconclusive-low-power'}
+PYTHONPATH=src uv run python -m mm.figures
+wrote results/figures/a-safe-vs-contested.png
+wrote results/figures/b-reliability-t0.png
+wrote results/figures/c-convergence.png
+SITE_DATA_DIR=~/iliaduda-site/public/data PYTHONPATH=src uv run python -m mm.site_data
+wrote ~/iliaduda-site/public/data/midterm-markets.json (0.47 MB) and series (1.21 MB); 130110 traced numbers; research_commit 56536ed9f0
+PYTHONPATH=src uv run pytest -q
+........................................................                 [100%]
+56 passed in 42.74s

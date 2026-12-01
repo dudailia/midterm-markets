@@ -2,8 +2,8 @@
  "meta": {
   "prereg_tag": "prereg-v1",
   "prereg_commit": "6865964350472b64f7509befc4a795b1b6658f52",
-  "analysis_commit": "0369e227667acacdfbfa8f020a269559d614bbb7",
-  "generated_at": "2026-12-01T04:12:06.430907Z",
+  "analysis_commit": "56536ed9f0e65c8ef8be9c702fc5312333659ea9",
+  "generated_at": "2026-12-01T04:17:47.463994Z",
   "data_pulled_at": "2026-12-01T03:24:04.335117+00:00",
   "data_pull_started_at": "2026-12-01T03:19:35.288874+00:00",
   "snapshots": {
