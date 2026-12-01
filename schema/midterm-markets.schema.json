@@ -1052,7 +1052,9 @@
      "venues",
      "contested_t0",
      "favorite_won_t0",
-     "gap_t0"
+     "gap_t0",
+     "favorite_p_t0",
+     "winner_p"
     ],
     "properties": {
      "race_id": {
@@ -1107,6 +1109,58 @@
        "number",
        "null"
       ]
+     },
+     "favorite_p_t0": {
+      "type": [
+       "number",
+       "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+     },
+     "winner_p": {
+      "type": "object",
+      "required": [
+       "t30",
+       "t7",
+       "t1",
+       "t0"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "t30": {
+        "type": [
+         "number",
+         "null"
+        ],
+        "minimum": 0,
+        "maximum": 1
+       },
+       "t7": {
+        "type": [
+         "number",
+         "null"
+        ],
+        "minimum": 0,
+        "maximum": 1
+       },
+       "t1": {
+        "type": [
+         "number",
+         "null"
+        ],
+        "minimum": 0,
+        "maximum": 1
+       },
+       "t0": {
+        "type": [
+         "number",
+         "null"
+        ],
+        "minimum": 0,
+        "maximum": 1
+       }
+      }
      }
     }
    }

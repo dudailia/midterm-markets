@@ -113,3 +113,4 @@ The study is Polymarket only (Kalshi dropped over its data terms; H4 dropped bef
 - `liquidity[].accuracy` is a contract-level directional hit rate (price above 0.5 and won, or below 0.5 and lost), descriptive only.
 - `meta.press_context[].date` is `YYYY-MM-DD`, or `YYYY-MM` when the source gives only a month.
 - Probabilities are stored unrounded (for example 0.5099999987 from 1 - p); the site formats them.
+- Added at the site's request (2026-11-30): `races[].favorite_p_t0`, the T-0 favorite's price (last trade at or before T-0, over every traded contract in the race; `null` for the tie), and `races[].winner_p: {t30, t7, t1, t0}`, the eventual winner's last-trade price at each snapshot (`null` where it had not traded yet). `favorite_p_t0 >= 0.90` reproduces `headline.share_safe`; `< 0.85` is contested.

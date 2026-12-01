@@ -2,8 +2,8 @@
  "meta": {
   "prereg_tag": "prereg-v1",
   "prereg_commit": "6865964350472b64f7509befc4a795b1b6658f52",
-  "analysis_commit": "0d3f93efcd38e2e5c877d43233d139d05b7eaca3",
-  "generated_at": "2026-12-01T03:58:10.850067Z",
+  "analysis_commit": "3e08fbf386d73f70f53091e1a6c51e64d2445f3e",
+  "generated_at": "2026-12-01T04:05:11.543885Z",
   "data_pulled_at": "2026-12-01T03:24:04.335117+00:00",
   "data_pull_started_at": "2026-12-01T03:19:35.288874+00:00",
   "snapshots": {
@@ -2834,7 +2834,14 @@
    "band_t0": "between",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.875,
+   "winner_p": {
+    "t30": 0.744,
+    "t7": 0.879,
+    "t1": 0.883,
+    "t0": 0.875
+   }
   },
   {
    "race_id": "2026-governor-al",
@@ -2850,7 +2857,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.915,
+   "winner_p": {
+    "t30": 0.927072925,
+    "t7": 0.9609999981,
+    "t1": 0.938,
+    "t0": 0.915
+   }
   },
   {
    "race_id": "2026-governor-ar",
@@ -2866,7 +2880,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.977,
+   "winner_p": {
+    "t30": 0.976,
+    "t7": 0.964,
+    "t1": 0.981,
+    "t0": 0.977
+   }
   },
   {
    "race_id": "2026-governor-az",
@@ -2882,7 +2903,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9399999993,
+   "winner_p": {
+    "t30": 0.91,
+    "t7": 0.92,
+    "t1": 0.94,
+    "t0": 0.9399999993
+   }
   },
   {
    "race_id": "2026-governor-ca",
@@ -2898,7 +2926,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9809999989,
+   "winner_p": {
+    "t30": 0.958,
+    "t7": 0.9689999944,
+    "t1": 0.982,
+    "t0": 0.9809999989
+   }
   },
   {
    "race_id": "2026-governor-co",
@@ -2914,7 +2949,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.975,
+   "winner_p": {
+    "t30": 0.97,
+    "t7": 0.962,
+    "t1": 0.977,
+    "t0": 0.975
+   }
   },
   {
    "race_id": "2026-governor-ct",
@@ -2930,7 +2972,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.981,
+   "winner_p": {
+    "t30": 0.971,
+    "t7": 0.972,
+    "t1": 0.98,
+    "t0": 0.981
+   }
   },
   {
    "race_id": "2026-governor-fl",
@@ -2946,7 +2995,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.72,
+   "winner_p": {
+    "t30": 0.7799999978,
+    "t7": 0.8,
+    "t1": 0.6599999979,
+    "t0": 0.72
+   }
   },
   {
    "race_id": "2026-governor-ga",
@@ -2962,7 +3018,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.73,
+   "winner_p": {
+    "t30": 0.44999999999999996,
+    "t7": 0.62,
+    "t1": 0.7,
+    "t0": 0.73
+   }
   },
   {
    "race_id": "2026-governor-hi",
@@ -2978,7 +3041,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.984,
+   "winner_p": {
+    "t30": 0.979,
+    "t7": 0.987,
+    "t1": 0.98,
+    "t0": 0.984
+   }
   },
   {
    "race_id": "2026-governor-ia",
@@ -2994,7 +3064,14 @@
    "band_t0": "between",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.89,
+   "winner_p": {
+    "t30": 0.89,
+    "t7": 0.84,
+    "t1": 0.88,
+    "t0": 0.89
+   }
   },
   {
    "race_id": "2026-governor-id",
@@ -3010,7 +3087,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9819999863,
+   "winner_p": {
+    "t30": 0.9879838862,
+    "t7": 0.971,
+    "t1": 0.992,
+    "t0": 0.9819999863
+   }
   },
   {
    "race_id": "2026-governor-il",
@@ -3026,7 +3110,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.983,
+   "winner_p": {
+    "t30": 0.982,
+    "t7": 0.975,
+    "t1": 0.994,
+    "t0": 0.983
+   }
   },
   {
    "race_id": "2026-governor-ks",
@@ -3042,7 +3133,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": false,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.64,
+   "winner_p": {
+    "t30": 0.25,
+    "t7": 0.28,
+    "t1": 0.30000000000000004,
+    "t0": 0.3599999971
+   }
   },
   {
    "race_id": "2026-governor-ma",
@@ -3058,7 +3156,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.981,
+   "winner_p": {
+    "t30": 0.964,
+    "t7": 0.958,
+    "t1": 0.986,
+    "t0": 0.981
+   }
   },
   {
    "race_id": "2026-governor-md",
@@ -3074,7 +3179,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.99,
+   "winner_p": {
+    "t30": 0.963,
+    "t7": 0.98,
+    "t1": 0.995,
+    "t0": 0.99
+   }
   },
   {
    "race_id": "2026-governor-me",
@@ -3090,7 +3202,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.974,
+   "winner_p": {
+    "t30": 0.948,
+    "t7": 0.9585513818,
+    "t1": 0.9641232856999999,
+    "t0": 0.974
+   }
   },
   {
    "race_id": "2026-governor-mi",
@@ -3106,7 +3225,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.943,
+   "winner_p": {
+    "t30": 0.9400000004,
+    "t7": 0.931,
+    "t1": 0.956,
+    "t0": 0.943
+   }
   },
   {
    "race_id": "2026-governor-mn",
@@ -3122,7 +3248,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.979,
+   "winner_p": {
+    "t30": 0.9599999969,
+    "t7": 0.95,
+    "t1": 0.978,
+    "t0": 0.979
+   }
   },
   {
    "race_id": "2026-governor-ne",
@@ -3138,7 +3271,14 @@
    "band_t0": "between",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.89,
+   "winner_p": {
+    "t30": 0.9,
+    "t7": 0.81,
+    "t1": 0.91,
+    "t0": 0.89
+   }
   },
   {
    "race_id": "2026-governor-nh",
@@ -3154,7 +3294,14 @@
    "band_t0": "between",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.86,
+   "winner_p": {
+    "t30": 0.979,
+    "t7": 0.928,
+    "t1": 0.864852,
+    "t0": 0.86
+   }
   },
   {
    "race_id": "2026-governor-nm",
@@ -3170,7 +3317,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.963999991,
+   "winner_p": {
+    "t30": 0.97,
+    "t7": 0.942,
+    "t1": 0.9569999993,
+    "t0": 0.963999991
+   }
   },
   {
    "race_id": "2026-governor-nv",
@@ -3186,7 +3340,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.82,
+   "winner_p": {
+    "t30": 0.52,
+    "t7": 0.79,
+    "t1": 0.75,
+    "t0": 0.82
+   }
   },
   {
    "race_id": "2026-governor-ny",
@@ -3202,7 +3363,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9718056388,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.9520000002,
+    "t1": 0.97,
+    "t0": 0.9718056388
+   }
   },
   {
    "race_id": "2026-governor-oh",
@@ -3218,7 +3386,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.81,
+   "winner_p": {
+    "t30": 0.66,
+    "t7": 0.8,
+    "t1": 0.83,
+    "t0": 0.81
+   }
   },
   {
    "race_id": "2026-governor-ok",
@@ -3234,7 +3409,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.91,
+   "winner_p": {
+    "t30": 0.9299999961,
+    "t7": 0.88,
+    "t1": 0.92,
+    "t0": 0.91
+   }
   },
   {
    "race_id": "2026-governor-or",
@@ -3250,7 +3432,14 @@
    "band_t0": "between",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.86,
+   "winner_p": {
+    "t30": 0.77,
+    "t7": 0.8099999754,
+    "t1": 0.8399999993,
+    "t0": 0.86
+   }
   },
   {
    "race_id": "2026-governor-pa",
@@ -3266,7 +3455,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.985,
+   "winner_p": {
+    "t30": 0.967,
+    "t7": 0.986,
+    "t1": 0.982,
+    "t0": 0.985
+   }
   },
   {
    "race_id": "2026-governor-ri",
@@ -3282,7 +3478,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.981,
+   "winner_p": {
+    "t30": 0.957,
+    "t7": 0.9410000000000001,
+    "t1": 0.9804711793,
+    "t0": 0.981
+   }
   },
   {
    "race_id": "2026-governor-sc",
@@ -3298,7 +3501,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9410000000000001,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.94,
+    "t1": 0.97,
+    "t0": 0.9410000000000001
+   }
   },
   {
    "race_id": "2026-governor-sd",
@@ -3314,7 +3524,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9819999863,
+   "winner_p": {
+    "t30": 0.968,
+    "t7": 0.9633412969,
+    "t1": 0.993,
+    "t0": 0.9819999863
+   }
   },
   {
    "race_id": "2026-governor-tn",
@@ -3330,7 +3547,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.937,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.9339999999999999,
+    "t1": 0.945,
+    "t0": 0.937
+   }
   },
   {
    "race_id": "2026-governor-tx",
@@ -3346,7 +3570,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": false,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.6589999988,
+   "winner_p": {
+    "t30": 0.26,
+    "t7": 0.3499999825,
+    "t1": 0.3899999945,
+    "t0": 0.35
+   }
   },
   {
    "race_id": "2026-governor-vt",
@@ -3362,7 +3593,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.6700000011,
+   "winner_p": {
+    "t30": 0.7799999891,
+    "t7": 0.77,
+    "t1": 0.71,
+    "t0": 0.6700000011
+   }
   },
   {
    "race_id": "2026-governor-wi",
@@ -3378,7 +3616,14 @@
    "band_t0": "between",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.87,
+   "winner_p": {
+    "t30": 0.83,
+    "t7": 0.8099999997,
+    "t1": 0.86,
+    "t0": 0.87
+   }
   },
   {
    "race_id": "2026-governor-wy",
@@ -3394,7 +3639,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.987,
+   "winner_p": {
+    "t30": 0.974,
+    "t7": 0.975,
+    "t1": 0.995,
+    "t0": 0.987
+   }
   },
   {
    "race_id": "2026-house-ak-al",
@@ -3410,7 +3662,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.8,
+   "winner_p": {
+    "t30": 0.85,
+    "t7": 0.77,
+    "t1": 0.8,
+    "t0": 0.8
+   }
   },
   {
    "race_id": "2026-house-al-01",
@@ -3426,7 +3685,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.982,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.959,
+    "t1": 0.99,
+    "t0": 0.982
+   }
   },
   {
    "race_id": "2026-house-al-02",
@@ -3442,7 +3708,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.53,
+   "winner_p": {
+    "t30": 0.27,
+    "t7": 0.35,
+    "t1": 0.48,
+    "t0": 0.53
+   }
   },
   {
    "race_id": "2026-house-al-03",
@@ -3458,7 +3731,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9874444444,
+   "winner_p": {
+    "t30": 0.9767194536,
+    "t7": 0.965,
+    "t1": 0.989,
+    "t0": 0.9874444444
+   }
   },
   {
    "race_id": "2026-house-al-04",
@@ -3474,7 +3754,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.991,
+   "winner_p": {
+    "t30": 0.966,
+    "t7": 0.98,
+    "t1": 0.972,
+    "t0": 0.991
+   }
   },
   {
    "race_id": "2026-house-al-05",
@@ -3490,7 +3777,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.976,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.9410000000000001,
+    "t1": 0.9746117649,
+    "t0": 0.976
+   }
   },
   {
    "race_id": "2026-house-al-06",
@@ -3506,7 +3800,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9794117649,
+   "winner_p": {
+    "t30": 0.942,
+    "t7": 0.95,
+    "t1": 0.9794117649,
+    "t0": 0.9794117649
+   }
   },
   {
    "race_id": "2026-house-al-07",
@@ -3522,7 +3823,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.982,
+   "winner_p": {
+    "t30": 0.979,
+    "t7": 0.966,
+    "t1": 0.98,
+    "t0": 0.982
+   }
   },
   {
    "race_id": "2026-house-ar-01",
@@ -3538,7 +3846,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.984,
+   "winner_p": {
+    "t30": 0.962,
+    "t7": 0.947,
+    "t1": 0.985,
+    "t0": 0.984
+   }
   },
   {
    "race_id": "2026-house-ar-02",
@@ -3554,7 +3869,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.73,
+   "winner_p": {
+    "t30": 0.82,
+    "t7": 0.81,
+    "t1": 0.77,
+    "t0": 0.73
+   }
   },
   {
    "race_id": "2026-house-ar-03",
@@ -3570,7 +3892,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9880000001,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.948,
+    "t1": 0.988,
+    "t0": 0.9880000001
+   }
   },
   {
    "race_id": "2026-house-ar-04",
@@ -3586,7 +3915,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.986,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.9731588502,
+    "t1": 0.979,
+    "t0": 0.986
+   }
   },
   {
    "race_id": "2026-house-az-01",
@@ -3602,7 +3938,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.8,
+   "winner_p": {
+    "t30": 0.81,
+    "t7": 0.8,
+    "t1": 0.78,
+    "t0": 0.8
+   }
   },
   {
    "race_id": "2026-house-az-02",
@@ -3618,7 +3961,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.53,
+   "winner_p": {
+    "t30": 0.6799999999999999,
+    "t7": 0.69,
+    "t1": 0.58,
+    "t0": 0.53
+   }
   },
   {
    "race_id": "2026-house-az-03",
@@ -3634,7 +3984,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9949999759,
+   "winner_p": {
+    "t30": 0.983,
+    "t7": 0.9810000001,
+    "t1": 0.9949999759,
+    "t0": 0.9949999759
+   }
   },
   {
    "race_id": "2026-house-az-04",
@@ -3650,7 +4007,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9706606607,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.95,
+    "t1": 0.97,
+    "t0": 0.9706606607
+   }
   },
   {
    "race_id": "2026-house-az-05",
@@ -3666,7 +4030,14 @@
    "band_t0": "between",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.89,
+   "winner_p": {
+    "t30": 0.9,
+    "t7": 0.900990098,
+    "t1": 0.89,
+    "t0": 0.89
+   }
   },
   {
    "race_id": "2026-house-az-06",
@@ -3682,7 +4053,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.92,
+   "winner_p": {
+    "t30": 0.8399999933,
+    "t7": 0.88,
+    "t1": 0.88,
+    "t0": 0.92
+   }
   },
   {
    "race_id": "2026-house-az-07",
@@ -3698,7 +4076,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.978,
+   "winner_p": {
+    "t30": 0.97,
+    "t7": 0.979,
+    "t1": 0.978,
+    "t0": 0.978
+   }
   },
   {
    "race_id": "2026-house-az-08",
@@ -3714,7 +4099,14 @@
    "band_t0": "between",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.88,
+   "winner_p": {
+    "t30": 0.85,
+    "t7": 0.89,
+    "t1": 0.8759550562,
+    "t0": 0.88
+   }
   },
   {
    "race_id": "2026-house-az-09",
@@ -3730,7 +4122,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.987,
+   "winner_p": {
+    "t30": 0.94,
+    "t7": 0.971,
+    "t1": 0.988,
+    "t0": 0.987
+   }
   },
   {
    "race_id": "2026-house-ca-01",
@@ -3746,7 +4145,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.976,
+   "winner_p": {
+    "t30": 0.9410000000000001,
+    "t7": 0.954,
+    "t1": 0.969,
+    "t0": 0.976
+   }
   },
   {
    "race_id": "2026-house-ca-02",
@@ -3762,7 +4168,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.987,
+   "winner_p": {
+    "t30": 0.968,
+    "t7": 0.975,
+    "t1": 0.98176599,
+    "t0": 0.987
+   }
   },
   {
    "race_id": "2026-house-ca-03",
@@ -3778,7 +4191,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.963,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.95,
+    "t1": 0.967,
+    "t0": 0.963
+   }
   },
   {
    "race_id": "2026-house-ca-04",
@@ -3794,7 +4214,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9911631302,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.9934885664,
+    "t1": 0.999,
+    "t0": 0.9911631302
+   }
   },
   {
    "race_id": "2026-house-ca-05",
@@ -3810,7 +4237,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.95,
+   "winner_p": {
+    "t30": 0.91,
+    "t7": 0.94,
+    "t1": 0.9299999999999999,
+    "t0": 0.95
+   }
   },
   {
    "race_id": "2026-house-ca-06",
@@ -3826,7 +4260,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.905,
+   "winner_p": {
+    "t30": 0.9450000008,
+    "t7": 0.968,
+    "t1": 0.952,
+    "t0": 0.905
+   }
   },
   {
    "race_id": "2026-house-ca-07",
@@ -3842,7 +4283,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.78,
+   "winner_p": {
+    "t30": 0.57,
+    "t7": 0.64,
+    "t1": 0.78,
+    "t0": 0.78
+   }
   },
   {
    "race_id": "2026-house-ca-08",
@@ -3858,7 +4306,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.962,
+   "winner_p": {
+    "t30": 0.964,
+    "t7": 0.964,
+    "t1": 0.962,
+    "t0": 0.962
+   }
   },
   {
    "race_id": "2026-house-ca-09",
@@ -3874,7 +4329,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9897243877,
+   "winner_p": {
+    "t30": 0.971,
+    "t7": 0.989,
+    "t1": 0.9897243877,
+    "t0": 0.9897243877
+   }
   },
   {
    "race_id": "2026-house-ca-10",
@@ -3890,7 +4352,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.985,
+   "winner_p": {
+    "t30": 0.946,
+    "t7": 0.9700000003,
+    "t1": 0.985,
+    "t0": 0.985
+   }
   },
   {
    "race_id": "2026-house-ca-11",
@@ -3906,7 +4375,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.81,
+   "winner_p": {
+    "t30": 0.76,
+    "t7": 0.77,
+    "t1": 0.77,
+    "t0": 0.81
+   }
   },
   {
    "race_id": "2026-house-ca-12",
@@ -3922,7 +4398,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.988,
+   "winner_p": {
+    "t30": 0.9788285714,
+    "t7": 0.977849411,
+    "t1": 0.988,
+    "t0": 0.988
+   }
   },
   {
    "race_id": "2026-house-ca-13",
@@ -3938,7 +4421,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.943,
+   "winner_p": {
+    "t30": 0.975,
+    "t7": 0.954,
+    "t1": 0.931,
+    "t0": 0.943
+   }
   },
   {
    "race_id": "2026-house-ca-14",
@@ -3954,7 +4444,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.998,
+   "winner_p": {
+    "t30": 0.97,
+    "t7": 0.998,
+    "t1": 0.998,
+    "t0": 0.998
+   }
   },
   {
    "race_id": "2026-house-ca-15",
@@ -3970,7 +4467,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.998,
+   "winner_p": {
+    "t30": 0.9770229602,
+    "t7": 0.9599999787,
+    "t1": 0.979,
+    "t0": 0.998
+   }
   },
   {
    "race_id": "2026-house-ca-16",
@@ -3986,7 +4490,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.987,
+   "winner_p": {
+    "t30": 0.974,
+    "t7": 0.9769899536,
+    "t1": 0.981,
+    "t0": 0.987
+   }
   },
   {
    "race_id": "2026-house-ca-17",
@@ -4002,7 +4513,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.983,
+   "winner_p": {
+    "t30": 0.975,
+    "t7": 0.964,
+    "t1": 0.983,
+    "t0": 0.983
+   }
   },
   {
    "race_id": "2026-house-ca-18",
@@ -4018,7 +4536,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.992,
+   "winner_p": {
+    "t30": 0.974,
+    "t7": 0.974,
+    "t1": 0.992,
+    "t0": 0.992
+   }
   },
   {
    "race_id": "2026-house-ca-19",
@@ -4034,7 +4559,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.985,
+   "winner_p": {
+    "t30": 0.974,
+    "t7": 0.974,
+    "t1": 0.991,
+    "t0": 0.985
+   }
   },
   {
    "race_id": "2026-house-ca-20",
@@ -4050,7 +4582,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.977,
+   "winner_p": {
+    "t30": 0.97,
+    "t7": 0.9686141509,
+    "t1": 0.9824224751,
+    "t0": 0.977
+   }
   },
   {
    "race_id": "2026-house-ca-21",
@@ -4066,7 +4605,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.986,
+   "winner_p": {
+    "t30": 0.942,
+    "t7": 0.963,
+    "t1": 0.957,
+    "t0": 0.986
+   }
   },
   {
    "race_id": "2026-house-ca-22",
@@ -4082,7 +4628,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.93,
+   "winner_p": {
+    "t30": 0.92,
+    "t7": 0.9,
+    "t1": 0.9299999999999999,
+    "t0": 0.93
+   }
   },
   {
    "race_id": "2026-house-ca-23",
@@ -4098,7 +4651,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.962,
+   "winner_p": {
+    "t30": 0.9460000005,
+    "t7": 0.97,
+    "t1": 0.97,
+    "t0": 0.962
+   }
   },
   {
    "race_id": "2026-house-ca-24",
@@ -4114,7 +4674,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9889999997,
+   "winner_p": {
+    "t30": 0.969,
+    "t7": 0.9745986591,
+    "t1": 0.996,
+    "t0": 0.9889999997
+   }
   },
   {
    "race_id": "2026-house-ca-25",
@@ -4130,7 +4697,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.98,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.938,
+    "t1": 0.98,
+    "t0": 0.98
+   }
   },
   {
    "race_id": "2026-house-ca-26",
@@ -4146,7 +4720,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.973,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.954,
+    "t1": 0.9429999983,
+    "t0": 0.973
+   }
   },
   {
    "race_id": "2026-house-ca-27",
@@ -4162,7 +4743,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.973,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.948,
+    "t1": 0.973,
+    "t0": 0.973
+   }
   },
   {
    "race_id": "2026-house-ca-28",
@@ -4178,7 +4766,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9863038421,
+   "winner_p": {
+    "t30": 0.976,
+    "t7": 0.9769999615,
+    "t1": 0.9799999647,
+    "t0": 0.9863038421
+   }
   },
   {
    "race_id": "2026-house-ca-29",
@@ -4194,7 +4789,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9820676297,
+   "winner_p": {
+    "t30": 0.953,
+    "t7": 0.953,
+    "t1": 0.969,
+    "t0": 0.9820676297
+   }
   },
   {
    "race_id": "2026-house-ca-30",
@@ -4210,7 +4812,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.982,
+   "winner_p": {
+    "t30": 0.968,
+    "t7": 0.971,
+    "t1": 0.982,
+    "t0": 0.982
+   }
   },
   {
    "race_id": "2026-house-ca-31",
@@ -4226,7 +4835,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.974,
+   "winner_p": {
+    "t30": 0.943,
+    "t7": 0.967,
+    "t1": 0.974,
+    "t0": 0.974
+   }
   },
   {
    "race_id": "2026-house-ca-32",
@@ -4242,7 +4858,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.998,
+   "winner_p": {
+    "t30": 0.968,
+    "t7": 0.971,
+    "t1": 0.996,
+    "t0": 0.998
+   }
   },
   {
    "race_id": "2026-house-ca-33",
@@ -4258,7 +4881,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.978,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.958,
+    "t1": 0.978,
+    "t0": 0.978
+   }
   },
   {
    "race_id": "2026-house-ca-34",
@@ -4274,7 +4904,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9959800859,
+   "winner_p": {
+    "t30": 0.9959800859,
+    "t7": 0.9959800859,
+    "t1": 0.9959800859,
+    "t0": 0.9959800859
+   }
   },
   {
    "race_id": "2026-house-ca-35",
@@ -4290,7 +4927,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.977,
+   "winner_p": {
+    "t30": 0.967,
+    "t7": 0.9728053664,
+    "t1": 0.977,
+    "t0": 0.977
+   }
   },
   {
    "race_id": "2026-house-ca-36",
@@ -4306,7 +4950,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9889999901,
+   "winner_p": {
+    "t30": 0.97,
+    "t7": 0.97,
+    "t1": 0.98325,
+    "t0": 0.9889999901
+   }
   },
   {
    "race_id": "2026-house-ca-37",
@@ -4322,7 +4973,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9640000002,
+   "winner_p": {
+    "t30": 0.983,
+    "t7": 0.9629535919,
+    "t1": 0.9640000002,
+    "t0": 0.9640000002
+   }
   },
   {
    "race_id": "2026-house-ca-38",
@@ -4338,7 +4996,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.987,
+   "winner_p": {
+    "t30": 0.9728984355,
+    "t7": 0.976,
+    "t1": 0.983,
+    "t0": 0.987
+   }
   },
   {
    "race_id": "2026-house-ca-39",
@@ -4354,7 +5019,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9769999893,
+   "winner_p": {
+    "t30": 0.951,
+    "t7": 0.9759999977,
+    "t1": 0.977,
+    "t0": 0.9769999893
+   }
   },
   {
    "race_id": "2026-house-ca-40",
@@ -4370,7 +5042,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": false,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.5299999961,
+   "winner_p": {
+    "t30": 0.5700000000000001,
+    "t7": 0.4800000594,
+    "t1": 0.39,
+    "t0": 0.46
+   }
   },
   {
    "race_id": "2026-house-ca-41",
@@ -4386,7 +5065,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.983,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.953,
+    "t1": 0.983,
+    "t0": 0.983
+   }
   },
   {
    "race_id": "2026-house-ca-42",
@@ -4402,7 +5088,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.966,
+   "winner_p": {
+    "t30": 0.955,
+    "t7": 0.969,
+    "t1": 0.966,
+    "t0": 0.966
+   }
   },
   {
    "race_id": "2026-house-ca-43",
@@ -4418,7 +5111,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.99,
+   "winner_p": {
+    "t30": 0.964,
+    "t7": 0.968,
+    "t1": 0.979,
+    "t0": 0.99
+   }
   },
   {
    "race_id": "2026-house-ca-44",
@@ -4434,7 +5134,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9839999996,
+   "winner_p": {
+    "t30": 0.949,
+    "t7": 0.963,
+    "t1": 0.98,
+    "t0": 0.9839999996
+   }
   },
   {
    "race_id": "2026-house-ca-45",
@@ -4450,7 +5157,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.95,
+   "winner_p": {
+    "t30": 0.94,
+    "t7": 0.9400000024,
+    "t1": 0.94,
+    "t0": 0.95
+   }
   },
   {
    "race_id": "2026-house-ca-46",
@@ -4466,7 +5180,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.979,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.969,
+    "t1": 0.979,
+    "t0": 0.979
+   }
   },
   {
    "race_id": "2026-house-ca-47",
@@ -4482,7 +5203,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.976,
+   "winner_p": {
+    "t30": 0.94,
+    "t7": 0.962,
+    "t1": 0.976,
+    "t0": 0.976
+   }
   },
   {
    "race_id": "2026-house-ca-48",
@@ -4498,7 +5226,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.96,
+   "winner_p": {
+    "t30": 0.9,
+    "t7": 0.9299999999999999,
+    "t1": 0.96,
+    "t0": 0.96
+   }
   },
   {
    "race_id": "2026-house-ca-49",
@@ -4514,7 +5249,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.981,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.967,
+    "t1": 0.978,
+    "t0": 0.981
+   }
   },
   {
    "race_id": "2026-house-ca-50",
@@ -4530,7 +5272,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9730171532,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.9590000002,
+    "t1": 0.97,
+    "t0": 0.9730171532
+   }
   },
   {
    "race_id": "2026-house-ca-51",
@@ -4546,7 +5295,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9819999145,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.953,
+    "t1": 0.98,
+    "t0": 0.9819999145
+   }
   },
   {
    "race_id": "2026-house-ca-52",
@@ -4562,7 +5318,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.987,
+   "winner_p": {
+    "t30": 0.958,
+    "t7": 0.9769999994,
+    "t1": 0.987,
+    "t0": 0.987
+   }
   },
   {
    "race_id": "2026-house-co-01",
@@ -4578,7 +5341,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.994,
+   "winner_p": {
+    "t30": 0.972,
+    "t7": 0.962,
+    "t1": 0.9929999996,
+    "t0": 0.994
+   }
   },
   {
    "race_id": "2026-house-co-02",
@@ -4594,7 +5364,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.988,
+   "winner_p": {
+    "t30": 0.971,
+    "t7": 0.986,
+    "t1": 0.988,
+    "t0": 0.988
+   }
   },
   {
    "race_id": "2026-house-co-03",
@@ -4610,7 +5387,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.54,
+   "winner_p": {
+    "t30": 0.74,
+    "t7": 0.67,
+    "t1": 0.61,
+    "t0": 0.54
+   }
   },
   {
    "race_id": "2026-house-co-04",
@@ -4626,7 +5410,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": false,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.6699999956,
+   "winner_p": {
+    "t30": 0.30000000000000004,
+    "t7": 0.32999999999999996,
+    "t1": 0.35,
+    "t0": 0.31000000000000005
+   }
   },
   {
    "race_id": "2026-house-co-05",
@@ -4642,7 +5433,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": false,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.5299999889,
+   "winner_p": {
+    "t30": 0.25,
+    "t7": 0.39,
+    "t1": 0.4399999904,
+    "t0": 0.47
+   }
   },
   {
    "race_id": "2026-house-co-06",
@@ -4658,7 +5456,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.98,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.968,
+    "t1": 0.989,
+    "t0": 0.98
+   }
   },
   {
    "race_id": "2026-house-co-07",
@@ -4674,7 +5479,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.98,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.95,
+    "t1": 0.98,
+    "t0": 0.98
+   }
   },
   {
    "race_id": "2026-house-co-08",
@@ -4690,7 +5502,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.93,
+   "winner_p": {
+    "t30": 0.85,
+    "t7": 0.86,
+    "t1": 0.88,
+    "t0": 0.93
+   }
   },
   {
    "race_id": "2026-house-ct-01",
@@ -4706,7 +5525,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.989,
+   "winner_p": {
+    "t30": 0.955,
+    "t7": 0.98,
+    "t1": 0.989,
+    "t0": 0.989
+   }
   },
   {
    "race_id": "2026-house-ct-02",
@@ -4722,7 +5548,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.967,
+   "winner_p": {
+    "t30": 0.972,
+    "t7": 0.972,
+    "t1": 0.967,
+    "t0": 0.967
+   }
   },
   {
    "race_id": "2026-house-ct-03",
@@ -4738,7 +5571,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.957,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.973,
+    "t1": 0.957,
+    "t0": 0.957
+   }
   },
   {
    "race_id": "2026-house-ct-04",
@@ -4754,7 +5594,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9889999727,
+   "winner_p": {
+    "t30": 0.9636233405,
+    "t7": 0.971,
+    "t1": 0.958,
+    "t0": 0.9889999727
+   }
   },
   {
    "race_id": "2026-house-ct-05",
@@ -4770,7 +5617,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9737618841,
+   "winner_p": {
+    "t30": 0.938,
+    "t7": 0.967,
+    "t1": 0.972,
+    "t0": 0.9737618841
+   }
   },
   {
    "race_id": "2026-house-de-al",
@@ -4786,7 +5640,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.99,
+   "winner_p": {
+    "t30": 0.991,
+    "t7": 0.967,
+    "t1": 0.977,
+    "t0": 0.99
+   }
   },
   {
    "race_id": "2026-house-fl-01",
@@ -4802,7 +5663,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9849999995,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.973999998,
+    "t1": 0.97,
+    "t0": 0.9849999995
+   }
   },
   {
    "race_id": "2026-house-fl-02",
@@ -4818,7 +5686,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9,
+   "winner_p": {
+    "t30": 0.890000004,
+    "t7": 0.92,
+    "t1": 0.9,
+    "t0": 0.9
+   }
   },
   {
    "race_id": "2026-house-fl-03",
@@ -4834,7 +5709,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.96,
+   "winner_p": {
+    "t30": 0.94,
+    "t7": 0.95,
+    "t1": 0.96,
+    "t0": 0.96
+   }
   },
   {
    "race_id": "2026-house-fl-04",
@@ -4850,7 +5732,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.79,
+   "winner_p": {
+    "t30": 0.86,
+    "t7": 0.82,
+    "t1": 0.83,
+    "t0": 0.79
+   }
   },
   {
    "race_id": "2026-house-fl-05",
@@ -4866,7 +5755,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.95,
+   "winner_p": {
+    "t30": 0.9,
+    "t7": 0.94,
+    "t1": 0.94,
+    "t0": 0.95
+   }
   },
   {
    "race_id": "2026-house-fl-06",
@@ -4882,7 +5778,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9839999996,
+   "winner_p": {
+    "t30": 0.94,
+    "t7": 0.9699999996,
+    "t1": 0.971,
+    "t0": 0.9839999996
+   }
   },
   {
    "race_id": "2026-house-fl-07",
@@ -4898,7 +5801,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.61,
+   "winner_p": {
+    "t30": 0.67,
+    "t7": 0.74,
+    "t1": 0.63,
+    "t0": 0.61
+   }
   },
   {
    "race_id": "2026-house-fl-08",
@@ -4914,7 +5824,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9310543735,
+   "winner_p": {
+    "t30": 0.9500566667,
+    "t7": 0.94,
+    "t1": 0.9280000006,
+    "t0": 0.9310543735
+   }
   },
   {
    "race_id": "2026-house-fl-09",
@@ -4930,7 +5847,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": false,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.63,
+   "winner_p": {
+    "t30": 0.29,
+    "t7": 0.31,
+    "t1": 0.37,
+    "t0": 0.37
+   }
   },
   {
    "race_id": "2026-house-fl-10",
@@ -4946,7 +5870,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.981,
+   "winner_p": {
+    "t30": 0.97,
+    "t7": 0.968,
+    "t1": 0.996,
+    "t0": 0.981
+   }
   },
   {
    "race_id": "2026-house-fl-11",
@@ -4962,7 +5893,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.83,
+   "winner_p": {
+    "t30": 0.87,
+    "t7": 0.87,
+    "t1": 0.89,
+    "t0": 0.83
+   }
   },
   {
    "race_id": "2026-house-fl-12",
@@ -4978,7 +5916,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.8,
+   "winner_p": {
+    "t30": 0.85,
+    "t7": 0.83,
+    "t1": 0.87,
+    "t0": 0.8
+   }
   },
   {
    "race_id": "2026-house-fl-13",
@@ -4994,7 +5939,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.74,
+   "winner_p": {
+    "t30": 0.75,
+    "t7": 0.71,
+    "t1": 0.64,
+    "t0": 0.74
+   }
   },
   {
    "race_id": "2026-house-fl-14",
@@ -5010,7 +5962,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.75,
+   "winner_p": {
+    "t30": 0.6599999999999999,
+    "t7": 0.65,
+    "t1": 0.77,
+    "t0": 0.75
+   }
   },
   {
    "race_id": "2026-house-fl-15",
@@ -5026,7 +5985,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.945,
+   "winner_p": {
+    "t30": 0.925,
+    "t7": 0.9649999995,
+    "t1": 0.9327578628,
+    "t0": 0.945
+   }
   },
   {
    "race_id": "2026-house-fl-16",
@@ -5042,7 +6008,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.74,
+   "winner_p": {
+    "t30": 0.82,
+    "t7": 0.7734717066,
+    "t1": 0.69,
+    "t0": 0.74
+   }
   },
   {
    "race_id": "2026-house-fl-17",
@@ -5058,7 +6031,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9727733333,
+   "winner_p": {
+    "t30": 0.945,
+    "t7": 0.95,
+    "t1": 0.95,
+    "t0": 0.9727733333
+   }
   },
   {
    "race_id": "2026-house-fl-18",
@@ -5074,7 +6054,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9299999999999999,
+   "winner_p": {
+    "t30": 0.92,
+    "t7": 0.92,
+    "t1": 0.93,
+    "t0": 0.9299999999999999
+   }
   },
   {
    "race_id": "2026-house-fl-19",
@@ -5090,7 +6077,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9769999989,
+   "winner_p": {
+    "t30": 0.9400000004,
+    "t7": 0.95,
+    "t1": 0.9769999989,
+    "t0": 0.9769999989
+   }
   },
   {
    "race_id": "2026-house-fl-20",
@@ -5106,7 +6100,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9790000001,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.9784,
+    "t1": 0.9809999984,
+    "t0": 0.9790000001
+   }
   },
   {
    "race_id": "2026-house-fl-21",
@@ -5122,7 +6123,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9,
+   "winner_p": {
+    "t30": 0.91,
+    "t7": 0.88,
+    "t1": 0.88,
+    "t0": 0.9
+   }
   },
   {
    "race_id": "2026-house-fl-22",
@@ -5138,7 +6146,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.64,
+   "winner_p": {
+    "t30": 0.54,
+    "t7": 0.62,
+    "t1": 0.7599999088,
+    "t0": 0.64
+   }
   },
   {
    "race_id": "2026-house-fl-23",
@@ -5154,7 +6169,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.98,
+   "winner_p": {
+    "t30": 0.97,
+    "t7": 0.948,
+    "t1": 0.9757112376,
+    "t0": 0.98
+   }
   },
   {
    "race_id": "2026-house-fl-24",
@@ -5170,7 +6192,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9940714286,
+   "winner_p": {
+    "t30": 0.9580000007,
+    "t7": 0.955,
+    "t1": 0.9940714286,
+    "t0": 0.9940714286
+   }
   },
   {
    "race_id": "2026-house-fl-25",
@@ -5186,7 +6215,14 @@
    "band_t0": "between",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.85,
+   "winner_p": {
+    "t30": 0.74,
+    "t7": 0.77,
+    "t1": 0.8199999984,
+    "t0": 0.85
+   }
   },
   {
    "race_id": "2026-house-fl-26",
@@ -5202,7 +6238,14 @@
    "band_t0": "between",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.85,
+   "winner_p": {
+    "t30": 0.85,
+    "t7": 0.8500000032,
+    "t1": 0.87,
+    "t0": 0.85
+   }
   },
   {
    "race_id": "2026-house-fl-27",
@@ -5218,7 +6261,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.6699999999999999,
+   "winner_p": {
+    "t30": 0.61,
+    "t7": 0.64,
+    "t1": 0.5899999982,
+    "t0": 0.6699999999999999
+   }
   },
   {
    "race_id": "2026-house-fl-28",
@@ -5234,7 +6284,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9400000004,
+   "winner_p": {
+    "t30": 0.94,
+    "t7": 0.9299999999999999,
+    "t1": 0.94,
+    "t0": 0.9400000004
+   }
   },
   {
    "race_id": "2026-house-ga-01",
@@ -5250,7 +6307,14 @@
    "band_t0": "between",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.87,
+   "winner_p": {
+    "t30": 0.89,
+    "t7": 0.869328,
+    "t1": 0.89,
+    "t0": 0.87
+   }
   },
   {
    "race_id": "2026-house-ga-02",
@@ -5266,7 +6330,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.973,
+   "winner_p": {
+    "t30": 0.94,
+    "t7": 0.9605333333,
+    "t1": 0.973,
+    "t0": 0.973
+   }
   },
   {
    "race_id": "2026-house-ga-03",
@@ -5282,7 +6353,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.977,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.96,
+    "t1": 0.966,
+    "t0": 0.977
+   }
   },
   {
    "race_id": "2026-house-ga-04",
@@ -5298,7 +6376,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.985,
+   "winner_p": {
+    "t30": 0.983,
+    "t7": 0.9764897195,
+    "t1": 0.985,
+    "t0": 0.985
+   }
   },
   {
    "race_id": "2026-house-ga-05",
@@ -5314,7 +6399,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.998,
+   "winner_p": {
+    "t30": 0.979,
+    "t7": 0.982,
+    "t1": 0.991,
+    "t0": 0.998
+   }
   },
   {
    "race_id": "2026-house-ga-06",
@@ -5330,7 +6422,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.995,
+   "winner_p": {
+    "t30": 0.967,
+    "t7": 0.982,
+    "t1": 0.995,
+    "t0": 0.995
+   }
   },
   {
    "race_id": "2026-house-ga-07",
@@ -5346,7 +6445,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9399999923,
+   "winner_p": {
+    "t30": 0.93,
+    "t7": 0.9,
+    "t1": 0.9399999923,
+    "t0": 0.9399999923
+   }
   },
   {
    "race_id": "2026-house-ga-08",
@@ -5362,7 +6468,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.975,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.956295788,
+    "t1": 0.975,
+    "t0": 0.975
+   }
   },
   {
    "race_id": "2026-house-ga-09",
@@ -5378,7 +6491,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.992999982,
+   "winner_p": {
+    "t30": 0.94,
+    "t7": 0.9669999995,
+    "t1": 0.978,
+    "t0": 0.992999982
+   }
   },
   {
    "race_id": "2026-house-ga-10",
@@ -5394,7 +6514,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.986,
+   "winner_p": {
+    "t30": 0.953,
+    "t7": 0.965,
+    "t1": 0.97,
+    "t0": 0.986
+   }
   },
   {
    "race_id": "2026-house-ga-11",
@@ -5410,7 +6537,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9569999904,
+   "winner_p": {
+    "t30": 0.964,
+    "t7": 0.946,
+    "t1": 0.942,
+    "t0": 0.9569999904
+   }
   },
   {
    "race_id": "2026-house-ga-12",
@@ -5426,7 +6560,14 @@
    "band_t0": "between",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.86,
+   "winner_p": {
+    "t30": 0.9183513919,
+    "t7": 0.86,
+    "t1": 0.88,
+    "t0": 0.86
+   }
   },
   {
    "race_id": "2026-house-ga-13",
@@ -5442,7 +6583,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.984,
+   "winner_p": {
+    "t30": 0.972,
+    "t7": 0.958,
+    "t1": 0.984,
+    "t0": 0.984
+   }
   },
   {
    "race_id": "2026-house-ga-14",
@@ -5458,7 +6606,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.982,
+   "winner_p": {
+    "t30": 0.967090184,
+    "t7": 0.96,
+    "t1": 0.96,
+    "t0": 0.982
+   }
   },
   {
    "race_id": "2026-house-hi-01",
@@ -5474,7 +6629,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.987,
+   "winner_p": {
+    "t30": 0.958,
+    "t7": 0.9620000004,
+    "t1": 0.987,
+    "t0": 0.987
+   }
   },
   {
    "race_id": "2026-house-hi-02",
@@ -5490,7 +6652,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9779090909,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.962,
+    "t1": 0.991,
+    "t0": 0.9779090909
+   }
   },
   {
    "race_id": "2026-house-ia-01",
@@ -5506,7 +6675,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.93,
+   "winner_p": {
+    "t30": 0.84,
+    "t7": 0.9299999999999999,
+    "t1": 0.93,
+    "t0": 0.93
+   }
   },
   {
    "race_id": "2026-house-ia-02",
@@ -5522,7 +6698,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.709999964,
+   "winner_p": {
+    "t30": 0.53,
+    "t7": 0.705710466,
+    "t1": 0.7,
+    "t0": 0.709999964
+   }
   },
   {
    "race_id": "2026-house-ia-03",
@@ -5538,7 +6721,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.77,
+   "winner_p": {
+    "t30": 0.7699999861,
+    "t7": 0.86,
+    "t1": 0.85,
+    "t0": 0.77
+   }
   },
   {
    "race_id": "2026-house-ia-04",
@@ -5554,7 +6744,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.983,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.95,
+    "t1": 0.974,
+    "t0": 0.983
+   }
   },
   {
    "race_id": "2026-house-id-01",
@@ -5570,7 +6767,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.982,
+   "winner_p": {
+    "t30": 0.955,
+    "t7": 0.968,
+    "t1": 0.9795,
+    "t0": 0.982
+   }
   },
   {
    "race_id": "2026-house-id-02",
@@ -5586,7 +6790,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.978,
+   "winner_p": {
+    "t30": 0.947,
+    "t7": 0.9791455128,
+    "t1": 0.975,
+    "t0": 0.978
+   }
   },
   {
    "race_id": "2026-house-il-01",
@@ -5602,7 +6813,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.975,
+   "winner_p": {
+    "t30": 0.966,
+    "t7": 0.968,
+    "t1": 0.973,
+    "t0": 0.975
+   }
   },
   {
    "race_id": "2026-house-il-02",
@@ -5618,7 +6836,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.981,
+   "winner_p": {
+    "t30": 0.951,
+    "t7": 0.966,
+    "t1": 0.981,
+    "t0": 0.981
+   }
   },
   {
    "race_id": "2026-house-il-03",
@@ -5634,7 +6859,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.978,
+   "winner_p": {
+    "t30": 0.9649999997,
+    "t7": 0.95,
+    "t1": 0.977,
+    "t0": 0.978
+   }
   },
   {
    "race_id": "2026-house-il-04",
@@ -5650,7 +6882,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.944,
+   "winner_p": {
+    "t30": 0.972,
+    "t7": 0.9530000003,
+    "t1": 0.946,
+    "t0": 0.944
+   }
   },
   {
    "race_id": "2026-house-il-05",
@@ -5666,7 +6905,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.989,
+   "winner_p": {
+    "t30": 0.98,
+    "t7": 0.951,
+    "t1": 0.991,
+    "t0": 0.989
+   }
   },
   {
    "race_id": "2026-house-il-06",
@@ -5682,7 +6928,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.978,
+   "winner_p": {
+    "t30": 0.953,
+    "t7": 0.961,
+    "t1": 0.975,
+    "t0": 0.978
+   }
   },
   {
    "race_id": "2026-house-il-07",
@@ -5698,7 +6951,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.991,
+   "winner_p": {
+    "t30": 0.9565,
+    "t7": 0.953,
+    "t1": 0.9836065574,
+    "t0": 0.991
+   }
   },
   {
    "race_id": "2026-house-il-08",
@@ -5714,7 +6974,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.953,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.95,
+    "t1": 0.953,
+    "t0": 0.953
+   }
   },
   {
    "race_id": "2026-house-il-09",
@@ -5730,7 +6997,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.951,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.98,
+    "t1": 0.951,
+    "t0": 0.951
+   }
   },
   {
    "race_id": "2026-house-il-10",
@@ -5746,7 +7020,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.972727273,
+   "winner_p": {
+    "t30": 0.953,
+    "t7": 0.968,
+    "t1": 0.9839999993,
+    "t0": 0.972727273
+   }
   },
   {
    "race_id": "2026-house-il-11",
@@ -5762,7 +7043,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.981,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.952,
+    "t1": 0.996,
+    "t0": 0.981
+   }
   },
   {
    "race_id": "2026-house-il-12",
@@ -5778,7 +7066,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.979,
+   "winner_p": {
+    "t30": 0.977,
+    "t7": 0.9570000008,
+    "t1": 0.979,
+    "t0": 0.979
+   }
   },
   {
    "race_id": "2026-house-il-13",
@@ -5794,7 +7089,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.975,
+   "winner_p": {
+    "t30": 0.962,
+    "t7": 0.969,
+    "t1": 0.975,
+    "t0": 0.975
+   }
   },
   {
    "race_id": "2026-house-il-14",
@@ -5810,7 +7112,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.983,
+   "winner_p": {
+    "t30": 0.983,
+    "t7": 0.972,
+    "t1": 0.975,
+    "t0": 0.983
+   }
   },
   {
    "race_id": "2026-house-il-15",
@@ -5826,7 +7135,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.998146933,
+   "winner_p": {
+    "t30": 0.977,
+    "t7": 0.961,
+    "t1": 0.989,
+    "t0": 0.998146933
+   }
   },
   {
    "race_id": "2026-house-il-16",
@@ -5842,7 +7158,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.976,
+   "winner_p": {
+    "t30": 0.962,
+    "t7": 0.9629309093,
+    "t1": 0.9629999996,
+    "t0": 0.976
+   }
   },
   {
    "race_id": "2026-house-il-17",
@@ -5858,7 +7181,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9660000001,
+   "winner_p": {
+    "t30": 0.9526317459,
+    "t7": 0.959,
+    "t1": 0.9660000001,
+    "t0": 0.9660000001
+   }
   },
   {
    "race_id": "2026-house-in-01",
@@ -5874,7 +7204,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.975,
+   "winner_p": {
+    "t30": 0.978,
+    "t7": 0.964,
+    "t1": 0.974,
+    "t0": 0.975
+   }
   },
   {
    "race_id": "2026-house-in-02",
@@ -5890,7 +7227,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.988,
+   "winner_p": {
+    "t30": 0.9713791179,
+    "t7": 0.965,
+    "t1": 0.969,
+    "t0": 0.988
+   }
   },
   {
    "race_id": "2026-house-in-03",
@@ -5906,7 +7250,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.979,
+   "winner_p": {
+    "t30": 0.959,
+    "t7": 0.9519999827,
+    "t1": 0.954,
+    "t0": 0.979
+   }
   },
   {
    "race_id": "2026-house-in-04",
@@ -5922,7 +7273,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.98,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.95,
+    "t1": 0.983,
+    "t0": 0.98
+   }
   },
   {
    "race_id": "2026-house-in-05",
@@ -5938,7 +7296,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": false,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.809999994,
+   "winner_p": {
+    "t30": 0.15,
+    "t7": 0.21999999999999997,
+    "t1": 0.19999999999999996,
+    "t0": 0.25
+   }
   },
   {
    "race_id": "2026-house-in-06",
@@ -5954,7 +7319,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9729999985,
+   "winner_p": {
+    "t30": 0.94,
+    "t7": 0.969,
+    "t1": 0.9699999944,
+    "t0": 0.9729999985
+   }
   },
   {
    "race_id": "2026-house-in-07",
@@ -5970,7 +7342,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.99,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.96,
+    "t1": 0.99,
+    "t0": 0.99
+   }
   },
   {
    "race_id": "2026-house-in-08",
@@ -5986,7 +7365,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.985,
+   "winner_p": {
+    "t30": 0.967,
+    "t7": 0.9398,
+    "t1": 0.968,
+    "t0": 0.985
+   }
   },
   {
    "race_id": "2026-house-in-09",
@@ -6002,7 +7388,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.981,
+   "winner_p": {
+    "t30": 0.9299999999,
+    "t7": 0.962,
+    "t1": 0.962,
+    "t0": 0.981
+   }
   },
   {
    "race_id": "2026-house-ks-01",
@@ -6018,7 +7411,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9772065988,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.97,
+    "t1": 0.9772065988,
+    "t0": 0.9772065988
+   }
   },
   {
    "race_id": "2026-house-ks-02",
@@ -6034,7 +7434,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.76,
+   "winner_p": {
+    "t30": 0.88,
+    "t7": 0.79,
+    "t1": 0.78,
+    "t0": 0.76
+   }
   },
   {
    "race_id": "2026-house-ks-03",
@@ -6050,7 +7457,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.972,
+   "winner_p": {
+    "t30": 0.943877551,
+    "t7": 0.9612413793,
+    "t1": 0.971,
+    "t0": 0.972
+   }
   },
   {
    "race_id": "2026-house-ks-04",
@@ -6066,7 +7480,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9809999922,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.9699999974,
+    "t1": 0.946,
+    "t0": 0.9809999922
+   }
   },
   {
    "race_id": "2026-house-ky-01",
@@ -6082,7 +7503,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9889999996,
+   "winner_p": {
+    "t30": 0.961,
+    "t7": 0.97,
+    "t1": 0.984,
+    "t0": 0.9889999996
+   }
   },
   {
    "race_id": "2026-house-ky-02",
@@ -6098,7 +7526,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.979,
+   "winner_p": {
+    "t30": 0.963,
+    "t7": 0.969,
+    "t1": 0.979,
+    "t0": 0.979
+   }
   },
   {
    "race_id": "2026-house-ky-03",
@@ -6114,7 +7549,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.984,
+   "winner_p": {
+    "t30": 0.955,
+    "t7": 0.961,
+    "t1": 0.983,
+    "t0": 0.984
+   }
   },
   {
    "race_id": "2026-house-ky-04",
@@ -6130,7 +7572,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9730405047,
+   "winner_p": {
+    "t30": 0.962,
+    "t7": 0.92,
+    "t1": 0.9712033845,
+    "t0": 0.9730405047
+   }
   },
   {
    "race_id": "2026-house-ky-05",
@@ -6146,7 +7595,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.98300225,
+   "winner_p": {
+    "t30": 0.97,
+    "t7": 0.96675,
+    "t1": 0.991,
+    "t0": 0.98300225
+   }
   },
   {
    "race_id": "2026-house-ky-06",
@@ -6162,7 +7618,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.6,
+   "winner_p": {
+    "t30": 0.27,
+    "t7": 0.47,
+    "t1": 0.56,
+    "t0": 0.6
+   }
   },
   {
    "race_id": "2026-house-la-01",
@@ -6178,7 +7641,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9849999923,
+   "winner_p": {
+    "t30": 0.97,
+    "t7": 0.954,
+    "t1": 0.9819999992,
+    "t0": 0.9849999923
+   }
   },
   {
    "race_id": "2026-house-la-02",
@@ -6194,7 +7664,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.986,
+   "winner_p": {
+    "t30": 0.969,
+    "t7": 0.967,
+    "t1": 0.986,
+    "t0": 0.986
+   }
   },
   {
    "race_id": "2026-house-la-03",
@@ -6210,7 +7687,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.977,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.97,
+    "t1": 0.972,
+    "t0": 0.977
+   }
   },
   {
    "race_id": "2026-house-la-04",
@@ -6226,7 +7710,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.97,
+   "winner_p": {
+    "t30": 0.94,
+    "t7": 0.96,
+    "t1": 0.964,
+    "t0": 0.97
+   }
   },
   {
    "race_id": "2026-house-ma-01",
@@ -6242,7 +7733,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.98,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.967,
+    "t1": 0.9740000001,
+    "t0": 0.98
+   }
   },
   {
    "race_id": "2026-house-ma-02",
@@ -6258,7 +7756,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.996,
+   "winner_p": {
+    "t30": 0.94,
+    "t7": 0.9809999999,
+    "t1": 0.996,
+    "t0": 0.996
+   }
   },
   {
    "race_id": "2026-house-ma-03",
@@ -6274,7 +7779,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.979,
+   "winner_p": {
+    "t30": 0.982,
+    "t7": 0.963,
+    "t1": 0.969,
+    "t0": 0.979
+   }
   },
   {
    "race_id": "2026-house-ma-04",
@@ -6290,7 +7802,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.996,
+   "winner_p": {
+    "t30": 0.9729999961,
+    "t7": 0.972,
+    "t1": 0.972,
+    "t0": 0.996
+   }
   },
   {
    "race_id": "2026-house-ma-05",
@@ -6306,7 +7825,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.996,
+   "winner_p": {
+    "t30": 0.975,
+    "t7": 0.9754127941,
+    "t1": 0.996,
+    "t0": 0.996
+   }
   },
   {
    "race_id": "2026-house-ma-06",
@@ -6322,7 +7848,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.976,
+   "winner_p": {
+    "t30": 0.961,
+    "t7": 0.966,
+    "t1": 0.973,
+    "t0": 0.976
+   }
   },
   {
    "race_id": "2026-house-ma-07",
@@ -6338,7 +7871,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.993,
+   "winner_p": {
+    "t30": 0.985,
+    "t7": 0.985,
+    "t1": 0.989,
+    "t0": 0.993
+   }
   },
   {
    "race_id": "2026-house-ma-08",
@@ -6354,7 +7894,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9510000001,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.96,
+    "t1": 0.9510000001,
+    "t0": 0.9510000001
+   }
   },
   {
    "race_id": "2026-house-ma-09",
@@ -6370,7 +7917,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.988,
+   "winner_p": {
+    "t30": 0.955,
+    "t7": 0.965,
+    "t1": 0.985,
+    "t0": 0.988
+   }
   },
   {
    "race_id": "2026-house-md-01",
@@ -6386,7 +7940,14 @@
    "band_t0": "between",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.86,
+   "winner_p": {
+    "t30": 0.88,
+    "t7": 0.776,
+    "t1": 0.88,
+    "t0": 0.86
+   }
   },
   {
    "race_id": "2026-house-md-02",
@@ -6402,7 +7963,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.982,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.953,
+    "t1": 0.9799800004,
+    "t0": 0.982
+   }
   },
   {
    "race_id": "2026-house-md-03",
@@ -6418,7 +7986,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9789999993,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.96,
+    "t1": 0.9789999993,
+    "t0": 0.9789999993
+   }
   },
   {
    "race_id": "2026-house-md-04",
@@ -6434,7 +8009,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.993,
+   "winner_p": {
+    "t30": 0.974,
+    "t7": 0.979,
+    "t1": 0.985,
+    "t0": 0.993
+   }
   },
   {
    "race_id": "2026-house-md-05",
@@ -6450,7 +8032,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9828173516,
+   "winner_p": {
+    "t30": 0.9700000002,
+    "t7": 0.964,
+    "t1": 0.99,
+    "t0": 0.9828173516
+   }
   },
   {
    "race_id": "2026-house-md-06",
@@ -6466,7 +8055,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9857715877,
+   "winner_p": {
+    "t30": 0.943,
+    "t7": 0.962,
+    "t1": 0.985,
+    "t0": 0.9857715877
+   }
   },
   {
    "race_id": "2026-house-md-07",
@@ -6482,7 +8078,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.99,
+   "winner_p": {
+    "t30": 0.959,
+    "t7": 0.9822471416,
+    "t1": 0.99,
+    "t0": 0.99
+   }
   },
   {
    "race_id": "2026-house-md-08",
@@ -6498,7 +8101,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.984,
+   "winner_p": {
+    "t30": 0.988,
+    "t7": 0.988,
+    "t1": 0.984,
+    "t0": 0.984
+   }
   },
   {
    "race_id": "2026-house-me-01",
@@ -6514,7 +8124,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9830070354,
+   "winner_p": {
+    "t30": 0.956,
+    "t7": 0.952,
+    "t1": 0.9789999993,
+    "t0": 0.9830070354
+   }
   },
   {
    "race_id": "2026-house-me-02",
@@ -6530,7 +8147,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.6299998362,
+   "winner_p": {
+    "t30": 0.6200000016,
+    "t7": 0.55,
+    "t1": 0.5700000000000001,
+    "t0": 0.6299998362
+   }
   },
   {
    "race_id": "2026-house-mi-01",
@@ -6546,7 +8170,14 @@
    "band_t0": "between",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.89,
+   "winner_p": {
+    "t30": 0.9299999999999999,
+    "t7": 0.84,
+    "t1": 0.8899999732,
+    "t0": 0.89
+   }
   },
   {
    "race_id": "2026-house-mi-02",
@@ -6562,7 +8193,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.984,
+   "winner_p": {
+    "t30": 0.979,
+    "t7": 0.979,
+    "t1": 0.984,
+    "t0": 0.984
+   }
   },
   {
    "race_id": "2026-house-mi-03",
@@ -6578,7 +8216,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9659999985,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.9516471045,
+    "t1": 0.954,
+    "t0": 0.9659999985
+   }
   },
   {
    "race_id": "2026-house-mi-04",
@@ -6594,7 +8239,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.6,
+   "winner_p": {
+    "t30": 0.48,
+    "t7": 0.575682379,
+    "t1": 0.5900000000000001,
+    "t0": 0.6
+   }
   },
   {
    "race_id": "2026-house-mi-05",
@@ -6610,7 +8262,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.973,
+   "winner_p": {
+    "t30": 0.914,
+    "t7": 0.9300000021,
+    "t1": 0.957,
+    "t0": 0.973
+   }
   },
   {
    "race_id": "2026-house-mi-06",
@@ -6626,7 +8285,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9770000001,
+   "winner_p": {
+    "t30": 0.9649999983,
+    "t7": 0.954,
+    "t1": 0.974,
+    "t0": 0.9770000001
+   }
   },
   {
    "race_id": "2026-house-mi-07",
@@ -6642,7 +8308,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.8,
+   "winner_p": {
+    "t30": 0.5700000000000001,
+    "t7": 0.73,
+    "t1": 0.77,
+    "t0": 0.8
+   }
   },
   {
    "race_id": "2026-house-mi-08",
@@ -6658,7 +8331,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.96,
+   "winner_p": {
+    "t30": 0.94,
+    "t7": 0.95,
+    "t1": 0.96,
+    "t0": 0.96
+   }
   },
   {
    "race_id": "2026-house-mi-09",
@@ -6674,7 +8354,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9770000003,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.9520000006,
+    "t1": 0.9719999817,
+    "t0": 0.9770000003
+   }
   },
   {
    "race_id": "2026-house-mi-10",
@@ -6690,7 +8377,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.75,
+   "winner_p": {
+    "t30": 0.65,
+    "t7": 0.6599999999999999,
+    "t1": 0.75,
+    "t0": 0.75
+   }
   },
   {
    "race_id": "2026-house-mi-11",
@@ -6706,7 +8400,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9870060451,
+   "winner_p": {
+    "t30": 0.966,
+    "t7": 0.966,
+    "t1": 0.969,
+    "t0": 0.9870060451
+   }
   },
   {
    "race_id": "2026-house-mi-12",
@@ -6722,7 +8423,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.986,
+   "winner_p": {
+    "t30": 0.974,
+    "t7": 0.975,
+    "t1": 0.979,
+    "t0": 0.986
+   }
   },
   {
    "race_id": "2026-house-mi-13",
@@ -6738,7 +8446,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9830000001,
+   "winner_p": {
+    "t30": 0.985,
+    "t7": 0.975,
+    "t1": 0.9749490835,
+    "t0": 0.9830000001
+   }
   },
   {
    "race_id": "2026-house-mn-02",
@@ -6754,7 +8469,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.956,
+   "winner_p": {
+    "t30": 0.91,
+    "t7": 0.945,
+    "t1": 0.948,
+    "t0": 0.956
+   }
   },
   {
    "race_id": "2026-house-mn-03",
@@ -6770,7 +8492,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.986,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.959,
+    "t1": 0.986,
+    "t0": 0.986
+   }
   },
   {
    "race_id": "2026-house-mn-04",
@@ -6786,7 +8515,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9779999997,
+   "winner_p": {
+    "t30": 0.97,
+    "t7": 0.9779999997,
+    "t1": 0.9779999997,
+    "t0": 0.9779999997
+   }
   },
   {
    "race_id": "2026-house-mn-05",
@@ -6802,7 +8538,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.978127734,
+   "winner_p": {
+    "t30": 0.988,
+    "t7": 0.9402025341,
+    "t1": 0.985,
+    "t0": 0.978127734
+   }
   },
   {
    "race_id": "2026-house-mn-06",
@@ -6818,7 +8561,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.931,
+   "winner_p": {
+    "t30": 0.94,
+    "t7": 0.9679999985,
+    "t1": 0.946,
+    "t0": 0.931
+   }
   },
   {
    "race_id": "2026-house-mn-07",
@@ -6834,7 +8584,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.976,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.9470000004,
+    "t1": 0.976,
+    "t0": 0.976
+   }
   },
   {
    "race_id": "2026-house-mn-08",
@@ -6850,7 +8607,14 @@
    "band_t0": "between",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.85,
+   "winner_p": {
+    "t30": 0.86,
+    "t7": 0.83,
+    "t1": 0.85,
+    "t0": 0.85
+   }
   },
   {
    "race_id": "2026-house-mo-01",
@@ -6866,7 +8630,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9861246958,
+   "winner_p": {
+    "t30": 0.985,
+    "t7": 0.975,
+    "t1": 0.986,
+    "t0": 0.9861246958
+   }
   },
   {
    "race_id": "2026-house-mo-02",
@@ -6882,7 +8653,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": false,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.61,
+   "winner_p": {
+    "t30": 0.28,
+    "t7": 0.38000000970000003,
+    "t1": 0.3899999337,
+    "t0": 0.401960784
+   }
   },
   {
    "race_id": "2026-house-mo-03",
@@ -6898,7 +8676,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.978,
+   "winner_p": {
+    "t30": 0.9299999999999999,
+    "t7": 0.962,
+    "t1": 0.971,
+    "t0": 0.978
+   }
   },
   {
    "race_id": "2026-house-mo-04",
@@ -6914,7 +8699,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9769999893,
+   "winner_p": {
+    "t30": 0.93,
+    "t7": 0.9523119038,
+    "t1": 0.9690000005,
+    "t0": 0.9769999893
+   }
   },
   {
    "race_id": "2026-house-mo-05",
@@ -6930,7 +8722,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.979,
+   "winner_p": {
+    "t30": 0.951,
+    "t7": 0.9514126984,
+    "t1": 0.98,
+    "t0": 0.979
+   }
   },
   {
    "race_id": "2026-house-mo-06",
@@ -6946,7 +8745,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.972,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.95,
+    "t1": 0.972,
+    "t0": 0.972
+   }
   },
   {
    "race_id": "2026-house-mo-07",
@@ -6962,7 +8768,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.976,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.991,
+    "t1": 0.981,
+    "t0": 0.976
+   }
   },
   {
    "race_id": "2026-house-mo-08",
@@ -6978,7 +8791,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9710000007,
+   "winner_p": {
+    "t30": 0.964,
+    "t7": 0.9707340189,
+    "t1": 0.9710000007,
+    "t0": 0.9710000007
+   }
   },
   {
    "race_id": "2026-house-ms-01",
@@ -6994,7 +8814,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9839991892,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.9699999984,
+    "t1": 0.981,
+    "t0": 0.9839991892
+   }
   },
   {
    "race_id": "2026-house-ms-02",
@@ -7010,7 +8837,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.982,
+   "winner_p": {
+    "t30": 0.9671966102,
+    "t7": 0.978,
+    "t1": 0.982,
+    "t0": 0.982
+   }
   },
   {
    "race_id": "2026-house-ms-03",
@@ -7026,7 +8860,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9830000001,
+   "winner_p": {
+    "t30": 0.97,
+    "t7": 0.97,
+    "t1": 0.99,
+    "t0": 0.9830000001
+   }
   },
   {
    "race_id": "2026-house-ms-04",
@@ -7042,7 +8883,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9699999588,
+   "winner_p": {
+    "t30": 0.953,
+    "t7": 0.9519898462,
+    "t1": 0.9699999588,
+    "t0": 0.9699999588
+   }
   },
   {
    "race_id": "2026-house-mt-01",
@@ -7058,7 +8906,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.6099999984,
+   "winner_p": {
+    "t30": 0.35,
+    "t7": 0.4699999944,
+    "t1": 0.59,
+    "t0": 0.6099999984
+   }
   },
   {
    "race_id": "2026-house-mt-02",
@@ -7074,7 +8929,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.98,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.969,
+    "t1": 0.989,
+    "t0": 0.98
+   }
   },
   {
    "race_id": "2026-house-nc-01",
@@ -7090,7 +8952,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.83,
+   "winner_p": {
+    "t30": 0.619999977,
+    "t7": 0.8200000000000001,
+    "t1": 0.87,
+    "t0": 0.83
+   }
   },
   {
    "race_id": "2026-house-nc-02",
@@ -7106,7 +8975,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.993,
+   "winner_p": {
+    "t30": 0.988,
+    "t7": 0.992,
+    "t1": 0.993,
+    "t0": 0.993
+   }
   },
   {
    "race_id": "2026-house-nc-03",
@@ -7122,7 +8998,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": false,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.57,
+   "winner_p": {
+    "t30": 0.15,
+    "t7": 0.45,
+    "t1": 0.41,
+    "t0": 0.420000005
+   }
   },
   {
    "race_id": "2026-house-nc-04",
@@ -7138,7 +9021,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.981,
+   "winner_p": {
+    "t30": 0.956,
+    "t7": 0.9513283828,
+    "t1": 0.98,
+    "t0": 0.981
+   }
   },
   {
    "race_id": "2026-house-nc-05",
@@ -7154,7 +9044,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": false,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.81,
+   "winner_p": {
+    "t30": 0.1359999886,
+    "t7": 0.14268588,
+    "t1": 0.1423333333,
+    "t0": 0.1889999868
+   }
   },
   {
    "race_id": "2026-house-nc-06",
@@ -7170,7 +9067,14 @@
    "band_t0": "between",
    "contested_t0": false,
    "favorite_won_t0": false,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.86,
+   "winner_p": {
+    "t30": 0.08,
+    "t7": 0.12,
+    "t1": 0.09999999999999998,
+    "t0": 0.15
+   }
   },
   {
    "race_id": "2026-house-nc-07",
@@ -7186,7 +9090,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.77,
+   "winner_p": {
+    "t30": 0.8200000000000001,
+    "t7": 0.76,
+    "t1": 0.75,
+    "t0": 0.77
+   }
   },
   {
    "race_id": "2026-house-nc-08",
@@ -7202,7 +9113,14 @@
    "band_t0": "between",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.8949999881,
+   "winner_p": {
+    "t30": 0.959,
+    "t7": 0.964,
+    "t1": 0.9330000004,
+    "t0": 0.8949999881
+   }
   },
   {
    "race_id": "2026-house-nc-09",
@@ -7218,7 +9136,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": false,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.6499999946,
+   "winner_p": {
+    "t30": 0.22999999999999998,
+    "t7": 0.31000000000000005,
+    "t1": 0.32999999999999996,
+    "t0": 0.35
+   }
   },
   {
    "race_id": "2026-house-nc-10",
@@ -7234,7 +9159,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.945,
+   "winner_p": {
+    "t30": 0.939,
+    "t7": 0.953,
+    "t1": 0.9529999609,
+    "t0": 0.945
+   }
   },
   {
    "race_id": "2026-house-nc-11",
@@ -7250,7 +9182,14 @@
    "band_t0": "between",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.87,
+   "winner_p": {
+    "t30": 0.71,
+    "t7": 0.8799999838,
+    "t1": 0.86,
+    "t0": 0.87
+   }
   },
   {
    "race_id": "2026-house-nc-12",
@@ -7266,7 +9205,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.983,
+   "winner_p": {
+    "t30": 0.978,
+    "t7": 0.978,
+    "t1": 0.983,
+    "t0": 0.983
+   }
   },
   {
    "race_id": "2026-house-nc-13",
@@ -7282,7 +9228,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": false,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.59,
+   "winner_p": {
+    "t30": 0.15,
+    "t7": 0.33999999999999997,
+    "t1": 0.33999999999999997,
+    "t0": 0.4
+   }
   },
   {
    "race_id": "2026-house-nc-14",
@@ -7298,7 +9251,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": false,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.78,
+   "winner_p": {
+    "t30": 0.14,
+    "t7": 0.16,
+    "t1": 0.20999999999999996,
+    "t0": 0.20999999999999996
+   }
   },
   {
    "race_id": "2026-house-nd-al",
@@ -7314,7 +9274,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.982,
+   "winner_p": {
+    "t30": 0.962,
+    "t7": 0.964,
+    "t1": 0.982,
+    "t0": 0.982
+   }
   },
   {
    "race_id": "2026-house-ne-01",
@@ -7330,7 +9297,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.7733333333,
+   "winner_p": {
+    "t30": 0.83,
+    "t7": 0.77,
+    "t1": 0.76,
+    "t0": 0.7733333333
+   }
   },
   {
    "race_id": "2026-house-ne-02",
@@ -7346,7 +9320,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.95,
+   "winner_p": {
+    "t30": 0.91,
+    "t7": 0.92,
+    "t1": 0.93,
+    "t0": 0.95
+   }
   },
   {
    "race_id": "2026-house-ne-03",
@@ -7362,7 +9343,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.99,
+   "winner_p": {
+    "t30": 0.995,
+    "t7": 0.974,
+    "t1": 0.991,
+    "t0": 0.99
+   }
   },
   {
    "race_id": "2026-house-nh-01",
@@ -7378,7 +9366,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.947,
+   "winner_p": {
+    "t30": 0.932,
+    "t7": 0.96,
+    "t1": 0.946,
+    "t0": 0.947
+   }
   },
   {
    "race_id": "2026-house-nh-02",
@@ -7394,7 +9389,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.968,
+   "winner_p": {
+    "t30": 0.9410000000000001,
+    "t7": 0.984,
+    "t1": 0.96,
+    "t0": 0.968
+   }
   },
   {
    "race_id": "2026-house-nj-01",
@@ -7410,7 +9412,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9719999995,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.96,
+    "t1": 0.9719999995,
+    "t0": 0.9719999995
+   }
   },
   {
    "race_id": "2026-house-nj-02",
@@ -7426,7 +9435,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": false,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.55,
+   "winner_p": {
+    "t30": 0.19999999999999996,
+    "t7": 0.29000000000000004,
+    "t1": 0.31000000000000005,
+    "t0": 0.46
+   }
   },
   {
    "race_id": "2026-house-nj-03",
@@ -7442,7 +9458,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.986,
+   "winner_p": {
+    "t30": 0.972,
+    "t7": 0.971,
+    "t1": 0.986,
+    "t0": 0.986
+   }
   },
   {
    "race_id": "2026-house-nj-04",
@@ -7458,7 +9481,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.968,
+   "winner_p": {
+    "t30": 0.962,
+    "t7": 0.959,
+    "t1": 0.959,
+    "t0": 0.968
+   }
   },
   {
    "race_id": "2026-house-nj-05",
@@ -7474,7 +9504,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.994,
+   "winner_p": {
+    "t30": 0.9552432,
+    "t7": 0.978,
+    "t1": 0.986,
+    "t0": 0.994
+   }
   },
   {
    "race_id": "2026-house-nj-06",
@@ -7490,7 +9527,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.982,
+   "winner_p": {
+    "t30": 0.970719,
+    "t7": 0.966,
+    "t1": 0.98,
+    "t0": 0.982
+   }
   },
   {
    "race_id": "2026-house-nj-07",
@@ -7506,7 +9550,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.96,
+   "winner_p": {
+    "t30": 0.89,
+    "t7": 0.95,
+    "t1": 0.939999996,
+    "t0": 0.96
+   }
   },
   {
    "race_id": "2026-house-nj-08",
@@ -7522,7 +9573,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9870000001,
+   "winner_p": {
+    "t30": 0.94,
+    "t7": 0.9698076369,
+    "t1": 0.975,
+    "t0": 0.9870000001
+   }
   },
   {
    "race_id": "2026-house-nj-09",
@@ -7538,7 +9596,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.959,
+   "winner_p": {
+    "t30": 0.978,
+    "t7": 0.965,
+    "t1": 0.959,
+    "t0": 0.959
+   }
   },
   {
    "race_id": "2026-house-nj-10",
@@ -7554,7 +9619,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.986,
+   "winner_p": {
+    "t30": 0.999,
+    "t7": 0.992,
+    "t1": 0.978,
+    "t0": 0.986
+   }
   },
   {
    "race_id": "2026-house-nj-11",
@@ -7570,7 +9642,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.988,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.96,
+    "t1": 0.9972328935,
+    "t0": 0.988
+   }
   },
   {
    "race_id": "2026-house-nj-12",
@@ -7586,7 +9665,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.975,
+   "winner_p": {
+    "t30": 0.9830000001,
+    "t7": 0.9638709677,
+    "t1": 0.975,
+    "t0": 0.975
+   }
   },
   {
    "race_id": "2026-house-nm-01",
@@ -7602,7 +9688,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.974,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.95,
+    "t1": 0.969999999,
+    "t0": 0.974
+   }
   },
   {
    "race_id": "2026-house-nm-02",
@@ -7618,7 +9711,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9259999981,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.915,
+    "t1": 0.924,
+    "t0": 0.9259999981
+   }
   },
   {
    "race_id": "2026-house-nm-03",
@@ -7634,7 +9734,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.971,
+   "winner_p": {
+    "t30": 0.9715279167,
+    "t7": 0.96,
+    "t1": 0.9719999984,
+    "t0": 0.971
+   }
   },
   {
    "race_id": "2026-house-nv-01",
@@ -7650,7 +9757,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9639999977,
+   "winner_p": {
+    "t30": 0.9410000000000001,
+    "t7": 0.965,
+    "t1": 0.9669999966,
+    "t0": 0.9639999977
+   }
   },
   {
    "race_id": "2026-house-nv-02",
@@ -7666,7 +9780,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": false,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.5299999399,
+   "winner_p": {
+    "t30": 0.21999999999999997,
+    "t7": 0.4,
+    "t1": 0.32,
+    "t0": 0.48
+   }
   },
   {
    "race_id": "2026-house-nv-03",
@@ -7682,7 +9803,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.94,
+   "winner_p": {
+    "t30": 0.94,
+    "t7": 0.96,
+    "t1": 0.94,
+    "t0": 0.94
+   }
   },
   {
    "race_id": "2026-house-nv-04",
@@ -7698,7 +9826,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9725657076,
+   "winner_p": {
+    "t30": 0.97,
+    "t7": 0.945,
+    "t1": 0.9825894271,
+    "t0": 0.9725657076
+   }
   },
   {
    "race_id": "2026-house-ny-01",
@@ -7714,7 +9849,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.8,
+   "winner_p": {
+    "t30": 0.81,
+    "t7": 0.79,
+    "t1": 0.7899999997,
+    "t0": 0.8
+   }
   },
   {
    "race_id": "2026-house-ny-02",
@@ -7730,7 +9872,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.83,
+   "winner_p": {
+    "t30": 0.85,
+    "t7": 0.79,
+    "t1": 0.89,
+    "t0": 0.83
+   }
   },
   {
    "race_id": "2026-house-ny-03",
@@ -7746,7 +9895,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.94,
+   "winner_p": {
+    "t30": 0.8699999983,
+    "t7": 0.9099999545,
+    "t1": 0.91,
+    "t0": 0.94
+   }
   },
   {
    "race_id": "2026-house-ny-04",
@@ -7762,7 +9918,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.95,
+   "winner_p": {
+    "t30": 0.8900000001,
+    "t7": 0.89,
+    "t1": 0.9399999995,
+    "t0": 0.95
+   }
   },
   {
    "race_id": "2026-house-ny-05",
@@ -7778,7 +9941,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.979,
+   "winner_p": {
+    "t30": 0.973,
+    "t7": 0.9729999532,
+    "t1": 0.9650000003,
+    "t0": 0.979
+   }
   },
   {
    "race_id": "2026-house-ny-06",
@@ -7794,7 +9964,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.993,
+   "winner_p": {
+    "t30": 0.954,
+    "t7": 0.954,
+    "t1": 0.982,
+    "t0": 0.993
+   }
   },
   {
    "race_id": "2026-house-ny-07",
@@ -7810,7 +9987,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9739999801,
+   "winner_p": {
+    "t30": 0.98,
+    "t7": 0.98,
+    "t1": 0.9739999801,
+    "t0": 0.9739999801
+   }
   },
   {
    "race_id": "2026-house-ny-08",
@@ -7826,7 +10010,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9770000003,
+   "winner_p": {
+    "t30": 0.97,
+    "t7": 0.956,
+    "t1": 0.972,
+    "t0": 0.9770000003
+   }
   },
   {
    "race_id": "2026-house-ny-09",
@@ -7842,7 +10033,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9859999997,
+   "winner_p": {
+    "t30": 0.9659999964,
+    "t7": 0.9799999972,
+    "t1": 0.982,
+    "t0": 0.9859999997
+   }
   },
   {
    "race_id": "2026-house-ny-10",
@@ -7858,7 +10056,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.978,
+   "winner_p": {
+    "t30": 0.983,
+    "t7": 0.976,
+    "t1": 0.978,
+    "t0": 0.978
+   }
   },
   {
    "race_id": "2026-house-ny-11",
@@ -7874,7 +10079,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.943,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.923,
+    "t1": 0.939,
+    "t0": 0.943
+   }
   },
   {
    "race_id": "2026-house-ny-12",
@@ -7890,7 +10102,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9809999997,
+   "winner_p": {
+    "t30": 0.983,
+    "t7": 0.972,
+    "t1": 0.987,
+    "t0": 0.9809999997
+   }
   },
   {
    "race_id": "2026-house-ny-13",
@@ -7906,7 +10125,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.986,
+   "winner_p": {
+    "t30": 0.9701286223,
+    "t7": 0.9729999999,
+    "t1": 0.982,
+    "t0": 0.986
+   }
   },
   {
    "race_id": "2026-house-ny-14",
@@ -7922,7 +10148,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9979999941,
+   "winner_p": {
+    "t30": 0.9719999852,
+    "t7": 0.9702576019,
+    "t1": 0.997,
+    "t0": 0.9979999941
+   }
   },
   {
    "race_id": "2026-house-ny-15",
@@ -7938,7 +10171,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.975,
+   "winner_p": {
+    "t30": 0.978,
+    "t7": 0.975,
+    "t1": 0.975,
+    "t0": 0.975
+   }
   },
   {
    "race_id": "2026-house-ny-16",
@@ -7954,7 +10194,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.98,
+   "winner_p": {
+    "t30": 0.9521329268000001,
+    "t7": 0.97,
+    "t1": 0.986,
+    "t0": 0.98
+   }
   },
   {
    "race_id": "2026-house-ny-17",
@@ -7970,7 +10217,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": false,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.53,
+   "winner_p": {
+    "t30": 0.63,
+    "t7": 0.58,
+    "t1": 0.5799999979,
+    "t0": 0.4899999989
+   }
   },
   {
    "race_id": "2026-house-ny-18",
@@ -7986,7 +10240,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.973,
+   "winner_p": {
+    "t30": 0.946,
+    "t7": 0.947,
+    "t1": 0.946,
+    "t0": 0.973
+   }
   },
   {
    "race_id": "2026-house-ny-19",
@@ -8002,7 +10263,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9652432432,
+   "winner_p": {
+    "t30": 0.987,
+    "t7": 0.9620000008,
+    "t1": 0.9652432432,
+    "t0": 0.9652432432
+   }
   },
   {
    "race_id": "2026-house-ny-20",
@@ -8018,7 +10286,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.987,
+   "winner_p": {
+    "t30": 0.975,
+    "t7": 0.973,
+    "t1": 0.989,
+    "t0": 0.987
+   }
   },
   {
    "race_id": "2026-house-ny-21",
@@ -8034,7 +10309,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.72,
+   "winner_p": {
+    "t30": 0.83,
+    "t7": 0.6599999999999999,
+    "t1": 0.6900000021,
+    "t0": 0.72
+   }
   },
   {
    "race_id": "2026-house-ny-22",
@@ -8050,7 +10332,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.974,
+   "winner_p": {
+    "t30": 0.93,
+    "t7": 0.96,
+    "t1": 0.969,
+    "t0": 0.974
+   }
   },
   {
    "race_id": "2026-house-ny-23",
@@ -8066,7 +10355,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.969,
+   "winner_p": {
+    "t30": 0.958,
+    "t7": 0.953,
+    "t1": 0.98,
+    "t0": 0.969
+   }
   },
   {
    "race_id": "2026-house-ny-24",
@@ -8082,7 +10378,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.96,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.97,
+    "t1": 0.966,
+    "t0": 0.96
+   }
   },
   {
    "race_id": "2026-house-ny-25",
@@ -8098,7 +10401,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.987,
+   "winner_p": {
+    "t30": 0.971,
+    "t7": 0.975,
+    "t1": 0.987,
+    "t0": 0.987
+   }
   },
   {
    "race_id": "2026-house-ny-26",
@@ -8114,7 +10424,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.981009052,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.97005875,
+    "t1": 0.980530138,
+    "t0": 0.981009052
+   }
   },
   {
    "race_id": "2026-house-oh-01",
@@ -8130,7 +10447,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.95,
+   "winner_p": {
+    "t30": 0.8789999969,
+    "t7": 0.947,
+    "t1": 0.95,
+    "t0": 0.95
+   }
   },
   {
    "race_id": "2026-house-oh-02",
@@ -8146,7 +10470,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9803286908,
+   "winner_p": {
+    "t30": 0.966,
+    "t7": 0.971,
+    "t1": 0.994,
+    "t0": 0.9803286908
+   }
   },
   {
    "race_id": "2026-house-oh-03",
@@ -8162,7 +10493,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9810000001,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.96,
+    "t1": 0.982,
+    "t0": 0.9810000001
+   }
   },
   {
    "race_id": "2026-house-oh-04",
@@ -8178,7 +10516,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9610000005,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.95,
+    "t1": 0.9610000005,
+    "t0": 0.9610000005
+   }
   },
   {
    "race_id": "2026-house-oh-05",
@@ -8194,7 +10539,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.967,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.95,
+    "t1": 0.98,
+    "t0": 0.967
+   }
   },
   {
    "race_id": "2026-house-oh-06",
@@ -8210,7 +10562,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.984,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.96,
+    "t1": 0.986,
+    "t0": 0.984
+   }
   },
   {
    "race_id": "2026-house-oh-07",
@@ -8226,7 +10585,14 @@
    "band_t0": "between",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.8699999988,
+   "winner_p": {
+    "t30": 0.8200000000000001,
+    "t7": 0.8799999951,
+    "t1": 0.86,
+    "t0": 0.8699999988
+   }
   },
   {
    "race_id": "2026-house-oh-08",
@@ -8242,7 +10608,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9410000000000001,
+   "winner_p": {
+    "t30": 0.92,
+    "t7": 0.92,
+    "t1": 0.9299999999999999,
+    "t0": 0.9410000000000001
+   }
   },
   {
    "race_id": "2026-house-oh-09",
@@ -8258,7 +10631,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.84,
+   "winner_p": {
+    "t30": 0.6999999439,
+    "t7": 0.74,
+    "t1": 0.8199994588,
+    "t0": 0.84
+   }
   },
   {
    "race_id": "2026-house-oh-10",
@@ -8274,7 +10654,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": false,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.72,
+   "winner_p": {
+    "t30": 0.15000000000000002,
+    "t7": 0.27,
+    "t1": 0.29000000000000004,
+    "t0": 0.2799999933
+   }
   },
   {
    "race_id": "2026-house-oh-11",
@@ -8290,7 +10677,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.979,
+   "winner_p": {
+    "t30": 0.987,
+    "t7": 0.985,
+    "t1": 0.979,
+    "t0": 0.979
+   }
   },
   {
    "race_id": "2026-house-oh-12",
@@ -8306,7 +10700,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.98,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.95,
+    "t1": 0.9740000001,
+    "t0": 0.98
+   }
   },
   {
    "race_id": "2026-house-oh-13",
@@ -8322,7 +10723,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.969,
+   "winner_p": {
+    "t30": 0.956,
+    "t7": 0.946,
+    "t1": 0.969,
+    "t0": 0.969
+   }
   },
   {
    "race_id": "2026-house-oh-14",
@@ -8338,7 +10746,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.963,
+   "winner_p": {
+    "t30": 0.964,
+    "t7": 0.955,
+    "t1": 0.989,
+    "t0": 0.963
+   }
   },
   {
    "race_id": "2026-house-oh-15",
@@ -8354,7 +10769,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": false,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.5900000000000001,
+   "winner_p": {
+    "t30": 0.24,
+    "t7": 0.38,
+    "t1": 0.37,
+    "t0": 0.42000000000000004
+   }
   },
   {
    "race_id": "2026-house-ok-01",
@@ -8370,7 +10792,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.926,
+   "winner_p": {
+    "t30": 0.94,
+    "t7": 0.998,
+    "t1": 0.9470000013,
+    "t0": 0.926
+   }
   },
   {
    "race_id": "2026-house-ok-02",
@@ -8386,7 +10815,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.99,
+   "winner_p": {
+    "t30": 0.988,
+    "t7": 0.988,
+    "t1": 0.99,
+    "t0": 0.99
+   }
   },
   {
    "race_id": "2026-house-ok-03",
@@ -8402,7 +10838,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9869999999,
+   "winner_p": {
+    "t30": 0.969,
+    "t7": 0.9729999516,
+    "t1": 0.9725724607,
+    "t0": 0.9869999999
+   }
   },
   {
    "race_id": "2026-house-ok-04",
@@ -8418,7 +10861,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9810000001,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.949,
+    "t1": 0.979,
+    "t0": 0.9810000001
+   }
   },
   {
    "race_id": "2026-house-ok-05",
@@ -8434,7 +10884,14 @@
    "band_t0": "between",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.88,
+   "winner_p": {
+    "t30": 0.87,
+    "t7": 0.83,
+    "t1": 0.89,
+    "t0": 0.88
+   }
   },
   {
    "race_id": "2026-house-or-01",
@@ -8450,7 +10907,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.978,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.96,
+    "t1": 0.978,
+    "t0": 0.978
+   }
   },
   {
    "race_id": "2026-house-or-02",
@@ -8466,7 +10930,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9636666667,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.952,
+    "t1": 0.9480000001,
+    "t0": 0.9636666667
+   }
   },
   {
    "race_id": "2026-house-or-03",
@@ -8482,7 +10953,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.989,
+   "winner_p": {
+    "t30": 0.968,
+    "t7": 0.949,
+    "t1": 0.989,
+    "t0": 0.989
+   }
   },
   {
    "race_id": "2026-house-or-04",
@@ -8498,7 +10976,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.984,
+   "winner_p": {
+    "t30": 0.9299999999999999,
+    "t7": 0.95,
+    "t1": 0.984,
+    "t0": 0.984
+   }
   },
   {
    "race_id": "2026-house-or-05",
@@ -8514,7 +10999,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.966,
+   "winner_p": {
+    "t30": 0.971,
+    "t7": 0.969,
+    "t1": 0.966,
+    "t0": 0.966
+   }
   },
   {
    "race_id": "2026-house-or-06",
@@ -8530,7 +11022,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.984,
+   "winner_p": {
+    "t30": 0.957,
+    "t7": 0.9665,
+    "t1": 0.98,
+    "t0": 0.984
+   }
   },
   {
    "race_id": "2026-house-pa-01",
@@ -8546,7 +11045,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.7,
+   "winner_p": {
+    "t30": 0.3399999966,
+    "t7": 0.43999999999999995,
+    "t1": 0.56,
+    "t0": 0.7
+   }
   },
   {
    "race_id": "2026-house-pa-02",
@@ -8562,7 +11068,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.984,
+   "winner_p": {
+    "t30": 0.97,
+    "t7": 0.97,
+    "t1": 0.984,
+    "t0": 0.984
+   }
   },
   {
    "race_id": "2026-house-pa-03",
@@ -8578,7 +11091,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.980999999,
+   "winner_p": {
+    "t30": 0.97,
+    "t7": 0.974,
+    "t1": 0.987,
+    "t0": 0.980999999
+   }
   },
   {
    "race_id": "2026-house-pa-04",
@@ -8594,7 +11114,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.972,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.95,
+    "t1": 0.973,
+    "t0": 0.972
+   }
   },
   {
    "race_id": "2026-house-pa-05",
@@ -8610,7 +11137,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.982,
+   "winner_p": {
+    "t30": 0.983,
+    "t7": 0.974,
+    "t1": 0.9589999994,
+    "t0": 0.982
+   }
   },
   {
    "race_id": "2026-house-pa-06",
@@ -8626,7 +11160,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.984,
+   "winner_p": {
+    "t30": 0.955,
+    "t7": 0.952,
+    "t1": 0.984,
+    "t0": 0.984
+   }
   },
   {
    "race_id": "2026-house-pa-07",
@@ -8642,7 +11183,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.91,
+   "winner_p": {
+    "t30": 0.8399999933,
+    "t7": 0.8599999947,
+    "t1": 0.8699994606,
+    "t0": 0.91
+   }
   },
   {
    "race_id": "2026-house-pa-08",
@@ -8658,7 +11206,14 @@
    "band_t0": "between",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.8799999972,
+   "winner_p": {
+    "t30": 0.67,
+    "t7": 0.84,
+    "t1": 0.87,
+    "t0": 0.8799999972
+   }
   },
   {
    "race_id": "2026-house-pa-09",
@@ -8674,7 +11229,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.961,
+   "winner_p": {
+    "t30": 0.947,
+    "t7": 0.9400000003,
+    "t1": 0.976,
+    "t0": 0.961
+   }
   },
   {
    "race_id": "2026-house-pa-10",
@@ -8690,7 +11252,14 @@
    "band_t0": "between",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.85,
+   "winner_p": {
+    "t30": 0.8099999741,
+    "t7": 0.8,
+    "t1": 0.82,
+    "t0": 0.85
+   }
   },
   {
    "race_id": "2026-house-pa-11",
@@ -8706,7 +11275,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.962,
+   "winner_p": {
+    "t30": 0.946,
+    "t7": 0.945,
+    "t1": 0.972,
+    "t0": 0.962
+   }
   },
   {
    "race_id": "2026-house-pa-12",
@@ -8722,7 +11298,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.986,
+   "winner_p": {
+    "t30": 0.949,
+    "t7": 0.972,
+    "t1": 0.9916642857,
+    "t0": 0.986
+   }
   },
   {
    "race_id": "2026-house-pa-13",
@@ -8738,7 +11321,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9856,
+   "winner_p": {
+    "t30": 0.975,
+    "t7": 0.967,
+    "t1": 0.975,
+    "t0": 0.9856
+   }
   },
   {
    "race_id": "2026-house-pa-14",
@@ -8754,7 +11344,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.983,
+   "winner_p": {
+    "t30": 0.9790000001,
+    "t7": 0.964,
+    "t1": 0.983,
+    "t0": 0.983
+   }
   },
   {
    "race_id": "2026-house-pa-15",
@@ -8770,7 +11367,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9820000003,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.95,
+    "t1": 0.982,
+    "t0": 0.9820000003
+   }
   },
   {
    "race_id": "2026-house-pa-16",
@@ -8786,7 +11390,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9439999972,
+   "winner_p": {
+    "t30": 0.91,
+    "t7": 0.9450000008,
+    "t1": 0.9420000001,
+    "t0": 0.9439999972
+   }
   },
   {
    "race_id": "2026-house-pa-17",
@@ -8802,7 +11413,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.973,
+   "winner_p": {
+    "t30": 0.9556112,
+    "t7": 0.9614011976,
+    "t1": 0.967,
+    "t0": 0.973
+   }
   },
   {
    "race_id": "2026-house-ri-01",
@@ -8818,7 +11436,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.983,
+   "winner_p": {
+    "t30": 0.97,
+    "t7": 0.9410000000000001,
+    "t1": 0.977,
+    "t0": 0.983
+   }
   },
   {
    "race_id": "2026-house-ri-02",
@@ -8834,7 +11459,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9700019755,
+   "winner_p": {
+    "t30": 0.959,
+    "t7": 0.95,
+    "t1": 0.9653636364,
+    "t0": 0.9700019755
+   }
   },
   {
    "race_id": "2026-house-sc-01",
@@ -8850,7 +11482,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": false,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.5199999659,
+   "winner_p": {
+    "t30": 0.25,
+    "t7": 0.41,
+    "t1": 0.48,
+    "t0": 0.49
+   }
   },
   {
    "race_id": "2026-house-sc-02",
@@ -8866,7 +11505,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.91,
+   "winner_p": {
+    "t30": 0.88,
+    "t7": 0.84,
+    "t1": 0.92,
+    "t0": 0.91
+   }
   },
   {
    "race_id": "2026-house-sc-03",
@@ -8882,7 +11528,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.978,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.952,
+    "t1": 0.978,
+    "t0": 0.978
+   }
   },
   {
    "race_id": "2026-house-sc-04",
@@ -8898,7 +11551,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.96,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.95,
+    "t1": 0.96,
+    "t0": 0.96
+   }
   },
   {
    "race_id": "2026-house-sc-05",
@@ -8914,7 +11574,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.969,
+   "winner_p": {
+    "t30": 0.92,
+    "t7": 0.94,
+    "t1": 0.94,
+    "t0": 0.969
+   }
   },
   {
    "race_id": "2026-house-sc-06",
@@ -8930,7 +11597,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.988,
+   "winner_p": {
+    "t30": 0.964,
+    "t7": 0.9649514871,
+    "t1": 0.978,
+    "t0": 0.988
+   }
   },
   {
    "race_id": "2026-house-sc-07",
@@ -8946,7 +11620,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.97,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.94,
+    "t1": 0.9580000005,
+    "t0": 0.97
+   }
   },
   {
    "race_id": "2026-house-sd-al",
@@ -8962,7 +11643,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.992,
+   "winner_p": {
+    "t30": 0.94,
+    "t7": 0.96,
+    "t1": 0.992,
+    "t0": 0.992
+   }
   },
   {
    "race_id": "2026-house-tn-01",
@@ -8978,7 +11666,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.988,
+   "winner_p": {
+    "t30": 0.971,
+    "t7": 0.969,
+    "t1": 0.9886001813,
+    "t0": 0.988
+   }
   },
   {
    "race_id": "2026-house-tn-02",
@@ -8994,7 +11689,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.987,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.96,
+    "t1": 0.9615373239,
+    "t0": 0.987
+   }
   },
   {
    "race_id": "2026-house-tn-03",
@@ -9010,7 +11712,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.967,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.964,
+    "t1": 0.967,
+    "t0": 0.967
+   }
   },
   {
    "race_id": "2026-house-tn-04",
@@ -9026,7 +11735,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": false,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.98,
+   "winner_p": {
+    "t30": 0.0217928229,
+    "t7": 0.0111277997,
+    "t1": 0.015,
+    "t0": 0.023
+   }
   },
   {
    "race_id": "2026-house-tn-05",
@@ -9042,7 +11758,14 @@
    "band_t0": "between",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.89,
+   "winner_p": {
+    "t30": 0.9,
+    "t7": 0.88,
+    "t1": 0.9299999999999999,
+    "t0": 0.89
+   }
   },
   {
    "race_id": "2026-house-tn-06",
@@ -9058,7 +11781,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9715803922,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.9400000024,
+    "t1": 0.9715803922,
+    "t0": 0.9715803922
+   }
   },
   {
    "race_id": "2026-house-tn-07",
@@ -9074,7 +11804,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.95,
+   "winner_p": {
+    "t30": 0.974,
+    "t7": 0.965,
+    "t1": 0.967,
+    "t0": 0.95
+   }
   },
   {
    "race_id": "2026-house-tn-08",
@@ -9090,7 +11827,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9721057623,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.975,
+    "t1": 0.963,
+    "t0": 0.9721057623
+   }
   },
   {
    "race_id": "2026-house-tn-09",
@@ -9106,7 +11850,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.8399999994,
+   "winner_p": {
+    "t30": 0.86,
+    "t7": 0.79,
+    "t1": 0.83,
+    "t0": 0.8399999994
+   }
   },
   {
    "race_id": "2026-house-tx-01",
@@ -9122,7 +11873,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.972,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.973,
+    "t1": 0.972,
+    "t0": 0.972
+   }
   },
   {
    "race_id": "2026-house-tx-02",
@@ -9138,7 +11896,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.95,
+   "winner_p": {
+    "t30": 0.9260917965,
+    "t7": 0.92,
+    "t1": 0.94,
+    "t0": 0.95
+   }
   },
   {
    "race_id": "2026-house-tx-03",
@@ -9154,7 +11919,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.936,
+   "winner_p": {
+    "t30": 0.94,
+    "t7": 0.952,
+    "t1": 0.947,
+    "t0": 0.936
+   }
   },
   {
    "race_id": "2026-house-tx-04",
@@ -9170,7 +11942,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9809999922,
+   "winner_p": {
+    "t30": 0.94,
+    "t7": 0.9439999882,
+    "t1": 0.9439999882,
+    "t0": 0.9809999922
+   }
   },
   {
    "race_id": "2026-house-tx-05",
@@ -9186,7 +11965,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.969,
+   "winner_p": {
+    "t30": 0.9689866421,
+    "t7": 0.974,
+    "t1": 0.966,
+    "t0": 0.969
+   }
   },
   {
    "race_id": "2026-house-tx-06",
@@ -9202,7 +11988,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9689999777,
+   "winner_p": {
+    "t30": 0.9570668785,
+    "t7": 0.988,
+    "t1": 0.986,
+    "t0": 0.9689999777
+   }
   },
   {
    "race_id": "2026-house-tx-07",
@@ -9218,7 +12011,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.98,
+   "winner_p": {
+    "t30": 0.962,
+    "t7": 0.965,
+    "t1": 0.98,
+    "t0": 0.98
+   }
   },
   {
    "race_id": "2026-house-tx-08",
@@ -9234,7 +12034,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.983,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.95,
+    "t1": 0.983,
+    "t0": 0.983
+   }
   },
   {
    "race_id": "2026-house-tx-09",
@@ -9250,7 +12057,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": false,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.730000007,
+   "winner_p": {
+    "t30": 0.13,
+    "t7": 0.23,
+    "t1": 0.26,
+    "t0": 0.2699999995
+   }
   },
   {
    "race_id": "2026-house-tx-10",
@@ -9266,7 +12080,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9299999999999999,
+   "winner_p": {
+    "t30": 0.9,
+    "t7": 0.91,
+    "t1": 0.94,
+    "t0": 0.9299999999999999
+   }
   },
   {
    "race_id": "2026-house-tx-11",
@@ -9282,7 +12103,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9779999992,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.969,
+    "t1": 0.9779999992,
+    "t0": 0.9779999992
+   }
   },
   {
    "race_id": "2026-house-tx-12",
@@ -9298,7 +12126,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.969,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.97,
+    "t1": 0.953,
+    "t0": 0.969
+   }
   },
   {
    "race_id": "2026-house-tx-13",
@@ -9314,7 +12149,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.976,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.9925,
+    "t1": 0.975,
+    "t0": 0.976
+   }
   },
   {
    "race_id": "2026-house-tx-14",
@@ -9330,7 +12172,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.976,
+   "winner_p": {
+    "t30": 0.94,
+    "t7": 0.9701,
+    "t1": 0.948,
+    "t0": 0.976
+   }
   },
   {
    "race_id": "2026-house-tx-15",
@@ -9346,7 +12195,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9099999972,
+   "winner_p": {
+    "t30": 0.79,
+    "t7": 0.81,
+    "t1": 0.889999911,
+    "t0": 0.9099999972
+   }
   },
   {
    "race_id": "2026-house-tx-16",
@@ -9362,7 +12218,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.98,
+   "winner_p": {
+    "t30": 0.979,
+    "t7": 0.9671125,
+    "t1": 0.98,
+    "t0": 0.98
+   }
   },
   {
    "race_id": "2026-house-tx-17",
@@ -9378,7 +12241,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.968,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.959,
+    "t1": 0.974,
+    "t0": 0.968
+   }
   },
   {
    "race_id": "2026-house-tx-18",
@@ -9394,7 +12264,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.98,
+   "winner_p": {
+    "t30": 0.947,
+    "t7": 0.999,
+    "t1": 0.98,
+    "t0": 0.98
+   }
   },
   {
    "race_id": "2026-house-tx-19",
@@ -9410,7 +12287,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.983,
+   "winner_p": {
+    "t30": 0.9886215865,
+    "t7": 0.97532,
+    "t1": 0.978,
+    "t0": 0.983
+   }
   },
   {
    "race_id": "2026-house-tx-20",
@@ -9426,7 +12310,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.974,
+   "winner_p": {
+    "t30": 0.94,
+    "t7": 0.969,
+    "t1": 0.974,
+    "t0": 0.974
+   }
   },
   {
    "race_id": "2026-house-tx-21",
@@ -9442,7 +12333,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9719996073,
+   "winner_p": {
+    "t30": 0.94,
+    "t7": 0.947,
+    "t1": 0.975,
+    "t0": 0.9719996073
+   }
   },
   {
    "race_id": "2026-house-tx-22",
@@ -9458,7 +12356,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.94,
+   "winner_p": {
+    "t30": 0.92,
+    "t7": 0.94,
+    "t1": 0.9400000023,
+    "t0": 0.94
+   }
   },
   {
    "race_id": "2026-house-tx-23",
@@ -9474,7 +12379,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": false,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.6299998362,
+   "winner_p": {
+    "t30": 0.38,
+    "t7": 0.42000000000000004,
+    "t1": 0.46,
+    "t0": 0.36
+   }
   },
   {
    "race_id": "2026-house-tx-24",
@@ -9490,7 +12402,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.95,
+   "winner_p": {
+    "t30": 0.91,
+    "t7": 0.93,
+    "t1": 0.96,
+    "t0": 0.95
+   }
   },
   {
    "race_id": "2026-house-tx-25",
@@ -9506,7 +12425,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.952,
+   "winner_p": {
+    "t30": 0.938,
+    "t7": 0.961,
+    "t1": 0.958,
+    "t0": 0.952
+   }
   },
   {
    "race_id": "2026-house-tx-26",
@@ -9522,7 +12448,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.985,
+   "winner_p": {
+    "t30": 0.967511875,
+    "t7": 0.988,
+    "t1": 0.9722397207,
+    "t0": 0.985
+   }
   },
   {
    "race_id": "2026-house-tx-27",
@@ -9538,7 +12471,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9789999997,
+   "winner_p": {
+    "t30": 0.94,
+    "t7": 0.948,
+    "t1": 0.973,
+    "t0": 0.9789999997
+   }
   },
   {
    "race_id": "2026-house-tx-28",
@@ -9554,7 +12494,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.93,
+   "winner_p": {
+    "t30": 0.9,
+    "t7": 0.92,
+    "t1": 0.93,
+    "t0": 0.93
+   }
   },
   {
    "race_id": "2026-house-tx-29",
@@ -9570,7 +12517,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.97,
+   "winner_p": {
+    "t30": 0.958,
+    "t7": 0.973,
+    "t1": 0.975,
+    "t0": 0.97
+   }
   },
   {
    "race_id": "2026-house-tx-30",
@@ -9586,7 +12540,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.988,
+   "winner_p": {
+    "t30": 0.958,
+    "t7": 0.947,
+    "t1": 0.988,
+    "t0": 0.988
+   }
   },
   {
    "race_id": "2026-house-tx-31",
@@ -9602,7 +12563,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.93,
+   "winner_p": {
+    "t30": 0.94,
+    "t7": 0.94,
+    "t1": 0.94,
+    "t0": 0.93
+   }
   },
   {
    "race_id": "2026-house-tx-32",
@@ -9618,7 +12586,14 @@
    "band_t0": "between",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.86,
+   "winner_p": {
+    "t30": 0.9,
+    "t7": 0.87,
+    "t1": 0.86,
+    "t0": 0.86
+   }
   },
   {
    "race_id": "2026-house-tx-33",
@@ -9634,7 +12609,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9869493177,
+   "winner_p": {
+    "t30": 0.958,
+    "t7": 0.973,
+    "t1": 0.9869493177,
+    "t0": 0.9869493177
+   }
   },
   {
    "race_id": "2026-house-tx-34",
@@ -9650,7 +12632,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.92,
+   "winner_p": {
+    "t30": 0.8299999967,
+    "t7": 0.87,
+    "t1": 0.89,
+    "t0": 0.92
+   }
   },
   {
    "race_id": "2026-house-tx-35",
@@ -9666,7 +12655,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.72,
+   "winner_p": {
+    "t30": 0.59,
+    "t7": 0.6699999999999999,
+    "t1": 0.72,
+    "t0": 0.72
+   }
   },
   {
    "race_id": "2026-house-tx-36",
@@ -9682,7 +12678,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9770000002,
+   "winner_p": {
+    "t30": 0.92,
+    "t7": 0.95,
+    "t1": 0.973,
+    "t0": 0.9770000002
+   }
   },
   {
    "race_id": "2026-house-tx-37",
@@ -9698,7 +12701,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.98,
+   "winner_p": {
+    "t30": 0.9680933333,
+    "t7": 0.982,
+    "t1": 0.981,
+    "t0": 0.98
+   }
   },
   {
    "race_id": "2026-house-tx-38",
@@ -9714,7 +12724,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9659999973,
+   "winner_p": {
+    "t30": 0.9,
+    "t7": 0.958,
+    "t1": 0.9739999994,
+    "t0": 0.9659999973
+   }
   },
   {
    "race_id": "2026-house-ut-01",
@@ -9730,7 +12747,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.993,
+   "winner_p": {
+    "t30": 0.965,
+    "t7": 0.951,
+    "t1": 0.993,
+    "t0": 0.993
+   }
   },
   {
    "race_id": "2026-house-ut-02",
@@ -9746,7 +12770,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.948,
+   "winner_p": {
+    "t30": 0.95,
+    "t7": 0.95,
+    "t1": 0.94,
+    "t0": 0.948
+   }
   },
   {
    "race_id": "2026-house-ut-03",
@@ -9762,7 +12793,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9821341176,
+   "winner_p": {
+    "t30": 0.97,
+    "t7": 0.966,
+    "t1": 0.9841666667,
+    "t0": 0.9821341176
+   }
   },
   {
    "race_id": "2026-house-ut-04",
@@ -9778,7 +12816,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.971,
+   "winner_p": {
+    "t30": 0.945047619,
+    "t7": 0.9589999897,
+    "t1": 0.9589999998,
+    "t0": 0.971
+   }
   },
   {
    "race_id": "2026-house-va-01",
@@ -9794,7 +12839,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.76,
+   "winner_p": {
+    "t30": 0.5,
+    "t7": 0.64,
+    "t1": 0.64,
+    "t0": 0.76
+   }
   },
   {
    "race_id": "2026-house-va-02",
@@ -9810,7 +12862,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.95,
+   "winner_p": {
+    "t30": 0.81,
+    "t7": 0.9099999986,
+    "t1": 0.9,
+    "t0": 0.95
+   }
   },
   {
    "race_id": "2026-house-va-03",
@@ -9826,7 +12885,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.994,
+   "winner_p": {
+    "t30": 0.931,
+    "t7": 0.958,
+    "t1": 0.997,
+    "t0": 0.994
+   }
   },
   {
    "race_id": "2026-house-va-04",
@@ -9842,7 +12908,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.988,
+   "winner_p": {
+    "t30": 0.98,
+    "t7": 0.969,
+    "t1": 0.988,
+    "t0": 0.988
+   }
   },
   {
    "race_id": "2026-house-va-05",
@@ -9858,7 +12931,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.61,
+   "winner_p": {
+    "t30": 0.79,
+    "t7": 0.678899989,
+    "t1": 0.64,
+    "t0": 0.61
+   }
   },
   {
    "race_id": "2026-house-va-06",
@@ -9874,7 +12954,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.94,
+   "winner_p": {
+    "t30": 0.9299999218,
+    "t7": 0.94,
+    "t1": 0.94,
+    "t0": 0.94
+   }
   },
   {
    "race_id": "2026-house-va-07",
@@ -9890,7 +12977,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.967,
+   "winner_p": {
+    "t30": 0.954,
+    "t7": 0.9759999856,
+    "t1": 0.967,
+    "t0": 0.967
+   }
   },
   {
    "race_id": "2026-house-va-08",
@@ -9906,7 +13000,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.984,
+   "winner_p": {
+    "t30": 0.9456,
+    "t7": 0.9456,
+    "t1": 0.989,
+    "t0": 0.984
+   }
   },
   {
    "race_id": "2026-house-va-09",
@@ -9922,7 +13023,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.978,
+   "winner_p": {
+    "t30": 0.955,
+    "t7": 0.967,
+    "t1": 0.9749499643,
+    "t0": 0.978
+   }
   },
   {
    "race_id": "2026-house-va-10",
@@ -9938,7 +13046,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.982,
+   "winner_p": {
+    "t30": 0.97,
+    "t7": 0.983,
+    "t1": 0.971,
+    "t0": 0.982
+   }
   },
   {
    "race_id": "2026-house-va-11",
@@ -9954,7 +13069,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9726415101,
+   "winner_p": {
+    "t30": 0.9760000003,
+    "t7": 0.967,
+    "t1": 0.9726415101,
+    "t0": 0.9726415101
+   }
   },
   {
    "race_id": "2026-house-vt-al",
@@ -9970,7 +13092,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.98,
+   "winner_p": {
+    "t30": 0.95865,
+    "t7": 0.9713691872,
+    "t1": 0.986,
+    "t0": 0.98
+   }
   },
   {
    "race_id": "2026-house-wa-01",
@@ -9986,7 +13115,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9819999411,
+   "winner_p": {
+    "t30": 0.972001883,
+    "t7": 0.956999998,
+    "t1": 0.9819999411,
+    "t0": 0.9819999411
+   }
   },
   {
    "race_id": "2026-house-wa-02",
@@ -10002,7 +13138,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.961,
+   "winner_p": {
+    "t30": 0.9410000000000001,
+    "t7": 0.9410000000000001,
+    "t1": 0.961,
+    "t0": 0.961
+   }
   },
   {
    "race_id": "2026-house-wa-03",
@@ -10018,7 +13161,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.91,
+   "winner_p": {
+    "t30": 0.9,
+    "t7": 0.8899999954,
+    "t1": 0.9,
+    "t0": 0.91
+   }
   },
   {
    "race_id": "2026-house-wa-04",
@@ -10034,7 +13184,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.94,
+   "winner_p": {
+    "t30": 0.9171428571,
+    "t7": 0.89,
+    "t1": 0.94,
+    "t0": 0.94
+   }
   },
   {
    "race_id": "2026-house-wa-05",
@@ -10050,7 +13207,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.7799999781,
+   "winner_p": {
+    "t30": 0.81,
+    "t7": 0.85,
+    "t1": 0.854,
+    "t0": 0.7799999781
+   }
   },
   {
    "race_id": "2026-house-wa-06",
@@ -10066,7 +13230,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.997,
+   "winner_p": {
+    "t30": 0.982,
+    "t7": 0.9734916582,
+    "t1": 0.995,
+    "t0": 0.997
+   }
   },
   {
    "race_id": "2026-house-wa-07",
@@ -10082,7 +13253,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.988,
+   "winner_p": {
+    "t30": 0.959,
+    "t7": 0.959,
+    "t1": 0.9610000002,
+    "t0": 0.988
+   }
   },
   {
    "race_id": "2026-house-wa-08",
@@ -10098,7 +13276,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.968541272,
+   "winner_p": {
+    "t30": 0.9834294396,
+    "t7": 0.9655455297,
+    "t1": 0.979,
+    "t0": 0.968541272
+   }
   },
   {
    "race_id": "2026-house-wa-09",
@@ -10114,7 +13299,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9859999997,
+   "winner_p": {
+    "t30": 0.9565652174,
+    "t7": 0.978,
+    "t1": 0.987,
+    "t0": 0.9859999997
+   }
   },
   {
    "race_id": "2026-house-wa-10",
@@ -10130,7 +13322,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.989,
+   "winner_p": {
+    "t30": 0.94,
+    "t7": 0.94,
+    "t1": 0.995,
+    "t0": 0.989
+   }
   },
   {
    "race_id": "2026-house-wi-01",
@@ -10146,7 +13345,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.51,
+   "winner_p": {
+    "t30": 0.35,
+    "t7": 0.43999999999999995,
+    "t1": 0.5099999949,
+    "t0": 0.51
+   }
   },
   {
    "race_id": "2026-house-wi-02",
@@ -10162,7 +13368,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.991,
+   "winner_p": {
+    "t30": 0.981,
+    "t7": 0.9731113931,
+    "t1": 0.988,
+    "t0": 0.991
+   }
   },
   {
    "race_id": "2026-house-wi-03",
@@ -10178,7 +13391,14 @@
    "band_t0": "between",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.89,
+   "winner_p": {
+    "t30": 0.72,
+    "t7": 0.7799999813,
+    "t1": 0.8700000022000001,
+    "t0": 0.89
+   }
   },
   {
    "race_id": "2026-house-wi-04",
@@ -10194,7 +13414,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9813725492,
+   "winner_p": {
+    "t30": 0.965,
+    "t7": 0.964,
+    "t1": 0.9849999884,
+    "t0": 0.9813725492
+   }
   },
   {
    "race_id": "2026-house-wi-05",
@@ -10210,7 +13437,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9779999996,
+   "winner_p": {
+    "t30": 0.958,
+    "t7": 0.966,
+    "t1": 0.970431831,
+    "t0": 0.9779999996
+   }
   },
   {
    "race_id": "2026-house-wi-06",
@@ -10226,7 +13460,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.93,
+   "winner_p": {
+    "t30": 0.92,
+    "t7": 0.91,
+    "t1": 0.9299999999999999,
+    "t0": 0.93
+   }
   },
   {
    "race_id": "2026-house-wi-07",
@@ -10242,7 +13483,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.94,
+   "winner_p": {
+    "t30": 0.94,
+    "t7": 0.94,
+    "t1": 0.9400000024,
+    "t0": 0.94
+   }
   },
   {
    "race_id": "2026-house-wi-08",
@@ -10258,7 +13506,14 @@
    "band_t0": "between",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.89,
+   "winner_p": {
+    "t30": 0.88,
+    "t7": 0.89,
+    "t1": 0.9,
+    "t0": 0.89
+   }
   },
   {
    "race_id": "2026-house-wv-01",
@@ -10274,7 +13529,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9830000001,
+   "winner_p": {
+    "t30": 0.977,
+    "t7": 0.953,
+    "t1": 0.9830000001,
+    "t0": 0.9830000001
+   }
   },
   {
    "race_id": "2026-house-wv-02",
@@ -10290,7 +13552,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9849999985,
+   "winner_p": {
+    "t30": 0.965,
+    "t7": 0.9719999852,
+    "t1": 0.972,
+    "t0": 0.9849999985
+   }
   },
   {
    "race_id": "2026-house-wy-al",
@@ -10306,7 +13575,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9779998924,
+   "winner_p": {
+    "t30": 0.978,
+    "t7": 0.955,
+    "t1": 0.947,
+    "t0": 0.9779998924
+   }
   },
   {
    "race_id": "2026-senate-ak",
@@ -10322,7 +13598,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.7,
+   "winner_p": {
+    "t30": 0.72,
+    "t7": 0.74,
+    "t1": 0.72,
+    "t0": 0.7
+   }
   },
   {
    "race_id": "2026-senate-al",
@@ -10338,7 +13621,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.983,
+   "winner_p": {
+    "t30": 0.98,
+    "t7": 0.9939999998,
+    "t1": 0.989,
+    "t0": 0.983
+   }
   },
   {
    "race_id": "2026-senate-ar",
@@ -10354,7 +13644,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9720000002,
+   "winner_p": {
+    "t30": 0.933,
+    "t7": 0.9450000014,
+    "t1": 0.96,
+    "t0": 0.9720000002
+   }
   },
   {
    "race_id": "2026-senate-co",
@@ -10370,7 +13667,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.99,
+   "winner_p": {
+    "t30": 0.9695891147,
+    "t7": 0.986,
+    "t1": 0.992,
+    "t0": 0.99
+   }
   },
   {
    "race_id": "2026-senate-de",
@@ -10386,7 +13690,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.986,
+   "winner_p": {
+    "t30": 0.98,
+    "t7": 0.976,
+    "t1": 0.991,
+    "t0": 0.986
+   }
   },
   {
    "race_id": "2026-senate-fl",
@@ -10402,7 +13713,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9099999993,
+   "winner_p": {
+    "t30": 0.91,
+    "t7": 0.9,
+    "t1": 0.87,
+    "t0": 0.9099999993
+   }
   },
   {
    "race_id": "2026-senate-ga",
@@ -10418,7 +13736,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.974,
+   "winner_p": {
+    "t30": 0.97,
+    "t7": 0.963,
+    "t1": 0.975,
+    "t0": 0.974
+   }
   },
   {
    "race_id": "2026-senate-ia",
@@ -10434,7 +13759,14 @@
    "band_t0": null,
    "contested_t0": null,
    "favorite_won_t0": null,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": null,
+   "winner_p": {
+    "t30": 0.41000000000000003,
+    "t7": 0.42000000000000004,
+    "t1": 0.5099999987,
+    "t0": 0.5
+   }
   },
   {
    "race_id": "2026-senate-id",
@@ -10450,7 +13782,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.969,
+   "winner_p": {
+    "t30": 0.9582307692,
+    "t7": 0.947,
+    "t1": 0.969,
+    "t0": 0.969
+   }
   },
   {
    "race_id": "2026-senate-il",
@@ -10466,7 +13805,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.99,
+   "winner_p": {
+    "t30": 0.974,
+    "t7": 0.971,
+    "t1": 0.992,
+    "t0": 0.99
+   }
   },
   {
    "race_id": "2026-senate-ks",
@@ -10482,7 +13828,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.6499999961,
+   "winner_p": {
+    "t30": 0.32999999999999996,
+    "t7": 0.3899999999,
+    "t1": 0.61,
+    "t0": 0.6499999961
+   }
   },
   {
    "race_id": "2026-senate-ky",
@@ -10498,7 +13851,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.971,
+   "winner_p": {
+    "t30": 0.969,
+    "t7": 0.971,
+    "t1": 0.963,
+    "t0": 0.971
+   }
   },
   {
    "race_id": "2026-senate-la",
@@ -10514,7 +13874,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.8499999994,
+   "winner_p": {
+    "t30": 0.92,
+    "t7": 0.9,
+    "t1": 0.86,
+    "t0": 0.8499999994
+   }
   },
   {
    "race_id": "2026-senate-ma",
@@ -10530,7 +13897,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.987,
+   "winner_p": {
+    "t30": 0.977,
+    "t7": 0.9889999996,
+    "t1": 0.997,
+    "t0": 0.987
+   }
   },
   {
    "race_id": "2026-senate-me",
@@ -10546,7 +13920,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.69,
+   "winner_p": {
+    "t30": 0.5800000009999999,
+    "t7": 0.6299998362,
+    "t1": 0.7399998816,
+    "t0": 0.69
+   }
   },
   {
    "race_id": "2026-senate-mi",
@@ -10562,7 +13943,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.7699999989,
+   "winner_p": {
+    "t30": 0.7299999942,
+    "t7": 0.6999999977,
+    "t1": 0.8,
+    "t0": 0.7699999989
+   }
   },
   {
    "race_id": "2026-senate-mn",
@@ -10578,7 +13966,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.92,
+   "winner_p": {
+    "t30": 0.88,
+    "t7": 0.86,
+    "t1": 0.93,
+    "t0": 0.92
+   }
   },
   {
    "race_id": "2026-senate-ms",
@@ -10594,7 +13989,14 @@
    "band_t0": "between",
    "contested_t0": false,
    "favorite_won_t0": false,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.869999998,
+   "winner_p": {
+    "t30": 0.08999999999999997,
+    "t7": 0.13,
+    "t1": 0.14,
+    "t0": 0.13
+   }
   },
   {
    "race_id": "2026-senate-mt",
@@ -10610,7 +14012,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.934485043,
+   "winner_p": {
+    "t30": 0.9199999963,
+    "t7": 0.9299999999999999,
+    "t1": 0.91,
+    "t0": 0.934485043
+   }
   },
   {
    "race_id": "2026-senate-nc",
@@ -10626,7 +14035,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9849999659,
+   "winner_p": {
+    "t30": 0.97,
+    "t7": 0.964,
+    "t1": 0.976,
+    "t0": 0.9849999659
+   }
   },
   {
    "race_id": "2026-senate-ne",
@@ -10642,7 +14058,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.73,
+   "winner_p": {
+    "t30": 0.72,
+    "t7": 0.7299999942,
+    "t1": 0.7199999839,
+    "t0": 0.73
+   }
   },
   {
    "race_id": "2026-senate-nh",
@@ -10658,7 +14081,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.96,
+   "winner_p": {
+    "t30": 0.8699993651,
+    "t7": 0.9100000072,
+    "t1": 0.95,
+    "t0": 0.96
+   }
   },
   {
    "race_id": "2026-senate-nj",
@@ -10674,7 +14104,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.985,
+   "winner_p": {
+    "t30": 0.983,
+    "t7": 0.976,
+    "t1": 0.988,
+    "t0": 0.985
+   }
   },
   {
    "race_id": "2026-senate-nm",
@@ -10690,7 +14127,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.987,
+   "winner_p": {
+    "t30": 0.9789994821,
+    "t7": 0.982,
+    "t1": 0.9904937823,
+    "t0": 0.987
+   }
   },
   {
    "race_id": "2026-senate-oh",
@@ -10706,7 +14150,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.72,
+   "winner_p": {
+    "t30": 0.61,
+    "t7": 0.69,
+    "t1": 0.7199999942,
+    "t0": 0.72
+   }
   },
   {
    "race_id": "2026-senate-ok",
@@ -10722,7 +14173,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.985,
+   "winner_p": {
+    "t30": 0.974,
+    "t7": 0.9700000006,
+    "t1": 0.973,
+    "t0": 0.985
+   }
   },
   {
    "race_id": "2026-senate-or",
@@ -10738,7 +14196,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.993,
+   "winner_p": {
+    "t30": 0.971,
+    "t7": 0.99,
+    "t1": 0.99,
+    "t0": 0.993
+   }
   },
   {
    "race_id": "2026-senate-ri",
@@ -10754,7 +14219,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.996,
+   "winner_p": {
+    "t30": 0.994,
+    "t7": 0.986,
+    "t1": 0.995,
+    "t0": 0.996
+   }
   },
   {
    "race_id": "2026-senate-sc",
@@ -10770,7 +14242,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": false,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.7099998509,
+   "winner_p": {
+    "t30": 0.15,
+    "t7": 0.20999999999999996,
+    "t1": 0.33,
+    "t0": 0.3
+   }
   },
   {
    "race_id": "2026-senate-sd",
@@ -10786,7 +14265,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9509999977,
+   "winner_p": {
+    "t30": 0.942,
+    "t7": 0.951,
+    "t1": 0.949,
+    "t0": 0.9509999977
+   }
   },
   {
    "race_id": "2026-senate-tn",
@@ -10802,7 +14288,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.982,
+   "winner_p": {
+    "t30": 0.96,
+    "t7": 0.96,
+    "t1": 0.9830000001,
+    "t0": 0.982
+   }
   },
   {
    "race_id": "2026-senate-tx",
@@ -10818,7 +14311,14 @@
    "band_t0": "contested",
    "contested_t0": true,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.7599999953,
+   "winner_p": {
+    "t30": 0.64,
+    "t7": 0.68,
+    "t1": 0.75,
+    "t0": 0.7599999953
+   }
   },
   {
    "race_id": "2026-senate-va",
@@ -10834,7 +14334,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.993,
+   "winner_p": {
+    "t30": 0.98,
+    "t7": 0.992,
+    "t1": 0.992,
+    "t0": 0.993
+   }
   },
   {
    "race_id": "2026-senate-wv",
@@ -10850,7 +14357,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.986,
+   "winner_p": {
+    "t30": 0.989,
+    "t7": 0.974814564,
+    "t1": 0.99,
+    "t0": 0.986
+   }
   },
   {
    "race_id": "2026-senate-wy",
@@ -10866,7 +14380,14 @@
    "band_t0": "safe",
    "contested_t0": false,
    "favorite_won_t0": true,
-   "gap_t0": null
+   "gap_t0": null,
+   "favorite_p_t0": 0.9889999997,
+   "winner_p": {
+    "t30": 0.979,
+    "t7": 0.979,
+    "t1": 0.992,
+    "t0": 0.9889999997
+   }
   }
  ],
  "contracts": [

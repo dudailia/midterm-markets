@@ -163,3 +163,14 @@ def test_site_data_main_refuses_fixture_rows(tmp_path, monkeypatch, contracts, s
     with pytest.raises(site_data.SyntheticInputError):
         site_data.main()
     assert not (tmp_path / "out").exists()
+
+
+def test_race_fields_reproduce_safe_share_and_contested(bundle):
+    races = [r for r in bundle["races"] if r["favorite_p_t0"] is not None]
+    assert len(races) == bundle["headline"]["share_safe"]["n"]
+    safe = sum(r["favorite_p_t0"] >= 0.90 for r in races)
+    assert safe / len(races) == pytest.approx(bundle["headline"]["share_safe"]["value"])
+    for r in races:
+        assert r["contested_t0"] == (r["favorite_p_t0"] < 0.85)
+        if r["favorite_won_t0"]:
+            assert r["winner_p"]["t0"] == r["favorite_p_t0"]

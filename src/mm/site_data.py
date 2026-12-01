@@ -138,6 +138,8 @@ def build_bundle(summary: dict, press: list[dict], research_commit: str):
                                                    "contested_t0", "favorite_won_t0", "gap_t0")})
         if isinstance(r["district"], int) and not isinstance(r["district"], bool):
             t.trace.append([["races", i, "district"], ["races", i, "district"]])
+        bundle["races"][-1]["favorite_p_t0"] = t.copy(["races", i, "favorite_p_t0"], ["races", i, "favorite_p_t0"])
+        bundle["races"][-1]["winner_p"] = t.copy(["races", i, "winner_p"], ["races", i, "winner_p"])
     for i, c in enumerate(summary["contracts"]):
         bundle["contracts"].append({
             "id": c["id"], "venue": c["venue"], "race_id": c["race_id"], "outcome_label": c["outcome_label"], "won": c["won"],

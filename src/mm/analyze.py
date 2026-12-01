@@ -222,6 +222,7 @@ def main():
     rob_hist, _, _ = core(contracts, "included_24h", "p_hist")
 
     # per-race and per-contract rows for the site bundle
+    winner_p = {c["race_id"]: {s: c["p"][s] for s in ("t30", "t7", "t1", "t0")} for c in contracts if c["won"]}
     race_rows = []
     for rid in sorted(races_built):
         rb = races_built[rid]
@@ -231,7 +232,9 @@ def main():
                           "venues": ["polymarket"], "favorite_status_t0": f["status"],
                           "favorite_price_t0": f.get("price"), "band_t0": f.get("band"),
                           "contested_t0": f.get("band") == "contested" if f["status"] == "ok" else None,
-                          "favorite_won_t0": f.get("won") if f["status"] == "ok" else None, "gap_t0": None})
+                          "favorite_won_t0": f.get("won") if f["status"] == "ok" else None, "gap_t0": None,
+                          "favorite_p_t0": f.get("price") if f["status"] == "ok" else None,
+                          "winner_p": winner_p.get(rid, {s: None for s in ("t30", "t7", "t1", "t0")})})
     contract_rows = [{"id": c["contract_id"], "venue": "polymarket", "race_id": c["race_id"],
                       "outcome_label": c["outcome_label"], "won": c["won"],
                       "p": {s: c["p"][s] for s in ("t30", "t7", "t1", "t0")},
