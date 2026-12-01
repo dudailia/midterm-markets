@@ -164,7 +164,7 @@ def main():
     # Generated outputs (rebuilt by make) may differ in timestamps; code, schema and the plan must be committed.
     generated = ("results/", "data/universe/", "data/manifest/", "data/logs/")
     dirty = "\n".join(line for line in git("status", "--porcelain", "--untracked-files=no").splitlines()
-                      if not line[3:].startswith(generated))
+                      if not line.split(maxsplit=1)[-1].startswith(generated))
     if dirty and os.environ.get("ALLOW_DIRTY") != "1":
         sys.exit(f"refusing: tracked files have uncommitted changes, so research_commit would not be exact:\n{dirty}")
     commit = git("rev-parse", "HEAD")
