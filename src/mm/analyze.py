@@ -90,7 +90,7 @@ def h1_block(fav):
             return np.nan
         return sample[c, 0].mean() - sample[:, 0].mean()
 
-    lo, hi = stats.bootstrap(lambda s: diff(s), [data], n_boot=N_BOOT, seed=SEED)
+    lo, hi, n_undefined = stats.bootstrap_with_count(lambda s: diff(s), [data], n_boot=N_BOOT, seed=SEED)
     d = acc_c["value"] - acc_all["value"]
     if share_safe["value"] > 0.5 and hi < 0:
         verdict = "supported"
@@ -100,7 +100,8 @@ def h1_block(fav):
         verdict = "not-supported"
     return {"share_safe": share_safe, "accuracy_all": acc_all, "accuracy_contested": acc_c,
             "accuracy_safe": acc_s, "accuracy_between": acc_b,
-            "diff_contested_minus_all": {"value": d, "ci": [lo, hi], "n_boot": N_BOOT, "seed": SEED},
+            "diff_contested_minus_all": {"value": d, "ci": [lo, hi], "n_boot": N_BOOT, "seed": SEED,
+                                         "n_resamples_without_contested": n_undefined},
             "n_ties": sum(1 for f in fav.values() if f["status"] == "tie"), "verdict": verdict}
 
 

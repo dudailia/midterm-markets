@@ -2,8 +2,8 @@
  "meta": {
   "prereg_tag": "prereg-v1",
   "prereg_commit": "6865964350472b64f7509befc4a795b1b6658f52",
-  "analysis_commit": "3e08fbf386d73f70f53091e1a6c51e64d2445f3e",
-  "generated_at": "2026-12-01T04:05:11.543885Z",
+  "analysis_commit": "64f53e7a8df8ff387b20d52cb7bdd393a4a1c96d",
+  "generated_at": "2026-12-01T04:11:09.747496Z",
   "data_pulled_at": "2026-12-01T03:24:04.335117+00:00",
   "data_pull_started_at": "2026-12-01T03:19:35.288874+00:00",
   "snapshots": {
@@ -97,7 +97,8 @@
      -0.15852531901379985
     ],
     "n_boot": 10000,
-    "seed": 20261103
+    "seed": 20261103,
+    "n_resamples_without_contested": 0
    },
    "n_ties": 1,
    "verdict": "supported"
@@ -1834,7 +1835,8 @@
       -0.15852531901379985
      ],
      "n_boot": 10000,
-     "seed": 20261103
+     "seed": 20261103,
+     "n_resamples_without_contested": 0
     },
     "n_ties": 1,
     "verdict": "supported"
@@ -2348,7 +2350,8 @@
       -0.14414524844933405
      ],
      "n_boot": 10000,
-     "seed": 20261103
+     "seed": 20261103,
+     "n_resamples_without_contested": 0
     },
     "n_ties": 0,
     "verdict": "supported"

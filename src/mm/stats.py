@@ -119,9 +119,18 @@ def mde_overconfidence(p, alpha=0.05, power=0.80, sims=2000, seed=20261103, step
 
 def bootstrap(stat_fn, groups, n_boot=10_000, seed=20261103):
     """Percentile bootstrap. `groups` is a list of arrays resampled independently; stat_fn(*samples) -> float."""
+    lo, hi, _ = bootstrap_with_count(stat_fn, groups, n_boot, seed)
+    return lo, hi
+
+
+def bootstrap_with_count(stat_fn, groups, n_boot=10_000, seed=20261103):
+    """As bootstrap(), also returning how many resamples gave an undefined statistic (NaN); those are dropped."""
     rng = np.random.default_rng(seed)
     vals = np.empty(n_boot)
     for i in range(n_boot):
         samples = [g[rng.integers(0, len(g), len(g))] for g in groups]
         vals[i] = stat_fn(*samples)
-    return float(np.percentile(vals, 2.5)), float(np.percentile(vals, 97.5))
+    ok = vals[~np.isnan(vals)]
+    if len(ok) == 0:
+        return float("nan"), float("nan"), int(n_boot)
+    return float(np.percentile(ok, 2.5)), float(np.percentile(ok, 97.5)), int(n_boot - len(ok))
