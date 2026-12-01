@@ -1,0 +1,7 @@
+stage,reason,count
+build,no_trade_24h_before_t0,250
+build,race_tie_t0,1
+listing,duplicate_event,54
+listing,never_traded,3392
+listing,out_of_scope_event,764
+listing,unsettled,2
