@@ -6,7 +6,8 @@ pairing is written to results/site/trace.json (the trace test checks it).
 Refuses to write when:
   - any input row is marked synthetic or comes from a fixture (synthetic gate)
   - summary.json is marked synthetic
-  - tracked files in the research repo have uncommitted changes (so research_commit is exact)
+  - tracked code, schema or plan files have uncommitted changes (so research_commit is exact);
+    generated outputs under results/ and data/ are allowed to differ, since make rebuilds them
 
 Output: $SITE_DATA_DIR/midterm-markets.json and midterm-markets-series.json
 (default ~/iliaduda-site/public/data), plus a copy under results/site/.
@@ -160,7 +161,10 @@ def main():
     summary = json.loads((RESULTS / "summary.json").read_text())
     rows = json.loads((DERIVED / "contracts.json").read_text())
     check_inputs(summary, rows)
-    dirty = git("status", "--porcelain", "--untracked-files=no")
+    # Generated outputs (rebuilt by make) may differ in timestamps; code, schema and the plan must be committed.
+    generated = ("results/", "data/universe/", "data/manifest/", "data/logs/")
+    dirty = "\n".join(line for line in git("status", "--porcelain", "--untracked-files=no").splitlines()
+                      if not line[3:].startswith(generated))
     if dirty and os.environ.get("ALLOW_DIRTY") != "1":
         sys.exit(f"refusing: tracked files have uncommitted changes, so research_commit would not be exact:\n{dirty}")
     commit = git("rev-parse", "HEAD")
