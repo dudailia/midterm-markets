@@ -1,0 +1,90 @@
+# midterm-markets
+
+How accurate was Polymarket at the 2026 US midterms once the races that were never in doubt are set aside?
+
+This is a small pre-registered study on real data. The plan, thresholds and tests were frozen in [`PREREGISTRATION.md`](PREREGISTRATION.md) at the tag [`prereg-v1`](https://github.com/dudailia/midterm-markets/tree/prereg-v1) before any price was analyzed. Changes after the tag are in [`DEVIATIONS.md`](DEVIATIONS.md).
+
+Nothing here is investment advice. Nobody traded on this. The study is about market accuracy, not parties or candidates.
+
+## Why the headline number misleads
+
+After election night, the venues and the press reported that market favorites won about 98% of settled races. Polymarket's own figure was 419 of 426 settled markets.
+
+On Polymarket's Senate, House and governor race-winner markets, priced at the last trade before the first polls closed (2026-11-03 18:00 ET), the favorite won 477 of 502 races: **95.0%** (95% interval 92.8% to 96.6%). The set of markets and the snapshot differ from the press figures, so the two numbers are not directly comparable.
+
+Most of those races were never close. 400 of the 502 (79.7%) had a favorite priced at 0.90 or higher, and the favorite won 399 of them. In the 75 races where the favorite was priced below 0.85, the favorite won 53: **70.7%** (59.6% to 79.8%).
+
+![Favorites won 95% of races; in contested races, 71%](results/figures/a-safe-vs-contested.png)
+
+## Method
+
+- **Venue.** Polymarket, international exchange, through its public Gamma, Data and CLOB APIs. Kalshi was dropped because its API terms limit use to a member's own trading. Polymarket US is a separate exchange and is not covered.
+- **Markets.** Race-winner markets for the 2026-11-03 general election: 35 Senate, 36 governor and 432 House races. One event per race. Contracts that never traded (placeholder outcomes) are excluded. So are unsettled ones (MN-01) and those with no trade in the 24 hours before T-0. That leaves 810 contracts in 503 races.
+- **Price.** Last trade at or before each snapshot, from Polymarket's trade records, with a trade on the NO token converted to 1 minus its price. Snapshots: T-0 = 2026-11-03 18:00 ET, and 1, 7 and 30 days before.
+- **Groups.** A race is safe when its favorite is priced at 0.90 or higher, and contested when the favorite is below 0.85.
+- **Outcomes.** Each contract's settlement (exactly 0 or 1). It matched the on-chain payout for all 1,060 traded contracts. In a random sample of 20 races (seed 20261104), every settlement matched AP-attributed reporting ([`results/groundtruth_check.csv`](results/groundtruth_check.csv)).
+- **Metrics.** Directional accuracy with Wilson intervals, Brier score, log loss, 10-bin reliability diagram, Murphy decomposition, Spiegelhalter calibration test, bootstrap intervals (10,000 resamples, seed 20261103).
+
+## Results
+
+All numbers are at T-0 and come from [`results/summary.json`](results/summary.json).
+
+| | Contracts | Brier | Log loss | Reliability | Resolution |
+| - | - | - | - | - | - |
+| All | 810 | 0.042 | 0.151 | 0.003 | 0.212 |
+| Contested races | 154 | 0.174 | 0.523 | 0.013 | 0.089 |
+| Safe races | 600 | 0.004 | | | |
+
+A coin flip scores 0.25 on Brier.
+
+**H1, the headline is mostly safe seats: supported.** 79.7% of races were safe at T-0. Accuracy in contested races was 24.4 points below overall accuracy (95% bootstrap interval 15.9 to 33.5 points below).
+
+**H2, calibration in contested races: inconclusive (low power).** Contested contracts averaged a price of 0.487 and won 48.7% of the time. The Spiegelhalter test finds no significant miscalibration (z = -1.44, p = 0.15). But with 154 contracts, the smallest overconfidence the test detects with 80% power is 0.11, which is above the pre-registered bar of 0.10. So the test cannot rule out a miscalibration of about that size.
+
+![Reliability diagram at T-0](results/figures/b-reliability-t0.png)
+
+**H3, thin markets are worse: inconclusive (low power).** Contested contracts split into three groups by 24-hour volume before T-0. The thinnest third had a lower Brier score than the thickest (0.143 against 0.178). The difference, -0.035, has a 95% interval of -0.096 to 0.027, which includes zero. The data do not show thin markets doing worse; the point estimate goes the other way.
+
+**H4, cross-venue comparison:** dropped before the tag, with Kalshi.
+
+**Over time.** Favorite accuracy across all races rose from 93.4% at T-30 to 95.0% at T-0. In contested races it was 67.9% at T-30 and 70.7% at T-0. The set of contested races changes between snapshots.
+
+![The eventual winner's price from T-30 to T-0](results/figures/c-convergence.png)
+
+**Secondary checks** (pre-registered, not used for verdicts): with a 168-hour no-trade window instead of 24 hours, and with Polymarket's own price-history series in place of the last trade, all three verdicts stay the same.
+
+## Limitations
+
+- **Power.** Only 75 races were contested at T-0, with 154 contracts. H2 and H3 are inconclusive for that reason, and the intervals are wide.
+- **Thin markets.** Many House contracts traded little. 250 traded contracts had no trade in the 24 hours before T-0 and are left out of the contract-level results. Their races still count for the race-level favorite. The median included contract's last trade was about 2.9 hours before T-0.
+- **One venue, one market set.** Polymarket lists different races from other venues, and the press figures use different market sets and snapshots, so the 95.0% here and the reported 98% are not computed on the same races.
+- **Exchange coverage.** Polymarket international only. Polymarket US is not covered.
+- **Ties.** The Iowa Senate race had both contracts at exactly 0.50 at T-0 and is left out of race-level accuracy, as pre-registered.
+- **Price series.** Polymarket's price-history endpoint has no documented definition. Its range and point-in-time forms disagree by up to 0.04 on the same 5-minute bucket. It is used only for the secondary check and the price paths, never for a verdict.
+- **Independence.** Contracts in the same race are not independent (their prices roughly sum to one), and the tests treat them as if they were.
+
+## Reproduce
+
+Python 3.12 and [uv](https://docs.astral.sh/uv/).
+
+```
+uv sync
+make all      # data, build, analyze, figures, site-data, test
+make test     # the test suite alone
+```
+
+Raw API responses are not in this repo (Polymarket's terms; see `data/raw/`, which is gitignored). [`data/manifest/polymarket.jsonl`](data/manifest/polymarket.jsonl) lists every request, with URL, parameters, fetch time and the SHA-256 of the response. `make data` is resume-safe and re-fetches what is missing. Polymarket keeps 5-minute price history for about 60 days, so a fresh pull after early December 2026 will not recover the 5-minute series around T-30. The trade records behind every verdict are kept much longer.
+
+Tests: the site bundle's numbers trace to `summary.json`; the site-data step refuses synthetic or fixture input; settlements are exactly 0 or 1; no price uses information after its snapshot; the bundle validates against [`SCHEMA.md`](SCHEMA.md).
+
+## Files
+
+- [`PREREGISTRATION.md`](PREREGISTRATION.md), [`DEVIATIONS.md`](DEVIATIONS.md), [`DECISIONS.md`](DECISIONS.md)
+- [`results/summary.json`](results/summary.json): every number in this README and on the site
+- [`results/exclusions.csv`](results/exclusions.csv) and [`results/exclusions_counts.csv`](results/exclusions_counts.csv)
+- [`results/groundtruth_check.csv`](results/groundtruth_check.csv)
+- [`src/mm/`](src/mm/): pull, build, statistics, analysis, figures, site bundle
+
+Code under the MIT licence. Polymarket data remains subject to Polymarket's terms.
+
+Ilia Duda, [iliaduda.com](https://iliaduda.com)
