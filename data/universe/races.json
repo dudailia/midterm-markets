@@ -1,0 +1,4026 @@
+{
+ "2026-governor-ak": {
+  "office": "governor",
+  "state": "AK",
+  "district": null,
+  "label": "AK Governor",
+  "event_id": "59234",
+  "event_slug": "alaska-governor-election-winner"
+ },
+ "2026-governor-al": {
+  "office": "governor",
+  "state": "AL",
+  "district": null,
+  "label": "AL Governor",
+  "event_id": "57154",
+  "event_slug": "alabama-governor-winner-2026"
+ },
+ "2026-governor-ar": {
+  "office": "governor",
+  "state": "AR",
+  "district": null,
+  "label": "AR Governor",
+  "event_id": "57155",
+  "event_slug": "arkansas-governor-winner-2026"
+ },
+ "2026-governor-az": {
+  "office": "governor",
+  "state": "AZ",
+  "district": null,
+  "label": "AZ Governor",
+  "event_id": "57141",
+  "event_slug": "arizona-governor-winner-2026"
+ },
+ "2026-governor-ca": {
+  "office": "governor",
+  "state": "CA",
+  "district": null,
+  "label": "CA Governor",
+  "event_id": "57096",
+  "event_slug": "california-governor-election-2026"
+ },
+ "2026-governor-co": {
+  "office": "governor",
+  "state": "CO",
+  "district": null,
+  "label": "CO Governor",
+  "event_id": "57156",
+  "event_slug": "colorado-governor-winner-2026"
+ },
+ "2026-governor-ct": {
+  "office": "governor",
+  "state": "CT",
+  "district": null,
+  "label": "CT Governor",
+  "event_id": "57159",
+  "event_slug": "connecticut-governor-winner-2026"
+ },
+ "2026-governor-fl": {
+  "office": "governor",
+  "state": "FL",
+  "district": null,
+  "label": "FL Governor",
+  "event_id": "57160",
+  "event_slug": "florida-governor-winner-2026"
+ },
+ "2026-governor-ga": {
+  "office": "governor",
+  "state": "GA",
+  "district": null,
+  "label": "GA Governor",
+  "event_id": "57161",
+  "event_slug": "georgia-governor-winner-2026"
+ },
+ "2026-governor-hi": {
+  "office": "governor",
+  "state": "HI",
+  "district": null,
+  "label": "HI Governor",
+  "event_id": "57162",
+  "event_slug": "hawaii-governor-winner-2026"
+ },
+ "2026-governor-ia": {
+  "office": "governor",
+  "state": "IA",
+  "district": null,
+  "label": "IA Governor",
+  "event_id": "57169",
+  "event_slug": "iowa-governor-winner-2026"
+ },
+ "2026-governor-id": {
+  "office": "governor",
+  "state": "ID",
+  "district": null,
+  "label": "ID Governor",
+  "event_id": "57163",
+  "event_slug": "idaho-governor-winner-2026"
+ },
+ "2026-governor-il": {
+  "office": "governor",
+  "state": "IL",
+  "district": null,
+  "label": "IL Governor",
+  "event_id": "57164",
+  "event_slug": "illinois-governor-winner-2026"
+ },
+ "2026-governor-ks": {
+  "office": "governor",
+  "state": "KS",
+  "district": null,
+  "label": "KS Governor",
+  "event_id": "57172",
+  "event_slug": "kansas-governor-winner-2026"
+ },
+ "2026-governor-ma": {
+  "office": "governor",
+  "state": "MA",
+  "district": null,
+  "label": "MA Governor",
+  "event_id": "57175",
+  "event_slug": "massachusetts-governor-winner-2026"
+ },
+ "2026-governor-md": {
+  "office": "governor",
+  "state": "MD",
+  "district": null,
+  "label": "MD Governor",
+  "event_id": "57174",
+  "event_slug": "maryland-governor-winner-2026"
+ },
+ "2026-governor-me": {
+  "office": "governor",
+  "state": "ME",
+  "district": null,
+  "label": "ME Governor",
+  "event_id": "57173",
+  "event_slug": "maine-governor-winner-2026"
+ },
+ "2026-governor-mi": {
+  "office": "governor",
+  "state": "MI",
+  "district": null,
+  "label": "MI Governor",
+  "event_id": "57176",
+  "event_slug": "michigan-governor-winner-2026"
+ },
+ "2026-governor-mn": {
+  "office": "governor",
+  "state": "MN",
+  "district": null,
+  "label": "MN Governor",
+  "event_id": "57177",
+  "event_slug": "minnesota-governor-winner-2026"
+ },
+ "2026-governor-ne": {
+  "office": "governor",
+  "state": "NE",
+  "district": null,
+  "label": "NE Governor",
+  "event_id": "57178",
+  "event_slug": "nebraska-governor-winner-2026"
+ },
+ "2026-governor-nh": {
+  "office": "governor",
+  "state": "NH",
+  "district": null,
+  "label": "NH Governor",
+  "event_id": "57182",
+  "event_slug": "new-hampshire-governor-winner-2026"
+ },
+ "2026-governor-nm": {
+  "office": "governor",
+  "state": "NM",
+  "district": null,
+  "label": "NM Governor",
+  "event_id": "57183",
+  "event_slug": "new-mexico-governor-winner-2026"
+ },
+ "2026-governor-nv": {
+  "office": "governor",
+  "state": "NV",
+  "district": null,
+  "label": "NV Governor",
+  "event_id": "57181",
+  "event_slug": "nevada-governor-winner-2026"
+ },
+ "2026-governor-ny": {
+  "office": "governor",
+  "state": "NY",
+  "district": null,
+  "label": "NY Governor",
+  "event_id": "57184",
+  "event_slug": "new-york-governor-winner-2026"
+ },
+ "2026-governor-oh": {
+  "office": "governor",
+  "state": "OH",
+  "district": null,
+  "label": "OH Governor",
+  "event_id": "57185",
+  "event_slug": "ohio-governor-winner-2026"
+ },
+ "2026-governor-ok": {
+  "office": "governor",
+  "state": "OK",
+  "district": null,
+  "label": "OK Governor",
+  "event_id": "57186",
+  "event_slug": "oklahoma-governor-winner-2026"
+ },
+ "2026-governor-or": {
+  "office": "governor",
+  "state": "OR",
+  "district": null,
+  "label": "OR Governor",
+  "event_id": "57187",
+  "event_slug": "oregon-governor-winner-2026"
+ },
+ "2026-governor-pa": {
+  "office": "governor",
+  "state": "PA",
+  "district": null,
+  "label": "PA Governor",
+  "event_id": "57206",
+  "event_slug": "pennsylvania-governor-winner-2026"
+ },
+ "2026-governor-ri": {
+  "office": "governor",
+  "state": "RI",
+  "district": null,
+  "label": "RI Governor",
+  "event_id": "57207",
+  "event_slug": "rhode-island-governor-winner-2026"
+ },
+ "2026-governor-sc": {
+  "office": "governor",
+  "state": "SC",
+  "district": null,
+  "label": "SC Governor",
+  "event_id": "57208",
+  "event_slug": "south-carolina-governor-winner-2026"
+ },
+ "2026-governor-sd": {
+  "office": "governor",
+  "state": "SD",
+  "district": null,
+  "label": "SD Governor",
+  "event_id": "57209",
+  "event_slug": "south-dakota-governor-winner-2026"
+ },
+ "2026-governor-tn": {
+  "office": "governor",
+  "state": "TN",
+  "district": null,
+  "label": "TN Governor",
+  "event_id": "57210",
+  "event_slug": "tennessee-governor-winner-2026"
+ },
+ "2026-governor-tx": {
+  "office": "governor",
+  "state": "TX",
+  "district": null,
+  "label": "TX Governor",
+  "event_id": "57222",
+  "event_slug": "texas-governor-winner-2026"
+ },
+ "2026-governor-vt": {
+  "office": "governor",
+  "state": "VT",
+  "district": null,
+  "label": "VT Governor",
+  "event_id": "57225",
+  "event_slug": "vermont-governor-winner-2026"
+ },
+ "2026-governor-wi": {
+  "office": "governor",
+  "state": "WI",
+  "district": null,
+  "label": "WI Governor",
+  "event_id": "57226",
+  "event_slug": "wisconsin-governor-winner-2026"
+ },
+ "2026-governor-wy": {
+  "office": "governor",
+  "state": "WY",
+  "district": null,
+  "label": "WY Governor",
+  "event_id": "57227",
+  "event_slug": "wyoming-governor-winner-2026"
+ },
+ "2026-house-ak-al": {
+  "office": "house",
+  "state": "AK",
+  "district": 0,
+  "label": "AK-AL House",
+  "event_id": "190688",
+  "event_slug": "ak-al-house-election-winner"
+ },
+ "2026-house-al-01": {
+  "office": "house",
+  "state": "AL",
+  "district": 1,
+  "label": "AL-01 House",
+  "event_id": "190871",
+  "event_slug": "al-01-house-election-winner"
+ },
+ "2026-house-al-02": {
+  "office": "house",
+  "state": "AL",
+  "district": 2,
+  "label": "AL-02 House",
+  "event_id": "190872",
+  "event_slug": "al-02-house-election-winner"
+ },
+ "2026-house-al-03": {
+  "office": "house",
+  "state": "AL",
+  "district": 3,
+  "label": "AL-03 House",
+  "event_id": "190873",
+  "event_slug": "al-03-house-election-winner"
+ },
+ "2026-house-al-04": {
+  "office": "house",
+  "state": "AL",
+  "district": 4,
+  "label": "AL-04 House",
+  "event_id": "190874",
+  "event_slug": "al-04-house-election-winner"
+ },
+ "2026-house-al-05": {
+  "office": "house",
+  "state": "AL",
+  "district": 5,
+  "label": "AL-05 House",
+  "event_id": "190875",
+  "event_slug": "al-05-house-election-winner"
+ },
+ "2026-house-al-06": {
+  "office": "house",
+  "state": "AL",
+  "district": 6,
+  "label": "AL-06 House",
+  "event_id": "190876",
+  "event_slug": "al-06-house-election-winner"
+ },
+ "2026-house-al-07": {
+  "office": "house",
+  "state": "AL",
+  "district": 7,
+  "label": "AL-07 House",
+  "event_id": "190877",
+  "event_slug": "al-07-house-election-winner"
+ },
+ "2026-house-ar-01": {
+  "office": "house",
+  "state": "AR",
+  "district": 1,
+  "label": "AR-01 House",
+  "event_id": "190878",
+  "event_slug": "ar-01-house-election-winner"
+ },
+ "2026-house-ar-02": {
+  "office": "house",
+  "state": "AR",
+  "district": 2,
+  "label": "AR-02 House",
+  "event_id": "190879",
+  "event_slug": "ar-02-house-election-winner"
+ },
+ "2026-house-ar-03": {
+  "office": "house",
+  "state": "AR",
+  "district": 3,
+  "label": "AR-03 House",
+  "event_id": "190880",
+  "event_slug": "ar-03-house-election-winner"
+ },
+ "2026-house-ar-04": {
+  "office": "house",
+  "state": "AR",
+  "district": 4,
+  "label": "AR-04 House",
+  "event_id": "190881",
+  "event_slug": "ar-04-house-election-winner"
+ },
+ "2026-house-az-01": {
+  "office": "house",
+  "state": "AZ",
+  "district": 1,
+  "label": "AZ-01 House",
+  "event_id": "106050",
+  "event_slug": "az-01-house-election-winner"
+ },
+ "2026-house-az-02": {
+  "office": "house",
+  "state": "AZ",
+  "district": 2,
+  "label": "AZ-02 House",
+  "event_id": "106055",
+  "event_slug": "az-02-house-election-winner"
+ },
+ "2026-house-az-03": {
+  "office": "house",
+  "state": "AZ",
+  "district": 3,
+  "label": "AZ-03 House",
+  "event_id": "190882",
+  "event_slug": "az-03-house-election-winner"
+ },
+ "2026-house-az-04": {
+  "office": "house",
+  "state": "AZ",
+  "district": 4,
+  "label": "AZ-04 House",
+  "event_id": "190884",
+  "event_slug": "az-04-house-election-winner"
+ },
+ "2026-house-az-05": {
+  "office": "house",
+  "state": "AZ",
+  "district": 5,
+  "label": "AZ-05 House",
+  "event_id": "190888",
+  "event_slug": "az-05-house-election-winner"
+ },
+ "2026-house-az-06": {
+  "office": "house",
+  "state": "AZ",
+  "district": 6,
+  "label": "AZ-06 House",
+  "event_id": "106056",
+  "event_slug": "az-06-house-election-winner"
+ },
+ "2026-house-az-07": {
+  "office": "house",
+  "state": "AZ",
+  "district": 7,
+  "label": "AZ-07 House",
+  "event_id": "190889",
+  "event_slug": "az-07-house-election-winner"
+ },
+ "2026-house-az-08": {
+  "office": "house",
+  "state": "AZ",
+  "district": 8,
+  "label": "AZ-08 House",
+  "event_id": "190890",
+  "event_slug": "az-08-house-election-winner"
+ },
+ "2026-house-az-09": {
+  "office": "house",
+  "state": "AZ",
+  "district": 9,
+  "label": "AZ-09 House",
+  "event_id": "190891",
+  "event_slug": "az-09-house-election-winner"
+ },
+ "2026-house-ca-01": {
+  "office": "house",
+  "state": "CA",
+  "district": 1,
+  "label": "CA-01 House",
+  "event_id": "190892",
+  "event_slug": "ca-01-house-election-winner"
+ },
+ "2026-house-ca-02": {
+  "office": "house",
+  "state": "CA",
+  "district": 2,
+  "label": "CA-02 House",
+  "event_id": "190893",
+  "event_slug": "ca-02-house-election-winner"
+ },
+ "2026-house-ca-03": {
+  "office": "house",
+  "state": "CA",
+  "district": 3,
+  "label": "CA-03 House",
+  "event_id": "190894",
+  "event_slug": "ca-03-house-election-winner"
+ },
+ "2026-house-ca-04": {
+  "office": "house",
+  "state": "CA",
+  "district": 4,
+  "label": "CA-04 House",
+  "event_id": "190895",
+  "event_slug": "ca-04-house-election-winner"
+ },
+ "2026-house-ca-05": {
+  "office": "house",
+  "state": "CA",
+  "district": 5,
+  "label": "CA-05 House",
+  "event_id": "190896",
+  "event_slug": "ca-05-house-election-winner"
+ },
+ "2026-house-ca-06": {
+  "office": "house",
+  "state": "CA",
+  "district": 6,
+  "label": "CA-06 House",
+  "event_id": "190897",
+  "event_slug": "ca-06-house-election-winner"
+ },
+ "2026-house-ca-07": {
+  "office": "house",
+  "state": "CA",
+  "district": 7,
+  "label": "CA-07 House",
+  "event_id": "674585",
+  "event_slug": "ca-07-house-election-winner-by-individual-20260706153650362"
+ },
+ "2026-house-ca-08": {
+  "office": "house",
+  "state": "CA",
+  "district": 8,
+  "label": "CA-08 House",
+  "event_id": "190899",
+  "event_slug": "ca-08-house-election-winner"
+ },
+ "2026-house-ca-09": {
+  "office": "house",
+  "state": "CA",
+  "district": 9,
+  "label": "CA-09 House",
+  "event_id": "190900",
+  "event_slug": "ca-09-house-election-winner"
+ },
+ "2026-house-ca-10": {
+  "office": "house",
+  "state": "CA",
+  "district": 10,
+  "label": "CA-10 House",
+  "event_id": "190901",
+  "event_slug": "ca-10-house-election-winner"
+ },
+ "2026-house-ca-11": {
+  "office": "house",
+  "state": "CA",
+  "district": 11,
+  "label": "CA-11 House",
+  "event_id": "686285",
+  "event_slug": "ca-11-house-election-winner-individual-20260710015446690"
+ },
+ "2026-house-ca-12": {
+  "office": "house",
+  "state": "CA",
+  "district": 12,
+  "label": "CA-12 House",
+  "event_id": "190903",
+  "event_slug": "ca-12-house-election-winner"
+ },
+ "2026-house-ca-13": {
+  "office": "house",
+  "state": "CA",
+  "district": 13,
+  "label": "CA-13 House",
+  "event_id": "106057",
+  "event_slug": "ca-13-house-election-winner"
+ },
+ "2026-house-ca-14": {
+  "office": "house",
+  "state": "CA",
+  "district": 14,
+  "label": "CA-14 House",
+  "event_id": "190904",
+  "event_slug": "ca-14-house-election-winner"
+ },
+ "2026-house-ca-15": {
+  "office": "house",
+  "state": "CA",
+  "district": 15,
+  "label": "CA-15 House",
+  "event_id": "190905",
+  "event_slug": "ca-15-house-election-winner"
+ },
+ "2026-house-ca-16": {
+  "office": "house",
+  "state": "CA",
+  "district": 16,
+  "label": "CA-16 House",
+  "event_id": "190906",
+  "event_slug": "ca-16-house-election-winner"
+ },
+ "2026-house-ca-17": {
+  "office": "house",
+  "state": "CA",
+  "district": 17,
+  "label": "CA-17 House",
+  "event_id": "131745",
+  "event_slug": "ca-17-house-election-winner"
+ },
+ "2026-house-ca-18": {
+  "office": "house",
+  "state": "CA",
+  "district": 18,
+  "label": "CA-18 House",
+  "event_id": "190907",
+  "event_slug": "ca-18-house-election-winner"
+ },
+ "2026-house-ca-19": {
+  "office": "house",
+  "state": "CA",
+  "district": 19,
+  "label": "CA-19 House",
+  "event_id": "190908",
+  "event_slug": "ca-19-house-election-winner"
+ },
+ "2026-house-ca-20": {
+  "office": "house",
+  "state": "CA",
+  "district": 20,
+  "label": "CA-20 House",
+  "event_id": "190909",
+  "event_slug": "ca-20-house-election-winner"
+ },
+ "2026-house-ca-21": {
+  "office": "house",
+  "state": "CA",
+  "district": 21,
+  "label": "CA-21 House",
+  "event_id": "190910",
+  "event_slug": "ca-21-house-election-winner"
+ },
+ "2026-house-ca-22": {
+  "office": "house",
+  "state": "CA",
+  "district": 22,
+  "label": "CA-22 House",
+  "event_id": "90270",
+  "event_slug": "which-party-will-win-the-house-race-for-the-ca-22-seat"
+ },
+ "2026-house-ca-23": {
+  "office": "house",
+  "state": "CA",
+  "district": 23,
+  "label": "CA-23 House",
+  "event_id": "190911",
+  "event_slug": "ca-23-house-election-winner"
+ },
+ "2026-house-ca-24": {
+  "office": "house",
+  "state": "CA",
+  "district": 24,
+  "label": "CA-24 House",
+  "event_id": "190912",
+  "event_slug": "ca-24-house-election-winner"
+ },
+ "2026-house-ca-25": {
+  "office": "house",
+  "state": "CA",
+  "district": 25,
+  "label": "CA-25 House",
+  "event_id": "190913",
+  "event_slug": "ca-25-house-election-winner"
+ },
+ "2026-house-ca-26": {
+  "office": "house",
+  "state": "CA",
+  "district": 26,
+  "label": "CA-26 House",
+  "event_id": "190914",
+  "event_slug": "ca-26-house-election-winner"
+ },
+ "2026-house-ca-27": {
+  "office": "house",
+  "state": "CA",
+  "district": 27,
+  "label": "CA-27 House",
+  "event_id": "90272",
+  "event_slug": "which-party-will-win-the-house-race-for-the-ca-27-seat"
+ },
+ "2026-house-ca-28": {
+  "office": "house",
+  "state": "CA",
+  "district": 28,
+  "label": "CA-28 House",
+  "event_id": "190915",
+  "event_slug": "ca-28-house-election-winner"
+ },
+ "2026-house-ca-29": {
+  "office": "house",
+  "state": "CA",
+  "district": 29,
+  "label": "CA-29 House",
+  "event_id": "190916",
+  "event_slug": "ca-29-house-election-winner"
+ },
+ "2026-house-ca-30": {
+  "office": "house",
+  "state": "CA",
+  "district": 30,
+  "label": "CA-30 House",
+  "event_id": "190917",
+  "event_slug": "ca-30-house-election-winner"
+ },
+ "2026-house-ca-31": {
+  "office": "house",
+  "state": "CA",
+  "district": 31,
+  "label": "CA-31 House",
+  "event_id": "190918",
+  "event_slug": "ca-31-house-election-winner"
+ },
+ "2026-house-ca-32": {
+  "office": "house",
+  "state": "CA",
+  "district": 32,
+  "label": "CA-32 House",
+  "event_id": "190919",
+  "event_slug": "ca-32-house-election-winner"
+ },
+ "2026-house-ca-33": {
+  "office": "house",
+  "state": "CA",
+  "district": 33,
+  "label": "CA-33 House",
+  "event_id": "190920",
+  "event_slug": "ca-33-house-election-winner"
+ },
+ "2026-house-ca-34": {
+  "office": "house",
+  "state": "CA",
+  "district": 34,
+  "label": "CA-34 House",
+  "event_id": "190921",
+  "event_slug": "ca-34-house-election-winner"
+ },
+ "2026-house-ca-35": {
+  "office": "house",
+  "state": "CA",
+  "district": 35,
+  "label": "CA-35 House",
+  "event_id": "190922",
+  "event_slug": "ca-35-house-election-winner"
+ },
+ "2026-house-ca-36": {
+  "office": "house",
+  "state": "CA",
+  "district": 36,
+  "label": "CA-36 House",
+  "event_id": "190923",
+  "event_slug": "ca-36-house-election-winner"
+ },
+ "2026-house-ca-37": {
+  "office": "house",
+  "state": "CA",
+  "district": 37,
+  "label": "CA-37 House",
+  "event_id": "686320",
+  "event_slug": "ca-37-house-election-winner-individual-20260710020839627"
+ },
+ "2026-house-ca-38": {
+  "office": "house",
+  "state": "CA",
+  "district": 38,
+  "label": "CA-38 House",
+  "event_id": "190925",
+  "event_slug": "ca-38-house-election-winner"
+ },
+ "2026-house-ca-39": {
+  "office": "house",
+  "state": "CA",
+  "district": 39,
+  "label": "CA-39 House",
+  "event_id": "190926",
+  "event_slug": "ca-39-house-election-winner"
+ },
+ "2026-house-ca-40": {
+  "office": "house",
+  "state": "CA",
+  "district": 40,
+  "label": "CA-40 House",
+  "event_id": "686321",
+  "event_slug": "ca-40-house-election-winner-individual-20260710020901480"
+ },
+ "2026-house-ca-41": {
+  "office": "house",
+  "state": "CA",
+  "district": 41,
+  "label": "CA-41 House",
+  "event_id": "191376",
+  "event_slug": "ca-41-house-election-winner"
+ },
+ "2026-house-ca-42": {
+  "office": "house",
+  "state": "CA",
+  "district": 42,
+  "label": "CA-42 House",
+  "event_id": "191377",
+  "event_slug": "ca-42-house-election-winner"
+ },
+ "2026-house-ca-43": {
+  "office": "house",
+  "state": "CA",
+  "district": 43,
+  "label": "CA-43 House",
+  "event_id": "191378",
+  "event_slug": "ca-43-house-election-winner"
+ },
+ "2026-house-ca-44": {
+  "office": "house",
+  "state": "CA",
+  "district": 44,
+  "label": "CA-44 House",
+  "event_id": "191379",
+  "event_slug": "ca-44-house-election-winner"
+ },
+ "2026-house-ca-45": {
+  "office": "house",
+  "state": "CA",
+  "district": 45,
+  "label": "CA-45 House",
+  "event_id": "191380",
+  "event_slug": "ca-45-house-election-winner"
+ },
+ "2026-house-ca-46": {
+  "office": "house",
+  "state": "CA",
+  "district": 46,
+  "label": "CA-46 House",
+  "event_id": "191381",
+  "event_slug": "ca-46-house-election-winner"
+ },
+ "2026-house-ca-47": {
+  "office": "house",
+  "state": "CA",
+  "district": 47,
+  "label": "CA-47 House",
+  "event_id": "191382",
+  "event_slug": "ca-47-house-election-winner"
+ },
+ "2026-house-ca-48": {
+  "office": "house",
+  "state": "CA",
+  "district": 48,
+  "label": "CA-48 House",
+  "event_id": "191383",
+  "event_slug": "ca-48-house-election-winner"
+ },
+ "2026-house-ca-49": {
+  "office": "house",
+  "state": "CA",
+  "district": 49,
+  "label": "CA-49 House",
+  "event_id": "191384",
+  "event_slug": "ca-49-house-election-winner"
+ },
+ "2026-house-ca-50": {
+  "office": "house",
+  "state": "CA",
+  "district": 50,
+  "label": "CA-50 House",
+  "event_id": "191385",
+  "event_slug": "ca-50-house-election-winner"
+ },
+ "2026-house-ca-51": {
+  "office": "house",
+  "state": "CA",
+  "district": 51,
+  "label": "CA-51 House",
+  "event_id": "191386",
+  "event_slug": "ca-51-house-election-winner"
+ },
+ "2026-house-ca-52": {
+  "office": "house",
+  "state": "CA",
+  "district": 52,
+  "label": "CA-52 House",
+  "event_id": "191387",
+  "event_slug": "ca-52-house-election-winner"
+ },
+ "2026-house-co-01": {
+  "office": "house",
+  "state": "CO",
+  "district": 1,
+  "label": "CO-01 House",
+  "event_id": "191388",
+  "event_slug": "co-01-house-election-winner"
+ },
+ "2026-house-co-02": {
+  "office": "house",
+  "state": "CO",
+  "district": 2,
+  "label": "CO-02 House",
+  "event_id": "191389",
+  "event_slug": "co-02-house-election-winner"
+ },
+ "2026-house-co-03": {
+  "office": "house",
+  "state": "CO",
+  "district": 3,
+  "label": "CO-03 House",
+  "event_id": "106058",
+  "event_slug": "co-03-house-election-winner"
+ },
+ "2026-house-co-04": {
+  "office": "house",
+  "state": "CO",
+  "district": 4,
+  "label": "CO-04 House",
+  "event_id": "191390",
+  "event_slug": "co-04-house-election-winner"
+ },
+ "2026-house-co-05": {
+  "office": "house",
+  "state": "CO",
+  "district": 5,
+  "label": "CO-05 House",
+  "event_id": "191391",
+  "event_slug": "co-05-house-election-winner"
+ },
+ "2026-house-co-06": {
+  "office": "house",
+  "state": "CO",
+  "district": 6,
+  "label": "CO-06 House",
+  "event_id": "191392",
+  "event_slug": "co-06-house-election-winner"
+ },
+ "2026-house-co-07": {
+  "office": "house",
+  "state": "CO",
+  "district": 7,
+  "label": "CO-07 House",
+  "event_id": "191393",
+  "event_slug": "co-07-house-election-winner"
+ },
+ "2026-house-co-08": {
+  "office": "house",
+  "state": "CO",
+  "district": 8,
+  "label": "CO-08 House",
+  "event_id": "106059",
+  "event_slug": "co-08-house-election-winner"
+ },
+ "2026-house-ct-01": {
+  "office": "house",
+  "state": "CT",
+  "district": 1,
+  "label": "CT-01 House",
+  "event_id": "191394",
+  "event_slug": "ct-01-house-election-winner"
+ },
+ "2026-house-ct-02": {
+  "office": "house",
+  "state": "CT",
+  "district": 2,
+  "label": "CT-02 House",
+  "event_id": "191395",
+  "event_slug": "ct-02-house-election-winner"
+ },
+ "2026-house-ct-03": {
+  "office": "house",
+  "state": "CT",
+  "district": 3,
+  "label": "CT-03 House",
+  "event_id": "191396",
+  "event_slug": "ct-03-house-election-winner"
+ },
+ "2026-house-ct-04": {
+  "office": "house",
+  "state": "CT",
+  "district": 4,
+  "label": "CT-04 House",
+  "event_id": "191397",
+  "event_slug": "ct-04-house-election-winner"
+ },
+ "2026-house-ct-05": {
+  "office": "house",
+  "state": "CT",
+  "district": 5,
+  "label": "CT-05 House",
+  "event_id": "106067",
+  "event_slug": "ct-05-house-election-winner"
+ },
+ "2026-house-de-al": {
+  "office": "house",
+  "state": "DE",
+  "district": 0,
+  "label": "DE-AL House",
+  "event_id": "191398",
+  "event_slug": "de-al-house-election-winner"
+ },
+ "2026-house-fl-01": {
+  "office": "house",
+  "state": "FL",
+  "district": 1,
+  "label": "FL-01 House",
+  "event_id": "191399",
+  "event_slug": "fl-01-house-election-winner"
+ },
+ "2026-house-fl-02": {
+  "office": "house",
+  "state": "FL",
+  "district": 2,
+  "label": "FL-02 House",
+  "event_id": "191400",
+  "event_slug": "fl-02-house-election-winner"
+ },
+ "2026-house-fl-03": {
+  "office": "house",
+  "state": "FL",
+  "district": 3,
+  "label": "FL-03 House",
+  "event_id": "191401",
+  "event_slug": "fl-03-house-election-winner"
+ },
+ "2026-house-fl-04": {
+  "office": "house",
+  "state": "FL",
+  "district": 4,
+  "label": "FL-04 House",
+  "event_id": "191402",
+  "event_slug": "fl-04-house-election-winner"
+ },
+ "2026-house-fl-05": {
+  "office": "house",
+  "state": "FL",
+  "district": 5,
+  "label": "FL-05 House",
+  "event_id": "191403",
+  "event_slug": "fl-05-house-election-winner"
+ },
+ "2026-house-fl-06": {
+  "office": "house",
+  "state": "FL",
+  "district": 6,
+  "label": "FL-06 House",
+  "event_id": "191404",
+  "event_slug": "fl-06-house-election-winner"
+ },
+ "2026-house-fl-07": {
+  "office": "house",
+  "state": "FL",
+  "district": 7,
+  "label": "FL-07 House",
+  "event_id": "191405",
+  "event_slug": "fl-07-house-election-winner"
+ },
+ "2026-house-fl-08": {
+  "office": "house",
+  "state": "FL",
+  "district": 8,
+  "label": "FL-08 House",
+  "event_id": "191406",
+  "event_slug": "fl-08-house-election-winner"
+ },
+ "2026-house-fl-09": {
+  "office": "house",
+  "state": "FL",
+  "district": 9,
+  "label": "FL-09 House",
+  "event_id": "191407",
+  "event_slug": "fl-09-house-election-winner"
+ },
+ "2026-house-fl-10": {
+  "office": "house",
+  "state": "FL",
+  "district": 10,
+  "label": "FL-10 House",
+  "event_id": "191408",
+  "event_slug": "fl-10-house-election-winner"
+ },
+ "2026-house-fl-11": {
+  "office": "house",
+  "state": "FL",
+  "district": 11,
+  "label": "FL-11 House",
+  "event_id": "191409",
+  "event_slug": "fl-11-house-election-winner"
+ },
+ "2026-house-fl-12": {
+  "office": "house",
+  "state": "FL",
+  "district": 12,
+  "label": "FL-12 House",
+  "event_id": "191410",
+  "event_slug": "fl-12-house-election-winner"
+ },
+ "2026-house-fl-13": {
+  "office": "house",
+  "state": "FL",
+  "district": 13,
+  "label": "FL-13 House",
+  "event_id": "106073",
+  "event_slug": "fl-13-house-election-winner"
+ },
+ "2026-house-fl-14": {
+  "office": "house",
+  "state": "FL",
+  "district": 14,
+  "label": "FL-14 House",
+  "event_id": "191411",
+  "event_slug": "fl-14-house-election-winner"
+ },
+ "2026-house-fl-15": {
+  "office": "house",
+  "state": "FL",
+  "district": 15,
+  "label": "FL-15 House",
+  "event_id": "191412",
+  "event_slug": "fl-15-house-election-winner"
+ },
+ "2026-house-fl-16": {
+  "office": "house",
+  "state": "FL",
+  "district": 16,
+  "label": "FL-16 House",
+  "event_id": "191413",
+  "event_slug": "fl-16-house-election-winner"
+ },
+ "2026-house-fl-17": {
+  "office": "house",
+  "state": "FL",
+  "district": 17,
+  "label": "FL-17 House",
+  "event_id": "191414",
+  "event_slug": "fl-17-house-election-winner"
+ },
+ "2026-house-fl-18": {
+  "office": "house",
+  "state": "FL",
+  "district": 18,
+  "label": "FL-18 House",
+  "event_id": "191415",
+  "event_slug": "fl-18-house-election-winner"
+ },
+ "2026-house-fl-19": {
+  "office": "house",
+  "state": "FL",
+  "district": 19,
+  "label": "FL-19 House",
+  "event_id": "191416",
+  "event_slug": "fl-19-house-election-winner"
+ },
+ "2026-house-fl-20": {
+  "office": "house",
+  "state": "FL",
+  "district": 20,
+  "label": "FL-20 House",
+  "event_id": "191417",
+  "event_slug": "fl-20-house-election-winner"
+ },
+ "2026-house-fl-21": {
+  "office": "house",
+  "state": "FL",
+  "district": 21,
+  "label": "FL-21 House",
+  "event_id": "191418",
+  "event_slug": "fl-21-house-election-winner"
+ },
+ "2026-house-fl-22": {
+  "office": "house",
+  "state": "FL",
+  "district": 22,
+  "label": "FL-22 House",
+  "event_id": "191419",
+  "event_slug": "fl-22-house-election-winner"
+ },
+ "2026-house-fl-23": {
+  "office": "house",
+  "state": "FL",
+  "district": 23,
+  "label": "FL-23 House",
+  "event_id": "106074",
+  "event_slug": "fl-23-house-election-winner"
+ },
+ "2026-house-fl-24": {
+  "office": "house",
+  "state": "FL",
+  "district": 24,
+  "label": "FL-24 House",
+  "event_id": "191420",
+  "event_slug": "fl-24-house-election-winner"
+ },
+ "2026-house-fl-25": {
+  "office": "house",
+  "state": "FL",
+  "district": 25,
+  "label": "FL-25 House",
+  "event_id": "191421",
+  "event_slug": "fl-25-house-election-winner"
+ },
+ "2026-house-fl-26": {
+  "office": "house",
+  "state": "FL",
+  "district": 26,
+  "label": "FL-26 House",
+  "event_id": "191422",
+  "event_slug": "fl-26-house-election-winner"
+ },
+ "2026-house-fl-27": {
+  "office": "house",
+  "state": "FL",
+  "district": 27,
+  "label": "FL-27 House",
+  "event_id": "191423",
+  "event_slug": "fl-27-house-election-winner"
+ },
+ "2026-house-fl-28": {
+  "office": "house",
+  "state": "FL",
+  "district": 28,
+  "label": "FL-28 House",
+  "event_id": "191424",
+  "event_slug": "fl-28-house-election-winner"
+ },
+ "2026-house-ga-01": {
+  "office": "house",
+  "state": "GA",
+  "district": 1,
+  "label": "GA-01 House",
+  "event_id": "191425",
+  "event_slug": "ga-01-house-election-winner"
+ },
+ "2026-house-ga-02": {
+  "office": "house",
+  "state": "GA",
+  "district": 2,
+  "label": "GA-02 House",
+  "event_id": "191426",
+  "event_slug": "ga-02-house-election-winner"
+ },
+ "2026-house-ga-03": {
+  "office": "house",
+  "state": "GA",
+  "district": 3,
+  "label": "GA-03 House",
+  "event_id": "191427",
+  "event_slug": "ga-03-house-election-winner"
+ },
+ "2026-house-ga-04": {
+  "office": "house",
+  "state": "GA",
+  "district": 4,
+  "label": "GA-04 House",
+  "event_id": "191428",
+  "event_slug": "ga-04-house-election-winner"
+ },
+ "2026-house-ga-05": {
+  "office": "house",
+  "state": "GA",
+  "district": 5,
+  "label": "GA-05 House",
+  "event_id": "191429",
+  "event_slug": "ga-05-house-election-winner"
+ },
+ "2026-house-ga-06": {
+  "office": "house",
+  "state": "GA",
+  "district": 6,
+  "label": "GA-06 House",
+  "event_id": "191430",
+  "event_slug": "ga-06-house-election-winner"
+ },
+ "2026-house-ga-07": {
+  "office": "house",
+  "state": "GA",
+  "district": 7,
+  "label": "GA-07 House",
+  "event_id": "191431",
+  "event_slug": "ga-07-house-election-winner"
+ },
+ "2026-house-ga-08": {
+  "office": "house",
+  "state": "GA",
+  "district": 8,
+  "label": "GA-08 House",
+  "event_id": "191432",
+  "event_slug": "ga-08-house-election-winner"
+ },
+ "2026-house-ga-09": {
+  "office": "house",
+  "state": "GA",
+  "district": 9,
+  "label": "GA-09 House",
+  "event_id": "191433",
+  "event_slug": "ga-09-house-election-winner"
+ },
+ "2026-house-ga-10": {
+  "office": "house",
+  "state": "GA",
+  "district": 10,
+  "label": "GA-10 House",
+  "event_id": "191434",
+  "event_slug": "ga-10-house-election-winner"
+ },
+ "2026-house-ga-11": {
+  "office": "house",
+  "state": "GA",
+  "district": 11,
+  "label": "GA-11 House",
+  "event_id": "191435",
+  "event_slug": "ga-11-house-election-winner"
+ },
+ "2026-house-ga-12": {
+  "office": "house",
+  "state": "GA",
+  "district": 12,
+  "label": "GA-12 House",
+  "event_id": "191436",
+  "event_slug": "ga-12-house-election-winner"
+ },
+ "2026-house-ga-13": {
+  "office": "house",
+  "state": "GA",
+  "district": 13,
+  "label": "GA-13 House",
+  "event_id": "191437",
+  "event_slug": "ga-13-house-election-winner"
+ },
+ "2026-house-ga-14": {
+  "office": "house",
+  "state": "GA",
+  "district": 14,
+  "label": "GA-14 House",
+  "event_id": "191438",
+  "event_slug": "ga-14-house-election-winner"
+ },
+ "2026-house-hi-01": {
+  "office": "house",
+  "state": "HI",
+  "district": 1,
+  "label": "HI-01 House",
+  "event_id": "191439",
+  "event_slug": "hi-01-house-election-winner"
+ },
+ "2026-house-hi-02": {
+  "office": "house",
+  "state": "HI",
+  "district": 2,
+  "label": "HI-02 House",
+  "event_id": "191440",
+  "event_slug": "hi-02-house-election-winner"
+ },
+ "2026-house-ia-01": {
+  "office": "house",
+  "state": "IA",
+  "district": 1,
+  "label": "IA-01 House",
+  "event_id": "106077",
+  "event_slug": "ia-01-house-election-winner"
+ },
+ "2026-house-ia-02": {
+  "office": "house",
+  "state": "IA",
+  "district": 2,
+  "label": "IA-02 House",
+  "event_id": "191441",
+  "event_slug": "ia-02-house-election-winner"
+ },
+ "2026-house-ia-03": {
+  "office": "house",
+  "state": "IA",
+  "district": 3,
+  "label": "IA-03 House",
+  "event_id": "106082",
+  "event_slug": "ia-03-house-election-winner"
+ },
+ "2026-house-ia-04": {
+  "office": "house",
+  "state": "IA",
+  "district": 4,
+  "label": "IA-04 House",
+  "event_id": "191442",
+  "event_slug": "ia-04-house-election-winner"
+ },
+ "2026-house-id-01": {
+  "office": "house",
+  "state": "ID",
+  "district": 1,
+  "label": "ID-01 House",
+  "event_id": "191443",
+  "event_slug": "id-01-house-election-winner"
+ },
+ "2026-house-id-02": {
+  "office": "house",
+  "state": "ID",
+  "district": 2,
+  "label": "ID-02 House",
+  "event_id": "191444",
+  "event_slug": "id-02-house-election-winner"
+ },
+ "2026-house-il-01": {
+  "office": "house",
+  "state": "IL",
+  "district": 1,
+  "label": "IL-01 House",
+  "event_id": "191445",
+  "event_slug": "il-01-house-election-winner"
+ },
+ "2026-house-il-02": {
+  "office": "house",
+  "state": "IL",
+  "district": 2,
+  "label": "IL-02 House",
+  "event_id": "191446",
+  "event_slug": "il-02-house-election-winner"
+ },
+ "2026-house-il-03": {
+  "office": "house",
+  "state": "IL",
+  "district": 3,
+  "label": "IL-03 House",
+  "event_id": "191447",
+  "event_slug": "il-03-house-election-winner"
+ },
+ "2026-house-il-04": {
+  "office": "house",
+  "state": "IL",
+  "district": 4,
+  "label": "IL-04 House",
+  "event_id": "191448",
+  "event_slug": "il-04-house-election-winner"
+ },
+ "2026-house-il-05": {
+  "office": "house",
+  "state": "IL",
+  "district": 5,
+  "label": "IL-05 House",
+  "event_id": "191449",
+  "event_slug": "il-05-house-election-winner"
+ },
+ "2026-house-il-06": {
+  "office": "house",
+  "state": "IL",
+  "district": 6,
+  "label": "IL-06 House",
+  "event_id": "191450",
+  "event_slug": "il-06-house-election-winner"
+ },
+ "2026-house-il-07": {
+  "office": "house",
+  "state": "IL",
+  "district": 7,
+  "label": "IL-07 House",
+  "event_id": "191451",
+  "event_slug": "il-07-house-election-winner"
+ },
+ "2026-house-il-08": {
+  "office": "house",
+  "state": "IL",
+  "district": 8,
+  "label": "IL-08 House",
+  "event_id": "191452",
+  "event_slug": "il-08-house-election-winner"
+ },
+ "2026-house-il-09": {
+  "office": "house",
+  "state": "IL",
+  "district": 9,
+  "label": "IL-09 House",
+  "event_id": "191453",
+  "event_slug": "il-09-house-election-winner"
+ },
+ "2026-house-il-10": {
+  "office": "house",
+  "state": "IL",
+  "district": 10,
+  "label": "IL-10 House",
+  "event_id": "191454",
+  "event_slug": "il-10-house-election-winner"
+ },
+ "2026-house-il-11": {
+  "office": "house",
+  "state": "IL",
+  "district": 11,
+  "label": "IL-11 House",
+  "event_id": "191455",
+  "event_slug": "il-11-house-election-winner"
+ },
+ "2026-house-il-12": {
+  "office": "house",
+  "state": "IL",
+  "district": 12,
+  "label": "IL-12 House",
+  "event_id": "191456",
+  "event_slug": "il-12-house-election-winner"
+ },
+ "2026-house-il-13": {
+  "office": "house",
+  "state": "IL",
+  "district": 13,
+  "label": "IL-13 House",
+  "event_id": "191457",
+  "event_slug": "il-13-house-election-winner"
+ },
+ "2026-house-il-14": {
+  "office": "house",
+  "state": "IL",
+  "district": 14,
+  "label": "IL-14 House",
+  "event_id": "191458",
+  "event_slug": "il-14-house-election-winner"
+ },
+ "2026-house-il-15": {
+  "office": "house",
+  "state": "IL",
+  "district": 15,
+  "label": "IL-15 House",
+  "event_id": "191459",
+  "event_slug": "il-15-house-election-winner"
+ },
+ "2026-house-il-16": {
+  "office": "house",
+  "state": "IL",
+  "district": 16,
+  "label": "IL-16 House",
+  "event_id": "191460",
+  "event_slug": "il-16-house-election-winner"
+ },
+ "2026-house-il-17": {
+  "office": "house",
+  "state": "IL",
+  "district": 17,
+  "label": "IL-17 House",
+  "event_id": "106075",
+  "event_slug": "il-17-house-election-winner"
+ },
+ "2026-house-in-01": {
+  "office": "house",
+  "state": "IN",
+  "district": 1,
+  "label": "IN-01 House",
+  "event_id": "106076",
+  "event_slug": "in-01-house-election-winner"
+ },
+ "2026-house-in-02": {
+  "office": "house",
+  "state": "IN",
+  "district": 2,
+  "label": "IN-02 House",
+  "event_id": "191461",
+  "event_slug": "in-02-house-election-winner"
+ },
+ "2026-house-in-03": {
+  "office": "house",
+  "state": "IN",
+  "district": 3,
+  "label": "IN-03 House",
+  "event_id": "191462",
+  "event_slug": "in-03-house-election-winner"
+ },
+ "2026-house-in-04": {
+  "office": "house",
+  "state": "IN",
+  "district": 4,
+  "label": "IN-04 House",
+  "event_id": "191463",
+  "event_slug": "in-04-house-election-winner"
+ },
+ "2026-house-in-05": {
+  "office": "house",
+  "state": "IN",
+  "district": 5,
+  "label": "IN-05 House",
+  "event_id": "191464",
+  "event_slug": "in-05-house-election-winner"
+ },
+ "2026-house-in-06": {
+  "office": "house",
+  "state": "IN",
+  "district": 6,
+  "label": "IN-06 House",
+  "event_id": "191465",
+  "event_slug": "in-06-house-election-winner"
+ },
+ "2026-house-in-07": {
+  "office": "house",
+  "state": "IN",
+  "district": 7,
+  "label": "IN-07 House",
+  "event_id": "191466",
+  "event_slug": "in-07-house-election-winner"
+ },
+ "2026-house-in-08": {
+  "office": "house",
+  "state": "IN",
+  "district": 8,
+  "label": "IN-08 House",
+  "event_id": "191467",
+  "event_slug": "in-08-house-election-winner"
+ },
+ "2026-house-in-09": {
+  "office": "house",
+  "state": "IN",
+  "district": 9,
+  "label": "IN-09 House",
+  "event_id": "191468",
+  "event_slug": "in-09-house-election-winner"
+ },
+ "2026-house-ks-01": {
+  "office": "house",
+  "state": "KS",
+  "district": 1,
+  "label": "KS-01 House",
+  "event_id": "191469",
+  "event_slug": "ks-01-house-election-winner"
+ },
+ "2026-house-ks-02": {
+  "office": "house",
+  "state": "KS",
+  "district": 2,
+  "label": "KS-02 House",
+  "event_id": "191470",
+  "event_slug": "ks-02-house-election-winner"
+ },
+ "2026-house-ks-03": {
+  "office": "house",
+  "state": "KS",
+  "district": 3,
+  "label": "KS-03 House",
+  "event_id": "191471",
+  "event_slug": "ks-03-house-election-winner"
+ },
+ "2026-house-ks-04": {
+  "office": "house",
+  "state": "KS",
+  "district": 4,
+  "label": "KS-04 House",
+  "event_id": "191472",
+  "event_slug": "ks-04-house-election-winner"
+ },
+ "2026-house-ky-01": {
+  "office": "house",
+  "state": "KY",
+  "district": 1,
+  "label": "KY-01 House",
+  "event_id": "191473",
+  "event_slug": "ky-01-house-election-winner"
+ },
+ "2026-house-ky-02": {
+  "office": "house",
+  "state": "KY",
+  "district": 2,
+  "label": "KY-02 House",
+  "event_id": "191474",
+  "event_slug": "ky-02-house-election-winner"
+ },
+ "2026-house-ky-03": {
+  "office": "house",
+  "state": "KY",
+  "district": 3,
+  "label": "KY-03 House",
+  "event_id": "191475",
+  "event_slug": "ky-03-house-election-winner"
+ },
+ "2026-house-ky-04": {
+  "office": "house",
+  "state": "KY",
+  "district": 4,
+  "label": "KY-04 House",
+  "event_id": "191476",
+  "event_slug": "ky-04-house-election-winner"
+ },
+ "2026-house-ky-05": {
+  "office": "house",
+  "state": "KY",
+  "district": 5,
+  "label": "KY-05 House",
+  "event_id": "191477",
+  "event_slug": "ky-05-house-election-winner"
+ },
+ "2026-house-ky-06": {
+  "office": "house",
+  "state": "KY",
+  "district": 6,
+  "label": "KY-06 House",
+  "event_id": "191478",
+  "event_slug": "ky-06-house-election-winner"
+ },
+ "2026-house-la-01": {
+  "office": "house",
+  "state": "LA",
+  "district": 1,
+  "label": "LA-01 House",
+  "event_id": "191479",
+  "event_slug": "la-01-house-election-winner"
+ },
+ "2026-house-la-02": {
+  "office": "house",
+  "state": "LA",
+  "district": 2,
+  "label": "LA-02 House",
+  "event_id": "191480",
+  "event_slug": "la-02-house-election-winner"
+ },
+ "2026-house-la-03": {
+  "office": "house",
+  "state": "LA",
+  "district": 3,
+  "label": "LA-03 House",
+  "event_id": "191481",
+  "event_slug": "la-03-house-election-winner"
+ },
+ "2026-house-la-04": {
+  "office": "house",
+  "state": "LA",
+  "district": 4,
+  "label": "LA-04 House",
+  "event_id": "191482",
+  "event_slug": "la-04-house-election-winner"
+ },
+ "2026-house-ma-01": {
+  "office": "house",
+  "state": "MA",
+  "district": 1,
+  "label": "MA-01 House",
+  "event_id": "191485",
+  "event_slug": "ma-01-house-election-winner"
+ },
+ "2026-house-ma-02": {
+  "office": "house",
+  "state": "MA",
+  "district": 2,
+  "label": "MA-02 House",
+  "event_id": "191486",
+  "event_slug": "ma-02-house-election-winner"
+ },
+ "2026-house-ma-03": {
+  "office": "house",
+  "state": "MA",
+  "district": 3,
+  "label": "MA-03 House",
+  "event_id": "191487",
+  "event_slug": "ma-03-house-election-winner"
+ },
+ "2026-house-ma-04": {
+  "office": "house",
+  "state": "MA",
+  "district": 4,
+  "label": "MA-04 House",
+  "event_id": "191488",
+  "event_slug": "ma-04-house-election-winner"
+ },
+ "2026-house-ma-05": {
+  "office": "house",
+  "state": "MA",
+  "district": 5,
+  "label": "MA-05 House",
+  "event_id": "191489",
+  "event_slug": "ma-05-house-election-winner"
+ },
+ "2026-house-ma-06": {
+  "office": "house",
+  "state": "MA",
+  "district": 6,
+  "label": "MA-06 House",
+  "event_id": "191490",
+  "event_slug": "ma-06-house-election-winner"
+ },
+ "2026-house-ma-07": {
+  "office": "house",
+  "state": "MA",
+  "district": 7,
+  "label": "MA-07 House",
+  "event_id": "191491",
+  "event_slug": "ma-07-house-election-winner"
+ },
+ "2026-house-ma-08": {
+  "office": "house",
+  "state": "MA",
+  "district": 8,
+  "label": "MA-08 House",
+  "event_id": "191492",
+  "event_slug": "ma-08-house-election-winner"
+ },
+ "2026-house-ma-09": {
+  "office": "house",
+  "state": "MA",
+  "district": 9,
+  "label": "MA-09 House",
+  "event_id": "191493",
+  "event_slug": "ma-09-house-election-winner"
+ },
+ "2026-house-md-01": {
+  "office": "house",
+  "state": "MD",
+  "district": 1,
+  "label": "MD-01 House",
+  "event_id": "191494",
+  "event_slug": "md-01-house-election-winner"
+ },
+ "2026-house-md-02": {
+  "office": "house",
+  "state": "MD",
+  "district": 2,
+  "label": "MD-02 House",
+  "event_id": "191495",
+  "event_slug": "md-02-house-election-winner"
+ },
+ "2026-house-md-03": {
+  "office": "house",
+  "state": "MD",
+  "district": 3,
+  "label": "MD-03 House",
+  "event_id": "191496",
+  "event_slug": "md-03-house-election-winner"
+ },
+ "2026-house-md-04": {
+  "office": "house",
+  "state": "MD",
+  "district": 4,
+  "label": "MD-04 House",
+  "event_id": "191497",
+  "event_slug": "md-04-house-election-winner"
+ },
+ "2026-house-md-05": {
+  "office": "house",
+  "state": "MD",
+  "district": 5,
+  "label": "MD-05 House",
+  "event_id": "191498",
+  "event_slug": "md-05-house-election-winner"
+ },
+ "2026-house-md-06": {
+  "office": "house",
+  "state": "MD",
+  "district": 6,
+  "label": "MD-06 House",
+  "event_id": "191499",
+  "event_slug": "md-06-house-election-winner"
+ },
+ "2026-house-md-07": {
+  "office": "house",
+  "state": "MD",
+  "district": 7,
+  "label": "MD-07 House",
+  "event_id": "191500",
+  "event_slug": "md-07-house-election-winner"
+ },
+ "2026-house-md-08": {
+  "office": "house",
+  "state": "MD",
+  "district": 8,
+  "label": "MD-08 House",
+  "event_id": "191501",
+  "event_slug": "md-08-house-election-winner"
+ },
+ "2026-house-me-01": {
+  "office": "house",
+  "state": "ME",
+  "district": 1,
+  "label": "ME-01 House",
+  "event_id": "191502",
+  "event_slug": "me-01-house-election-winner"
+ },
+ "2026-house-me-02": {
+  "office": "house",
+  "state": "ME",
+  "district": 2,
+  "label": "ME-02 House",
+  "event_id": "726881",
+  "event_slug": "me-02-house-election-winner-20260720160226434"
+ },
+ "2026-house-mi-01": {
+  "office": "house",
+  "state": "MI",
+  "district": 1,
+  "label": "MI-01 House",
+  "event_id": "191503",
+  "event_slug": "mi-01-house-election-winner"
+ },
+ "2026-house-mi-02": {
+  "office": "house",
+  "state": "MI",
+  "district": 2,
+  "label": "MI-02 House",
+  "event_id": "191504",
+  "event_slug": "mi-02-house-election-winner"
+ },
+ "2026-house-mi-03": {
+  "office": "house",
+  "state": "MI",
+  "district": 3,
+  "label": "MI-03 House",
+  "event_id": "106096",
+  "event_slug": "mi-03-house-election-winner"
+ },
+ "2026-house-mi-04": {
+  "office": "house",
+  "state": "MI",
+  "district": 4,
+  "label": "MI-04 House",
+  "event_id": "106097",
+  "event_slug": "mi-04-house-election-winner"
+ },
+ "2026-house-mi-05": {
+  "office": "house",
+  "state": "MI",
+  "district": 5,
+  "label": "MI-05 House",
+  "event_id": "191505",
+  "event_slug": "mi-05-house-election-winner"
+ },
+ "2026-house-mi-06": {
+  "office": "house",
+  "state": "MI",
+  "district": 6,
+  "label": "MI-06 House",
+  "event_id": "191506",
+  "event_slug": "mi-06-house-election-winner"
+ },
+ "2026-house-mi-07": {
+  "office": "house",
+  "state": "MI",
+  "district": 7,
+  "label": "MI-07 House",
+  "event_id": "106102",
+  "event_slug": "mi-07-house-election-winner"
+ },
+ "2026-house-mi-08": {
+  "office": "house",
+  "state": "MI",
+  "district": 8,
+  "label": "MI-08 House",
+  "event_id": "106104",
+  "event_slug": "mi-08-house-election-winner"
+ },
+ "2026-house-mi-09": {
+  "office": "house",
+  "state": "MI",
+  "district": 9,
+  "label": "MI-09 House",
+  "event_id": "191507",
+  "event_slug": "mi-09-house-election-winner"
+ },
+ "2026-house-mi-10": {
+  "office": "house",
+  "state": "MI",
+  "district": 10,
+  "label": "MI-10 House",
+  "event_id": "106106",
+  "event_slug": "mi-10-house-election-winner"
+ },
+ "2026-house-mi-11": {
+  "office": "house",
+  "state": "MI",
+  "district": 11,
+  "label": "MI-11 House",
+  "event_id": "191508",
+  "event_slug": "mi-11-house-election-winner"
+ },
+ "2026-house-mi-12": {
+  "office": "house",
+  "state": "MI",
+  "district": 12,
+  "label": "MI-12 House",
+  "event_id": "191509",
+  "event_slug": "mi-12-house-election-winner"
+ },
+ "2026-house-mi-13": {
+  "office": "house",
+  "state": "MI",
+  "district": 13,
+  "label": "MI-13 House",
+  "event_id": "191510",
+  "event_slug": "mi-13-house-election-winner"
+ },
+ "2026-house-mn-02": {
+  "office": "house",
+  "state": "MN",
+  "district": 2,
+  "label": "MN-02 House",
+  "event_id": "106107",
+  "event_slug": "mn-02-house-election-winner"
+ },
+ "2026-house-mn-03": {
+  "office": "house",
+  "state": "MN",
+  "district": 3,
+  "label": "MN-03 House",
+  "event_id": "191512",
+  "event_slug": "mn-03-house-election-winner"
+ },
+ "2026-house-mn-04": {
+  "office": "house",
+  "state": "MN",
+  "district": 4,
+  "label": "MN-04 House",
+  "event_id": "191513",
+  "event_slug": "mn-04-house-election-winner"
+ },
+ "2026-house-mn-05": {
+  "office": "house",
+  "state": "MN",
+  "district": 5,
+  "label": "MN-05 House",
+  "event_id": "191514",
+  "event_slug": "mn-05-house-election-winner"
+ },
+ "2026-house-mn-06": {
+  "office": "house",
+  "state": "MN",
+  "district": 6,
+  "label": "MN-06 House",
+  "event_id": "191515",
+  "event_slug": "mn-06-house-election-winner"
+ },
+ "2026-house-mn-07": {
+  "office": "house",
+  "state": "MN",
+  "district": 7,
+  "label": "MN-07 House",
+  "event_id": "191516",
+  "event_slug": "mn-07-house-election-winner"
+ },
+ "2026-house-mn-08": {
+  "office": "house",
+  "state": "MN",
+  "district": 8,
+  "label": "MN-08 House",
+  "event_id": "191517",
+  "event_slug": "mn-08-house-election-winner"
+ },
+ "2026-house-mo-01": {
+  "office": "house",
+  "state": "MO",
+  "district": 1,
+  "label": "MO-01 House",
+  "event_id": "191518",
+  "event_slug": "mo-01-house-election-winner"
+ },
+ "2026-house-mo-02": {
+  "office": "house",
+  "state": "MO",
+  "district": 2,
+  "label": "MO-02 House",
+  "event_id": "191519",
+  "event_slug": "mo-02-house-election-winner"
+ },
+ "2026-house-mo-03": {
+  "office": "house",
+  "state": "MO",
+  "district": 3,
+  "label": "MO-03 House",
+  "event_id": "191520",
+  "event_slug": "mo-03-house-election-winner"
+ },
+ "2026-house-mo-04": {
+  "office": "house",
+  "state": "MO",
+  "district": 4,
+  "label": "MO-04 House",
+  "event_id": "191521",
+  "event_slug": "mo-04-house-election-winner"
+ },
+ "2026-house-mo-05": {
+  "office": "house",
+  "state": "MO",
+  "district": 5,
+  "label": "MO-05 House",
+  "event_id": "106112",
+  "event_slug": "mo-05-house-election-winner"
+ },
+ "2026-house-mo-06": {
+  "office": "house",
+  "state": "MO",
+  "district": 6,
+  "label": "MO-06 House",
+  "event_id": "191522",
+  "event_slug": "mo-06-house-election-winner"
+ },
+ "2026-house-mo-07": {
+  "office": "house",
+  "state": "MO",
+  "district": 7,
+  "label": "MO-07 House",
+  "event_id": "191523",
+  "event_slug": "mo-07-house-election-winner"
+ },
+ "2026-house-mo-08": {
+  "office": "house",
+  "state": "MO",
+  "district": 8,
+  "label": "MO-08 House",
+  "event_id": "191524",
+  "event_slug": "mo-08-house-election-winner"
+ },
+ "2026-house-ms-01": {
+  "office": "house",
+  "state": "MS",
+  "district": 1,
+  "label": "MS-01 House",
+  "event_id": "191525",
+  "event_slug": "ms-01-house-election-winner"
+ },
+ "2026-house-ms-02": {
+  "office": "house",
+  "state": "MS",
+  "district": 2,
+  "label": "MS-02 House",
+  "event_id": "191526",
+  "event_slug": "ms-02-house-election-winner"
+ },
+ "2026-house-ms-03": {
+  "office": "house",
+  "state": "MS",
+  "district": 3,
+  "label": "MS-03 House",
+  "event_id": "191527",
+  "event_slug": "ms-03-house-election-winner"
+ },
+ "2026-house-ms-04": {
+  "office": "house",
+  "state": "MS",
+  "district": 4,
+  "label": "MS-04 House",
+  "event_id": "191528",
+  "event_slug": "ms-04-house-election-winner"
+ },
+ "2026-house-mt-01": {
+  "office": "house",
+  "state": "MT",
+  "district": 1,
+  "label": "MT-01 House",
+  "event_id": "106114",
+  "event_slug": "mt-01-house-election-winner"
+ },
+ "2026-house-mt-02": {
+  "office": "house",
+  "state": "MT",
+  "district": 2,
+  "label": "MT-02 House",
+  "event_id": "191529",
+  "event_slug": "mt-02-house-election-winner"
+ },
+ "2026-house-nc-01": {
+  "office": "house",
+  "state": "NC",
+  "district": 1,
+  "label": "NC-01 House",
+  "event_id": "106174",
+  "event_slug": "nc-01-house-election-winner"
+ },
+ "2026-house-nc-02": {
+  "office": "house",
+  "state": "NC",
+  "district": 2,
+  "label": "NC-02 House",
+  "event_id": "191530",
+  "event_slug": "nc-02-house-election-winner"
+ },
+ "2026-house-nc-03": {
+  "office": "house",
+  "state": "NC",
+  "district": 3,
+  "label": "NC-03 House",
+  "event_id": "191531",
+  "event_slug": "nc-03-house-election-winner"
+ },
+ "2026-house-nc-04": {
+  "office": "house",
+  "state": "NC",
+  "district": 4,
+  "label": "NC-04 House",
+  "event_id": "191532",
+  "event_slug": "nc-04-house-election-winner"
+ },
+ "2026-house-nc-05": {
+  "office": "house",
+  "state": "NC",
+  "district": 5,
+  "label": "NC-05 House",
+  "event_id": "191533",
+  "event_slug": "nc-05-house-election-winner"
+ },
+ "2026-house-nc-06": {
+  "office": "house",
+  "state": "NC",
+  "district": 6,
+  "label": "NC-06 House",
+  "event_id": "191534",
+  "event_slug": "nc-06-house-election-winner"
+ },
+ "2026-house-nc-07": {
+  "office": "house",
+  "state": "NC",
+  "district": 7,
+  "label": "NC-07 House",
+  "event_id": "191535",
+  "event_slug": "nc-07-house-election-winner"
+ },
+ "2026-house-nc-08": {
+  "office": "house",
+  "state": "NC",
+  "district": 8,
+  "label": "NC-08 House",
+  "event_id": "191536",
+  "event_slug": "nc-08-house-election-winner"
+ },
+ "2026-house-nc-09": {
+  "office": "house",
+  "state": "NC",
+  "district": 9,
+  "label": "NC-09 House",
+  "event_id": "191537",
+  "event_slug": "nc-09-house-election-winner"
+ },
+ "2026-house-nc-10": {
+  "office": "house",
+  "state": "NC",
+  "district": 10,
+  "label": "NC-10 House",
+  "event_id": "191538",
+  "event_slug": "nc-10-house-election-winner"
+ },
+ "2026-house-nc-11": {
+  "office": "house",
+  "state": "NC",
+  "district": 11,
+  "label": "NC-11 House",
+  "event_id": "106177",
+  "event_slug": "nc-11-house-election-winner"
+ },
+ "2026-house-nc-12": {
+  "office": "house",
+  "state": "NC",
+  "district": 12,
+  "label": "NC-12 House",
+  "event_id": "191539",
+  "event_slug": "nc-12-house-election-winner"
+ },
+ "2026-house-nc-13": {
+  "office": "house",
+  "state": "NC",
+  "district": 13,
+  "label": "NC-13 House",
+  "event_id": "191540",
+  "event_slug": "nc-13-house-election-winner"
+ },
+ "2026-house-nc-14": {
+  "office": "house",
+  "state": "NC",
+  "district": 14,
+  "label": "NC-14 House",
+  "event_id": "191541",
+  "event_slug": "nc-14-house-election-winner"
+ },
+ "2026-house-nd-al": {
+  "office": "house",
+  "state": "ND",
+  "district": 0,
+  "label": "ND-AL House",
+  "event_id": "191542",
+  "event_slug": "nd-al-house-election-winner"
+ },
+ "2026-house-ne-01": {
+  "office": "house",
+  "state": "NE",
+  "district": 1,
+  "label": "NE-01 House",
+  "event_id": "191543",
+  "event_slug": "ne-01-house-election-winner"
+ },
+ "2026-house-ne-02": {
+  "office": "house",
+  "state": "NE",
+  "district": 2,
+  "label": "NE-02 House",
+  "event_id": "106115",
+  "event_slug": "ne-02-house-election-winner"
+ },
+ "2026-house-ne-03": {
+  "office": "house",
+  "state": "NE",
+  "district": 3,
+  "label": "NE-03 House",
+  "event_id": "191544",
+  "event_slug": "ne-03-house-election-winner"
+ },
+ "2026-house-nh-01": {
+  "office": "house",
+  "state": "NH",
+  "district": 1,
+  "label": "NH-01 House",
+  "event_id": "106119",
+  "event_slug": "nh-01-house-election-winner"
+ },
+ "2026-house-nh-02": {
+  "office": "house",
+  "state": "NH",
+  "district": 2,
+  "label": "NH-02 House",
+  "event_id": "106130",
+  "event_slug": "nh-02-house-election-winner"
+ },
+ "2026-house-nj-01": {
+  "office": "house",
+  "state": "NJ",
+  "district": 1,
+  "label": "NJ-01 House",
+  "event_id": "191545",
+  "event_slug": "nj-01-house-election-winner"
+ },
+ "2026-house-nj-02": {
+  "office": "house",
+  "state": "NJ",
+  "district": 2,
+  "label": "NJ-02 House",
+  "event_id": "191546",
+  "event_slug": "nj-02-house-election-winner"
+ },
+ "2026-house-nj-03": {
+  "office": "house",
+  "state": "NJ",
+  "district": 3,
+  "label": "NJ-03 House",
+  "event_id": "191547",
+  "event_slug": "nj-03-house-election-winner"
+ },
+ "2026-house-nj-04": {
+  "office": "house",
+  "state": "NJ",
+  "district": 4,
+  "label": "NJ-04 House",
+  "event_id": "191548",
+  "event_slug": "nj-04-house-election-winner"
+ },
+ "2026-house-nj-05": {
+  "office": "house",
+  "state": "NJ",
+  "district": 5,
+  "label": "NJ-05 House",
+  "event_id": "106134",
+  "event_slug": "nj-05-house-election-winner"
+ },
+ "2026-house-nj-06": {
+  "office": "house",
+  "state": "NJ",
+  "district": 6,
+  "label": "NJ-06 House",
+  "event_id": "191549",
+  "event_slug": "nj-06-house-election-winner"
+ },
+ "2026-house-nj-07": {
+  "office": "house",
+  "state": "NJ",
+  "district": 7,
+  "label": "NJ-07 House",
+  "event_id": "106135",
+  "event_slug": "nj-07-house-election-winner"
+ },
+ "2026-house-nj-08": {
+  "office": "house",
+  "state": "NJ",
+  "district": 8,
+  "label": "NJ-08 House",
+  "event_id": "191550",
+  "event_slug": "nj-08-house-election-winner"
+ },
+ "2026-house-nj-09": {
+  "office": "house",
+  "state": "NJ",
+  "district": 9,
+  "label": "NJ-09 House",
+  "event_id": "106136",
+  "event_slug": "nj-09-house-election-winner"
+ },
+ "2026-house-nj-10": {
+  "office": "house",
+  "state": "NJ",
+  "district": 10,
+  "label": "NJ-10 House",
+  "event_id": "191551",
+  "event_slug": "nj-10-house-election-winner"
+ },
+ "2026-house-nj-11": {
+  "office": "house",
+  "state": "NJ",
+  "district": 11,
+  "label": "NJ-11 House",
+  "event_id": "191552",
+  "event_slug": "nj-11-house-election-winner"
+ },
+ "2026-house-nj-12": {
+  "office": "house",
+  "state": "NJ",
+  "district": 12,
+  "label": "NJ-12 House",
+  "event_id": "191553",
+  "event_slug": "nj-12-house-election-winner"
+ },
+ "2026-house-nm-01": {
+  "office": "house",
+  "state": "NM",
+  "district": 1,
+  "label": "NM-01 House",
+  "event_id": "191554",
+  "event_slug": "nm-01-house-election-winner"
+ },
+ "2026-house-nm-02": {
+  "office": "house",
+  "state": "NM",
+  "district": 2,
+  "label": "NM-02 House",
+  "event_id": "106137",
+  "event_slug": "nm-02-house-election-winner"
+ },
+ "2026-house-nm-03": {
+  "office": "house",
+  "state": "NM",
+  "district": 3,
+  "label": "NM-03 House",
+  "event_id": "191555",
+  "event_slug": "nm-03-house-election-winner"
+ },
+ "2026-house-nv-01": {
+  "office": "house",
+  "state": "NV",
+  "district": 1,
+  "label": "NV-01 House",
+  "event_id": "106116",
+  "event_slug": "nv-01-house-election-winner"
+ },
+ "2026-house-nv-02": {
+  "office": "house",
+  "state": "NV",
+  "district": 2,
+  "label": "NV-02 House",
+  "event_id": "191556",
+  "event_slug": "nv-02-house-election-winner"
+ },
+ "2026-house-nv-03": {
+  "office": "house",
+  "state": "NV",
+  "district": 3,
+  "label": "NV-03 House",
+  "event_id": "106117",
+  "event_slug": "nv-03-house-election-winner"
+ },
+ "2026-house-nv-04": {
+  "office": "house",
+  "state": "NV",
+  "district": 4,
+  "label": "NV-04 House",
+  "event_id": "106118",
+  "event_slug": "nv-04-house-election-winner"
+ },
+ "2026-house-ny-01": {
+  "office": "house",
+  "state": "NY",
+  "district": 1,
+  "label": "NY-01 House",
+  "event_id": "191557",
+  "event_slug": "ny-01-house-election-winner"
+ },
+ "2026-house-ny-02": {
+  "office": "house",
+  "state": "NY",
+  "district": 2,
+  "label": "NY-02 House",
+  "event_id": "191558",
+  "event_slug": "ny-02-house-election-winner"
+ },
+ "2026-house-ny-03": {
+  "office": "house",
+  "state": "NY",
+  "district": 3,
+  "label": "NY-03 House",
+  "event_id": "106138",
+  "event_slug": "ny-03-house-election-winner"
+ },
+ "2026-house-ny-04": {
+  "office": "house",
+  "state": "NY",
+  "district": 4,
+  "label": "NY-04 House",
+  "event_id": "106169",
+  "event_slug": "ny-04-house-election-winner"
+ },
+ "2026-house-ny-05": {
+  "office": "house",
+  "state": "NY",
+  "district": 5,
+  "label": "NY-05 House",
+  "event_id": "191559",
+  "event_slug": "ny-05-house-election-winner"
+ },
+ "2026-house-ny-06": {
+  "office": "house",
+  "state": "NY",
+  "district": 6,
+  "label": "NY-06 House",
+  "event_id": "191560",
+  "event_slug": "ny-06-house-election-winner"
+ },
+ "2026-house-ny-07": {
+  "office": "house",
+  "state": "NY",
+  "district": 7,
+  "label": "NY-07 House",
+  "event_id": "191561",
+  "event_slug": "ny-07-house-election-winner"
+ },
+ "2026-house-ny-08": {
+  "office": "house",
+  "state": "NY",
+  "district": 8,
+  "label": "NY-08 House",
+  "event_id": "191562",
+  "event_slug": "ny-08-house-election-winner"
+ },
+ "2026-house-ny-09": {
+  "office": "house",
+  "state": "NY",
+  "district": 9,
+  "label": "NY-09 House",
+  "event_id": "191563",
+  "event_slug": "ny-09-house-election-winner"
+ },
+ "2026-house-ny-10": {
+  "office": "house",
+  "state": "NY",
+  "district": 10,
+  "label": "NY-10 House",
+  "event_id": "191564",
+  "event_slug": "ny-10-house-election-winner"
+ },
+ "2026-house-ny-11": {
+  "office": "house",
+  "state": "NY",
+  "district": 11,
+  "label": "NY-11 House",
+  "event_id": "191565",
+  "event_slug": "ny-11-house-election-winner"
+ },
+ "2026-house-ny-12": {
+  "office": "house",
+  "state": "NY",
+  "district": 12,
+  "label": "NY-12 House",
+  "event_id": "191566",
+  "event_slug": "ny-12-house-election-winner"
+ },
+ "2026-house-ny-13": {
+  "office": "house",
+  "state": "NY",
+  "district": 13,
+  "label": "NY-13 House",
+  "event_id": "191567",
+  "event_slug": "ny-13-house-election-winner"
+ },
+ "2026-house-ny-14": {
+  "office": "house",
+  "state": "NY",
+  "district": 14,
+  "label": "NY-14 House",
+  "event_id": "191568",
+  "event_slug": "ny-14-house-election-winner"
+ },
+ "2026-house-ny-15": {
+  "office": "house",
+  "state": "NY",
+  "district": 15,
+  "label": "NY-15 House",
+  "event_id": "191569",
+  "event_slug": "ny-15-house-election-winner"
+ },
+ "2026-house-ny-16": {
+  "office": "house",
+  "state": "NY",
+  "district": 16,
+  "label": "NY-16 House",
+  "event_id": "191570",
+  "event_slug": "ny-16-house-election-winner"
+ },
+ "2026-house-ny-17": {
+  "office": "house",
+  "state": "NY",
+  "district": 17,
+  "label": "NY-17 House",
+  "event_id": "106170",
+  "event_slug": "ny-17-house-election-winner"
+ },
+ "2026-house-ny-18": {
+  "office": "house",
+  "state": "NY",
+  "district": 18,
+  "label": "NY-18 House",
+  "event_id": "106171",
+  "event_slug": "ny-18-house-election-winner"
+ },
+ "2026-house-ny-19": {
+  "office": "house",
+  "state": "NY",
+  "district": 19,
+  "label": "NY-19 House",
+  "event_id": "106172",
+  "event_slug": "ny-19-house-election-winner"
+ },
+ "2026-house-ny-20": {
+  "office": "house",
+  "state": "NY",
+  "district": 20,
+  "label": "NY-20 House",
+  "event_id": "191571",
+  "event_slug": "ny-20-house-election-winner"
+ },
+ "2026-house-ny-21": {
+  "office": "house",
+  "state": "NY",
+  "district": 21,
+  "label": "NY-21 House",
+  "event_id": "191572",
+  "event_slug": "ny-21-house-election-winner"
+ },
+ "2026-house-ny-22": {
+  "office": "house",
+  "state": "NY",
+  "district": 22,
+  "label": "NY-22 House",
+  "event_id": "106173",
+  "event_slug": "ny-22-house-election-winner"
+ },
+ "2026-house-ny-23": {
+  "office": "house",
+  "state": "NY",
+  "district": 23,
+  "label": "NY-23 House",
+  "event_id": "191573",
+  "event_slug": "ny-23-house-election-winner"
+ },
+ "2026-house-ny-24": {
+  "office": "house",
+  "state": "NY",
+  "district": 24,
+  "label": "NY-24 House",
+  "event_id": "191574",
+  "event_slug": "ny-24-house-election-winner"
+ },
+ "2026-house-ny-25": {
+  "office": "house",
+  "state": "NY",
+  "district": 25,
+  "label": "NY-25 House",
+  "event_id": "191575",
+  "event_slug": "ny-25-house-election-winner"
+ },
+ "2026-house-ny-26": {
+  "office": "house",
+  "state": "NY",
+  "district": 26,
+  "label": "NY-26 House",
+  "event_id": "191576",
+  "event_slug": "ny-26-house-election-winner"
+ },
+ "2026-house-oh-01": {
+  "office": "house",
+  "state": "OH",
+  "district": 1,
+  "label": "OH-01 House",
+  "event_id": "106178",
+  "event_slug": "oh-01-house-election-winner"
+ },
+ "2026-house-oh-02": {
+  "office": "house",
+  "state": "OH",
+  "district": 2,
+  "label": "OH-02 House",
+  "event_id": "191577",
+  "event_slug": "oh-02-house-election-winner"
+ },
+ "2026-house-oh-03": {
+  "office": "house",
+  "state": "OH",
+  "district": 3,
+  "label": "OH-03 House",
+  "event_id": "191578",
+  "event_slug": "oh-03-house-election-winner"
+ },
+ "2026-house-oh-04": {
+  "office": "house",
+  "state": "OH",
+  "district": 4,
+  "label": "OH-04 House",
+  "event_id": "191579",
+  "event_slug": "oh-04-house-election-winner"
+ },
+ "2026-house-oh-05": {
+  "office": "house",
+  "state": "OH",
+  "district": 5,
+  "label": "OH-05 House",
+  "event_id": "191580",
+  "event_slug": "oh-05-house-election-winner"
+ },
+ "2026-house-oh-06": {
+  "office": "house",
+  "state": "OH",
+  "district": 6,
+  "label": "OH-06 House",
+  "event_id": "191581",
+  "event_slug": "oh-06-house-election-winner"
+ },
+ "2026-house-oh-07": {
+  "office": "house",
+  "state": "OH",
+  "district": 7,
+  "label": "OH-07 House",
+  "event_id": "191582",
+  "event_slug": "oh-07-house-election-winner"
+ },
+ "2026-house-oh-08": {
+  "office": "house",
+  "state": "OH",
+  "district": 8,
+  "label": "OH-08 House",
+  "event_id": "191583",
+  "event_slug": "oh-08-house-election-winner"
+ },
+ "2026-house-oh-09": {
+  "office": "house",
+  "state": "OH",
+  "district": 9,
+  "label": "OH-09 House",
+  "event_id": "106183",
+  "event_slug": "oh-09-house-election-winner"
+ },
+ "2026-house-oh-10": {
+  "office": "house",
+  "state": "OH",
+  "district": 10,
+  "label": "OH-10 House",
+  "event_id": "191584",
+  "event_slug": "oh-10-house-election-winner"
+ },
+ "2026-house-oh-11": {
+  "office": "house",
+  "state": "OH",
+  "district": 11,
+  "label": "OH-11 House",
+  "event_id": "191585",
+  "event_slug": "oh-11-house-election-winner"
+ },
+ "2026-house-oh-12": {
+  "office": "house",
+  "state": "OH",
+  "district": 12,
+  "label": "OH-12 House",
+  "event_id": "191586",
+  "event_slug": "oh-12-house-election-winner"
+ },
+ "2026-house-oh-13": {
+  "office": "house",
+  "state": "OH",
+  "district": 13,
+  "label": "OH-13 House",
+  "event_id": "106184",
+  "event_slug": "oh-13-house-election-winner"
+ },
+ "2026-house-oh-14": {
+  "office": "house",
+  "state": "OH",
+  "district": 14,
+  "label": "OH-14 House",
+  "event_id": "191587",
+  "event_slug": "oh-14-house-election-winner"
+ },
+ "2026-house-oh-15": {
+  "office": "house",
+  "state": "OH",
+  "district": 15,
+  "label": "OH-15 House",
+  "event_id": "191588",
+  "event_slug": "oh-15-house-election-winner"
+ },
+ "2026-house-ok-01": {
+  "office": "house",
+  "state": "OK",
+  "district": 1,
+  "label": "OK-01 House",
+  "event_id": "191589",
+  "event_slug": "ok-01-house-election-winner"
+ },
+ "2026-house-ok-02": {
+  "office": "house",
+  "state": "OK",
+  "district": 2,
+  "label": "OK-02 House",
+  "event_id": "191594",
+  "event_slug": "ok-02-house-election-winner"
+ },
+ "2026-house-ok-03": {
+  "office": "house",
+  "state": "OK",
+  "district": 3,
+  "label": "OK-03 House",
+  "event_id": "191595",
+  "event_slug": "ok-03-house-election-winner"
+ },
+ "2026-house-ok-04": {
+  "office": "house",
+  "state": "OK",
+  "district": 4,
+  "label": "OK-04 House",
+  "event_id": "191596",
+  "event_slug": "ok-04-house-election-winner"
+ },
+ "2026-house-ok-05": {
+  "office": "house",
+  "state": "OK",
+  "district": 5,
+  "label": "OK-05 House",
+  "event_id": "191597",
+  "event_slug": "ok-05-house-election-winner"
+ },
+ "2026-house-or-01": {
+  "office": "house",
+  "state": "OR",
+  "district": 1,
+  "label": "OR-01 House",
+  "event_id": "191598",
+  "event_slug": "or-01-house-election-winner"
+ },
+ "2026-house-or-02": {
+  "office": "house",
+  "state": "OR",
+  "district": 2,
+  "label": "OR-02 House",
+  "event_id": "191599",
+  "event_slug": "or-02-house-election-winner"
+ },
+ "2026-house-or-03": {
+  "office": "house",
+  "state": "OR",
+  "district": 3,
+  "label": "OR-03 House",
+  "event_id": "191600",
+  "event_slug": "or-03-house-election-winner"
+ },
+ "2026-house-or-04": {
+  "office": "house",
+  "state": "OR",
+  "district": 4,
+  "label": "OR-04 House",
+  "event_id": "191601",
+  "event_slug": "or-04-house-election-winner"
+ },
+ "2026-house-or-05": {
+  "office": "house",
+  "state": "OR",
+  "district": 5,
+  "label": "OR-05 House",
+  "event_id": "106185",
+  "event_slug": "or-05-house-election-winner"
+ },
+ "2026-house-or-06": {
+  "office": "house",
+  "state": "OR",
+  "district": 6,
+  "label": "OR-06 House",
+  "event_id": "191602",
+  "event_slug": "or-06-house-election-winner"
+ },
+ "2026-house-pa-01": {
+  "office": "house",
+  "state": "PA",
+  "district": 1,
+  "label": "PA-01 House",
+  "event_id": "106186",
+  "event_slug": "pa-01-house-election-winner"
+ },
+ "2026-house-pa-02": {
+  "office": "house",
+  "state": "PA",
+  "district": 2,
+  "label": "PA-02 House",
+  "event_id": "191603",
+  "event_slug": "pa-02-house-election-winner"
+ },
+ "2026-house-pa-03": {
+  "office": "house",
+  "state": "PA",
+  "district": 3,
+  "label": "PA-03 House",
+  "event_id": "191604",
+  "event_slug": "pa-03-house-election-winner"
+ },
+ "2026-house-pa-04": {
+  "office": "house",
+  "state": "PA",
+  "district": 4,
+  "label": "PA-04 House",
+  "event_id": "191605",
+  "event_slug": "pa-04-house-election-winner"
+ },
+ "2026-house-pa-05": {
+  "office": "house",
+  "state": "PA",
+  "district": 5,
+  "label": "PA-05 House",
+  "event_id": "191606",
+  "event_slug": "pa-05-house-election-winner"
+ },
+ "2026-house-pa-06": {
+  "office": "house",
+  "state": "PA",
+  "district": 6,
+  "label": "PA-06 House",
+  "event_id": "191607",
+  "event_slug": "pa-06-house-election-winner"
+ },
+ "2026-house-pa-07": {
+  "office": "house",
+  "state": "PA",
+  "district": 7,
+  "label": "PA-07 House",
+  "event_id": "106187",
+  "event_slug": "pa-07-house-election-winner"
+ },
+ "2026-house-pa-08": {
+  "office": "house",
+  "state": "PA",
+  "district": 8,
+  "label": "PA-08 House",
+  "event_id": "106211",
+  "event_slug": "pa-08-house-election-winner"
+ },
+ "2026-house-pa-09": {
+  "office": "house",
+  "state": "PA",
+  "district": 9,
+  "label": "PA-09 House",
+  "event_id": "191608",
+  "event_slug": "pa-09-house-election-winner"
+ },
+ "2026-house-pa-10": {
+  "office": "house",
+  "state": "PA",
+  "district": 10,
+  "label": "PA-10 House",
+  "event_id": "106216",
+  "event_slug": "pa-10-house-election-winner"
+ },
+ "2026-house-pa-11": {
+  "office": "house",
+  "state": "PA",
+  "district": 11,
+  "label": "PA-11 House",
+  "event_id": "191609",
+  "event_slug": "pa-11-house-election-winner"
+ },
+ "2026-house-pa-12": {
+  "office": "house",
+  "state": "PA",
+  "district": 12,
+  "label": "PA-12 House",
+  "event_id": "191610",
+  "event_slug": "pa-12-house-election-winner"
+ },
+ "2026-house-pa-13": {
+  "office": "house",
+  "state": "PA",
+  "district": 13,
+  "label": "PA-13 House",
+  "event_id": "191611",
+  "event_slug": "pa-13-house-election-winner"
+ },
+ "2026-house-pa-14": {
+  "office": "house",
+  "state": "PA",
+  "district": 14,
+  "label": "PA-14 House",
+  "event_id": "191612",
+  "event_slug": "pa-14-house-election-winner"
+ },
+ "2026-house-pa-15": {
+  "office": "house",
+  "state": "PA",
+  "district": 15,
+  "label": "PA-15 House",
+  "event_id": "191613",
+  "event_slug": "pa-15-house-election-winner"
+ },
+ "2026-house-pa-16": {
+  "office": "house",
+  "state": "PA",
+  "district": 16,
+  "label": "PA-16 House",
+  "event_id": "191614",
+  "event_slug": "pa-16-house-election-winner"
+ },
+ "2026-house-pa-17": {
+  "office": "house",
+  "state": "PA",
+  "district": 17,
+  "label": "PA-17 House",
+  "event_id": "106217",
+  "event_slug": "pa-17-house-election-winner"
+ },
+ "2026-house-ri-01": {
+  "office": "house",
+  "state": "RI",
+  "district": 1,
+  "label": "RI-01 House",
+  "event_id": "191615",
+  "event_slug": "ri-01-house-election-winner"
+ },
+ "2026-house-ri-02": {
+  "office": "house",
+  "state": "RI",
+  "district": 2,
+  "label": "RI-02 House",
+  "event_id": "191616",
+  "event_slug": "ri-02-house-election-winner"
+ },
+ "2026-house-sc-01": {
+  "office": "house",
+  "state": "SC",
+  "district": 1,
+  "label": "SC-01 House",
+  "event_id": "191617",
+  "event_slug": "sc-01-house-election-winner"
+ },
+ "2026-house-sc-02": {
+  "office": "house",
+  "state": "SC",
+  "district": 2,
+  "label": "SC-02 House",
+  "event_id": "191618",
+  "event_slug": "sc-02-house-election-winner"
+ },
+ "2026-house-sc-03": {
+  "office": "house",
+  "state": "SC",
+  "district": 3,
+  "label": "SC-03 House",
+  "event_id": "191619",
+  "event_slug": "sc-03-house-election-winner"
+ },
+ "2026-house-sc-04": {
+  "office": "house",
+  "state": "SC",
+  "district": 4,
+  "label": "SC-04 House",
+  "event_id": "191620",
+  "event_slug": "sc-04-house-election-winner"
+ },
+ "2026-house-sc-05": {
+  "office": "house",
+  "state": "SC",
+  "district": 5,
+  "label": "SC-05 House",
+  "event_id": "191621",
+  "event_slug": "sc-05-house-election-winner"
+ },
+ "2026-house-sc-06": {
+  "office": "house",
+  "state": "SC",
+  "district": 6,
+  "label": "SC-06 House",
+  "event_id": "191622",
+  "event_slug": "sc-06-house-election-winner"
+ },
+ "2026-house-sc-07": {
+  "office": "house",
+  "state": "SC",
+  "district": 7,
+  "label": "SC-07 House",
+  "event_id": "191623",
+  "event_slug": "sc-07-house-election-winner"
+ },
+ "2026-house-sd-al": {
+  "office": "house",
+  "state": "SD",
+  "district": 0,
+  "label": "SD-AL House",
+  "event_id": "191624",
+  "event_slug": "sd-al-house-election-winner"
+ },
+ "2026-house-tn-01": {
+  "office": "house",
+  "state": "TN",
+  "district": 1,
+  "label": "TN-01 House",
+  "event_id": "191625",
+  "event_slug": "tn-01-house-election-winner"
+ },
+ "2026-house-tn-02": {
+  "office": "house",
+  "state": "TN",
+  "district": 2,
+  "label": "TN-02 House",
+  "event_id": "191626",
+  "event_slug": "tn-02-house-election-winner"
+ },
+ "2026-house-tn-03": {
+  "office": "house",
+  "state": "TN",
+  "district": 3,
+  "label": "TN-03 House",
+  "event_id": "191627",
+  "event_slug": "tn-03-house-election-winner"
+ },
+ "2026-house-tn-04": {
+  "office": "house",
+  "state": "TN",
+  "district": 4,
+  "label": "TN-04 House",
+  "event_id": "191628",
+  "event_slug": "tn-04-house-election-winner"
+ },
+ "2026-house-tn-05": {
+  "office": "house",
+  "state": "TN",
+  "district": 5,
+  "label": "TN-05 House",
+  "event_id": "191629",
+  "event_slug": "tn-05-house-election-winner"
+ },
+ "2026-house-tn-06": {
+  "office": "house",
+  "state": "TN",
+  "district": 6,
+  "label": "TN-06 House",
+  "event_id": "191630",
+  "event_slug": "tn-06-house-election-winner"
+ },
+ "2026-house-tn-07": {
+  "office": "house",
+  "state": "TN",
+  "district": 7,
+  "label": "TN-07 House",
+  "event_id": "191631",
+  "event_slug": "tn-07-house-election-winner"
+ },
+ "2026-house-tn-08": {
+  "office": "house",
+  "state": "TN",
+  "district": 8,
+  "label": "TN-08 House",
+  "event_id": "191632",
+  "event_slug": "tn-08-house-election-winner"
+ },
+ "2026-house-tn-09": {
+  "office": "house",
+  "state": "TN",
+  "district": 9,
+  "label": "TN-09 House",
+  "event_id": "191633",
+  "event_slug": "tn-09-house-election-winner"
+ },
+ "2026-house-tx-01": {
+  "office": "house",
+  "state": "TX",
+  "district": 1,
+  "label": "TX-01 House",
+  "event_id": "191634",
+  "event_slug": "tx-01-house-election-winner"
+ },
+ "2026-house-tx-02": {
+  "office": "house",
+  "state": "TX",
+  "district": 2,
+  "label": "TX-02 House",
+  "event_id": "191635",
+  "event_slug": "tx-02-house-election-winner"
+ },
+ "2026-house-tx-03": {
+  "office": "house",
+  "state": "TX",
+  "district": 3,
+  "label": "TX-03 House",
+  "event_id": "191636",
+  "event_slug": "tx-03-house-election-winner"
+ },
+ "2026-house-tx-04": {
+  "office": "house",
+  "state": "TX",
+  "district": 4,
+  "label": "TX-04 House",
+  "event_id": "191637",
+  "event_slug": "tx-04-house-election-winner"
+ },
+ "2026-house-tx-05": {
+  "office": "house",
+  "state": "TX",
+  "district": 5,
+  "label": "TX-05 House",
+  "event_id": "191638",
+  "event_slug": "tx-05-house-election-winner"
+ },
+ "2026-house-tx-06": {
+  "office": "house",
+  "state": "TX",
+  "district": 6,
+  "label": "TX-06 House",
+  "event_id": "191639",
+  "event_slug": "tx-06-house-election-winner"
+ },
+ "2026-house-tx-07": {
+  "office": "house",
+  "state": "TX",
+  "district": 7,
+  "label": "TX-07 House",
+  "event_id": "191640",
+  "event_slug": "tx-07-house-election-winner"
+ },
+ "2026-house-tx-08": {
+  "office": "house",
+  "state": "TX",
+  "district": 8,
+  "label": "TX-08 House",
+  "event_id": "191641",
+  "event_slug": "tx-08-house-election-winner"
+ },
+ "2026-house-tx-09": {
+  "office": "house",
+  "state": "TX",
+  "district": 9,
+  "label": "TX-09 House",
+  "event_id": "106218",
+  "event_slug": "tx-09-house-election-winner"
+ },
+ "2026-house-tx-10": {
+  "office": "house",
+  "state": "TX",
+  "district": 10,
+  "label": "TX-10 House",
+  "event_id": "191642",
+  "event_slug": "tx-10-house-election-winner"
+ },
+ "2026-house-tx-11": {
+  "office": "house",
+  "state": "TX",
+  "district": 11,
+  "label": "TX-11 House",
+  "event_id": "191643",
+  "event_slug": "tx-11-house-election-winner"
+ },
+ "2026-house-tx-12": {
+  "office": "house",
+  "state": "TX",
+  "district": 12,
+  "label": "TX-12 House",
+  "event_id": "191644",
+  "event_slug": "tx-12-house-election-winner"
+ },
+ "2026-house-tx-13": {
+  "office": "house",
+  "state": "TX",
+  "district": 13,
+  "label": "TX-13 House",
+  "event_id": "191645",
+  "event_slug": "tx-13-house-election-winner"
+ },
+ "2026-house-tx-14": {
+  "office": "house",
+  "state": "TX",
+  "district": 14,
+  "label": "TX-14 House",
+  "event_id": "191646",
+  "event_slug": "tx-14-house-election-winner"
+ },
+ "2026-house-tx-15": {
+  "office": "house",
+  "state": "TX",
+  "district": 15,
+  "label": "TX-15 House",
+  "event_id": "106219",
+  "event_slug": "tx-15-house-election-winner"
+ },
+ "2026-house-tx-16": {
+  "office": "house",
+  "state": "TX",
+  "district": 16,
+  "label": "TX-16 House",
+  "event_id": "191647",
+  "event_slug": "tx-16-house-election-winner"
+ },
+ "2026-house-tx-17": {
+  "office": "house",
+  "state": "TX",
+  "district": 17,
+  "label": "TX-17 House",
+  "event_id": "191648",
+  "event_slug": "tx-17-house-election-winner"
+ },
+ "2026-house-tx-18": {
+  "office": "house",
+  "state": "TX",
+  "district": 18,
+  "label": "TX-18 House",
+  "event_id": "106220",
+  "event_slug": "tx-18-house-election-winner"
+ },
+ "2026-house-tx-19": {
+  "office": "house",
+  "state": "TX",
+  "district": 19,
+  "label": "TX-19 House",
+  "event_id": "191649",
+  "event_slug": "tx-19-house-election-winner"
+ },
+ "2026-house-tx-20": {
+  "office": "house",
+  "state": "TX",
+  "district": 20,
+  "label": "TX-20 House",
+  "event_id": "191650",
+  "event_slug": "tx-20-house-election-winner"
+ },
+ "2026-house-tx-21": {
+  "office": "house",
+  "state": "TX",
+  "district": 21,
+  "label": "TX-21 House",
+  "event_id": "191651",
+  "event_slug": "tx-21-house-election-winner"
+ },
+ "2026-house-tx-22": {
+  "office": "house",
+  "state": "TX",
+  "district": 22,
+  "label": "TX-22 House",
+  "event_id": "191652",
+  "event_slug": "tx-22-house-election-winner"
+ },
+ "2026-house-tx-23": {
+  "office": "house",
+  "state": "TX",
+  "district": 23,
+  "label": "TX-23 House",
+  "event_id": "191653",
+  "event_slug": "tx-23-house-election-winner"
+ },
+ "2026-house-tx-24": {
+  "office": "house",
+  "state": "TX",
+  "district": 24,
+  "label": "TX-24 House",
+  "event_id": "191654",
+  "event_slug": "tx-24-house-election-winner"
+ },
+ "2026-house-tx-25": {
+  "office": "house",
+  "state": "TX",
+  "district": 25,
+  "label": "TX-25 House",
+  "event_id": "191655",
+  "event_slug": "tx-25-house-election-winner"
+ },
+ "2026-house-tx-26": {
+  "office": "house",
+  "state": "TX",
+  "district": 26,
+  "label": "TX-26 House",
+  "event_id": "191656",
+  "event_slug": "tx-26-house-election-winner"
+ },
+ "2026-house-tx-27": {
+  "office": "house",
+  "state": "TX",
+  "district": 27,
+  "label": "TX-27 House",
+  "event_id": "191657",
+  "event_slug": "tx-27-house-election-winner"
+ },
+ "2026-house-tx-28": {
+  "office": "house",
+  "state": "TX",
+  "district": 28,
+  "label": "TX-28 House",
+  "event_id": "106221",
+  "event_slug": "tx-28-house-election-winner"
+ },
+ "2026-house-tx-29": {
+  "office": "house",
+  "state": "TX",
+  "district": 29,
+  "label": "TX-29 House",
+  "event_id": "191658",
+  "event_slug": "tx-29-house-election-winner"
+ },
+ "2026-house-tx-30": {
+  "office": "house",
+  "state": "TX",
+  "district": 30,
+  "label": "TX-30 House",
+  "event_id": "191659",
+  "event_slug": "tx-30-house-election-winner"
+ },
+ "2026-house-tx-31": {
+  "office": "house",
+  "state": "TX",
+  "district": 31,
+  "label": "TX-31 House",
+  "event_id": "191660",
+  "event_slug": "tx-31-house-election-winner"
+ },
+ "2026-house-tx-32": {
+  "office": "house",
+  "state": "TX",
+  "district": 32,
+  "label": "TX-32 House",
+  "event_id": "106222",
+  "event_slug": "tx-32-house-election-winner"
+ },
+ "2026-house-tx-33": {
+  "office": "house",
+  "state": "TX",
+  "district": 33,
+  "label": "TX-33 House",
+  "event_id": "191661",
+  "event_slug": "tx-33-house-election-winner"
+ },
+ "2026-house-tx-34": {
+  "office": "house",
+  "state": "TX",
+  "district": 34,
+  "label": "TX-34 House",
+  "event_id": "106223",
+  "event_slug": "tx-34-house-election-winner"
+ },
+ "2026-house-tx-35": {
+  "office": "house",
+  "state": "TX",
+  "district": 35,
+  "label": "TX-35 House",
+  "event_id": "106228",
+  "event_slug": "tx-35-house-election-winner"
+ },
+ "2026-house-tx-36": {
+  "office": "house",
+  "state": "TX",
+  "district": 36,
+  "label": "TX-36 House",
+  "event_id": "191662",
+  "event_slug": "tx-36-house-election-winner"
+ },
+ "2026-house-tx-37": {
+  "office": "house",
+  "state": "TX",
+  "district": 37,
+  "label": "TX-37 House",
+  "event_id": "191663",
+  "event_slug": "tx-37-house-election-winner"
+ },
+ "2026-house-tx-38": {
+  "office": "house",
+  "state": "TX",
+  "district": 38,
+  "label": "TX-38 House",
+  "event_id": "191664",
+  "event_slug": "tx-38-house-election-winner"
+ },
+ "2026-house-ut-01": {
+  "office": "house",
+  "state": "UT",
+  "district": 1,
+  "label": "UT-01 House",
+  "event_id": "106229",
+  "event_slug": "ut-01-house-election-winner"
+ },
+ "2026-house-ut-02": {
+  "office": "house",
+  "state": "UT",
+  "district": 2,
+  "label": "UT-02 House",
+  "event_id": "106230",
+  "event_slug": "ut-02-house-election-winner"
+ },
+ "2026-house-ut-03": {
+  "office": "house",
+  "state": "UT",
+  "district": 3,
+  "label": "UT-03 House",
+  "event_id": "106231",
+  "event_slug": "ut-03-house-election-winner"
+ },
+ "2026-house-ut-04": {
+  "office": "house",
+  "state": "UT",
+  "district": 4,
+  "label": "UT-04 House",
+  "event_id": "191665",
+  "event_slug": "ut-04-house-election-winner"
+ },
+ "2026-house-va-01": {
+  "office": "house",
+  "state": "VA",
+  "district": 1,
+  "label": "VA-01 House",
+  "event_id": "106232",
+  "event_slug": "va-01-house-election-winner"
+ },
+ "2026-house-va-02": {
+  "office": "house",
+  "state": "VA",
+  "district": 2,
+  "label": "VA-02 House",
+  "event_id": "106233",
+  "event_slug": "va-02-house-election-winner"
+ },
+ "2026-house-va-03": {
+  "office": "house",
+  "state": "VA",
+  "district": 3,
+  "label": "VA-03 House",
+  "event_id": "191666",
+  "event_slug": "va-03-house-election-winner"
+ },
+ "2026-house-va-04": {
+  "office": "house",
+  "state": "VA",
+  "district": 4,
+  "label": "VA-04 House",
+  "event_id": "191667",
+  "event_slug": "va-04-house-election-winner"
+ },
+ "2026-house-va-05": {
+  "office": "house",
+  "state": "VA",
+  "district": 5,
+  "label": "VA-05 House",
+  "event_id": "191668",
+  "event_slug": "va-05-house-election-winner"
+ },
+ "2026-house-va-06": {
+  "office": "house",
+  "state": "VA",
+  "district": 6,
+  "label": "VA-06 House",
+  "event_id": "191669",
+  "event_slug": "va-06-house-election-winner"
+ },
+ "2026-house-va-07": {
+  "office": "house",
+  "state": "VA",
+  "district": 7,
+  "label": "VA-07 House",
+  "event_id": "106234",
+  "event_slug": "va-07-house-election-winner"
+ },
+ "2026-house-va-08": {
+  "office": "house",
+  "state": "VA",
+  "district": 8,
+  "label": "VA-08 House",
+  "event_id": "191670",
+  "event_slug": "va-08-house-election-winner"
+ },
+ "2026-house-va-09": {
+  "office": "house",
+  "state": "VA",
+  "district": 9,
+  "label": "VA-09 House",
+  "event_id": "191671",
+  "event_slug": "va-09-house-election-winner"
+ },
+ "2026-house-va-10": {
+  "office": "house",
+  "state": "VA",
+  "district": 10,
+  "label": "VA-10 House",
+  "event_id": "106235",
+  "event_slug": "va-10-house-election-winner"
+ },
+ "2026-house-va-11": {
+  "office": "house",
+  "state": "VA",
+  "district": 11,
+  "label": "VA-11 House",
+  "event_id": "191672",
+  "event_slug": "va-11-house-election-winner"
+ },
+ "2026-house-vt-al": {
+  "office": "house",
+  "state": "VT",
+  "district": 0,
+  "label": "VT-AL House",
+  "event_id": "191673",
+  "event_slug": "vt-al-house-election-winner"
+ },
+ "2026-house-wa-01": {
+  "office": "house",
+  "state": "WA",
+  "district": 1,
+  "label": "WA-01 House",
+  "event_id": "191674",
+  "event_slug": "wa-01-house-election-winner"
+ },
+ "2026-house-wa-02": {
+  "office": "house",
+  "state": "WA",
+  "district": 2,
+  "label": "WA-02 House",
+  "event_id": "191675",
+  "event_slug": "wa-02-house-election-winner"
+ },
+ "2026-house-wa-03": {
+  "office": "house",
+  "state": "WA",
+  "district": 3,
+  "label": "WA-03 House",
+  "event_id": "106236",
+  "event_slug": "wa-03-house-election-winner"
+ },
+ "2026-house-wa-04": {
+  "office": "house",
+  "state": "WA",
+  "district": 4,
+  "label": "WA-04 House",
+  "event_id": "191676",
+  "event_slug": "wa-04-house-election-winner"
+ },
+ "2026-house-wa-05": {
+  "office": "house",
+  "state": "WA",
+  "district": 5,
+  "label": "WA-05 House",
+  "event_id": "191677",
+  "event_slug": "wa-05-house-election-winner"
+ },
+ "2026-house-wa-06": {
+  "office": "house",
+  "state": "WA",
+  "district": 6,
+  "label": "WA-06 House",
+  "event_id": "191678",
+  "event_slug": "wa-06-house-election-winner"
+ },
+ "2026-house-wa-07": {
+  "office": "house",
+  "state": "WA",
+  "district": 7,
+  "label": "WA-07 House",
+  "event_id": "191679",
+  "event_slug": "wa-07-house-election-winner"
+ },
+ "2026-house-wa-08": {
+  "office": "house",
+  "state": "WA",
+  "district": 8,
+  "label": "WA-08 House",
+  "event_id": "106241",
+  "event_slug": "wa-08-house-election-winner"
+ },
+ "2026-house-wa-09": {
+  "office": "house",
+  "state": "WA",
+  "district": 9,
+  "label": "WA-09 House",
+  "event_id": "191680",
+  "event_slug": "wa-09-house-election-winner"
+ },
+ "2026-house-wa-10": {
+  "office": "house",
+  "state": "WA",
+  "district": 10,
+  "label": "WA-10 House",
+  "event_id": "191681",
+  "event_slug": "wa-10-house-election-winner"
+ },
+ "2026-house-wi-01": {
+  "office": "house",
+  "state": "WI",
+  "district": 1,
+  "label": "WI-01 House",
+  "event_id": "106242",
+  "event_slug": "wi-01-house-election-winner"
+ },
+ "2026-house-wi-02": {
+  "office": "house",
+  "state": "WI",
+  "district": 2,
+  "label": "WI-02 House",
+  "event_id": "191682",
+  "event_slug": "wi-02-house-election-winner"
+ },
+ "2026-house-wi-03": {
+  "office": "house",
+  "state": "WI",
+  "district": 3,
+  "label": "WI-03 House",
+  "event_id": "106243",
+  "event_slug": "wi-03-house-election-winner"
+ },
+ "2026-house-wi-04": {
+  "office": "house",
+  "state": "WI",
+  "district": 4,
+  "label": "WI-04 House",
+  "event_id": "191683",
+  "event_slug": "wi-04-house-election-winner"
+ },
+ "2026-house-wi-05": {
+  "office": "house",
+  "state": "WI",
+  "district": 5,
+  "label": "WI-05 House",
+  "event_id": "191684",
+  "event_slug": "wi-05-house-election-winner"
+ },
+ "2026-house-wi-06": {
+  "office": "house",
+  "state": "WI",
+  "district": 6,
+  "label": "WI-06 House",
+  "event_id": "191685",
+  "event_slug": "wi-06-house-election-winner"
+ },
+ "2026-house-wi-07": {
+  "office": "house",
+  "state": "WI",
+  "district": 7,
+  "label": "WI-07 House",
+  "event_id": "191686",
+  "event_slug": "wi-07-house-election-winner"
+ },
+ "2026-house-wi-08": {
+  "office": "house",
+  "state": "WI",
+  "district": 8,
+  "label": "WI-08 House",
+  "event_id": "191687",
+  "event_slug": "wi-08-house-election-winner"
+ },
+ "2026-house-wv-01": {
+  "office": "house",
+  "state": "WV",
+  "district": 1,
+  "label": "WV-01 House",
+  "event_id": "191688",
+  "event_slug": "wv-01-house-election-winner"
+ },
+ "2026-house-wv-02": {
+  "office": "house",
+  "state": "WV",
+  "district": 2,
+  "label": "WV-02 House",
+  "event_id": "191690",
+  "event_slug": "wv-02-house-election-winner"
+ },
+ "2026-house-wy-al": {
+  "office": "house",
+  "state": "WY",
+  "district": 0,
+  "label": "WY-AL House",
+  "event_id": "191691",
+  "event_slug": "wy-al-house-election-winner"
+ },
+ "2026-senate-ak": {
+  "office": "senate",
+  "state": "AK",
+  "district": null,
+  "label": "AK Senate",
+  "event_id": "59233",
+  "event_slug": "alaska-senate-election-winner"
+ },
+ "2026-senate-al": {
+  "office": "senate",
+  "state": "AL",
+  "district": null,
+  "label": "AL Senate",
+  "event_id": "57637",
+  "event_slug": "alabama-senate-election-winner-154"
+ },
+ "2026-senate-ar": {
+  "office": "senate",
+  "state": "AR",
+  "district": null,
+  "label": "AR Senate",
+  "event_id": "57639",
+  "event_slug": "arkansas-senate-election-winner"
+ },
+ "2026-senate-co": {
+  "office": "senate",
+  "state": "CO",
+  "district": null,
+  "label": "CO Senate",
+  "event_id": "57640",
+  "event_slug": "colorado-senate-election-winner"
+ },
+ "2026-senate-de": {
+  "office": "senate",
+  "state": "DE",
+  "district": null,
+  "label": "DE Senate",
+  "event_id": "57641",
+  "event_slug": "delaware-senate-election-winner"
+ },
+ "2026-senate-fl": {
+  "office": "senate",
+  "state": "FL",
+  "district": null,
+  "label": "FL Senate",
+  "event_id": "57681",
+  "event_slug": "florida-senate-election-winner"
+ },
+ "2026-senate-ga": {
+  "office": "senate",
+  "state": "GA",
+  "district": null,
+  "label": "GA Senate",
+  "event_id": "57642",
+  "event_slug": "georgia-senate-election-winner"
+ },
+ "2026-senate-ia": {
+  "office": "senate",
+  "state": "IA",
+  "district": null,
+  "label": "IA Senate",
+  "event_id": "57647",
+  "event_slug": "iowa-senate-election-winner"
+ },
+ "2026-senate-id": {
+  "office": "senate",
+  "state": "ID",
+  "district": null,
+  "label": "ID Senate",
+  "event_id": "57643",
+  "event_slug": "idaho-senate-election-winner"
+ },
+ "2026-senate-il": {
+  "office": "senate",
+  "state": "IL",
+  "district": null,
+  "label": "IL Senate",
+  "event_id": "57646",
+  "event_slug": "illinois-senate-election-winner"
+ },
+ "2026-senate-ks": {
+  "office": "senate",
+  "state": "KS",
+  "district": null,
+  "label": "KS Senate",
+  "event_id": "57648",
+  "event_slug": "kansas-senate-election-winner"
+ },
+ "2026-senate-ky": {
+  "office": "senate",
+  "state": "KY",
+  "district": null,
+  "label": "KY Senate",
+  "event_id": "57649",
+  "event_slug": "kentucky-senate-election-winner"
+ },
+ "2026-senate-la": {
+  "office": "senate",
+  "state": "LA",
+  "district": null,
+  "label": "LA Senate",
+  "event_id": "59203",
+  "event_slug": "louisiana-senate-election-winner"
+ },
+ "2026-senate-ma": {
+  "office": "senate",
+  "state": "MA",
+  "district": null,
+  "label": "MA Senate",
+  "event_id": "57655",
+  "event_slug": "massachusetts-senate-election-winner"
+ },
+ "2026-senate-me": {
+  "office": "senate",
+  "state": "ME",
+  "district": null,
+  "label": "ME Senate",
+  "event_id": "57650",
+  "event_slug": "maine-senate-election-winner"
+ },
+ "2026-senate-mi": {
+  "office": "senate",
+  "state": "MI",
+  "district": null,
+  "label": "MI Senate",
+  "event_id": "57658",
+  "event_slug": "michigan-senate-election-winner"
+ },
+ "2026-senate-mn": {
+  "office": "senate",
+  "state": "MN",
+  "district": null,
+  "label": "MN Senate",
+  "event_id": "57659",
+  "event_slug": "minnesota-senate-election-winner"
+ },
+ "2026-senate-ms": {
+  "office": "senate",
+  "state": "MS",
+  "district": null,
+  "label": "MS Senate",
+  "event_id": "57678",
+  "event_slug": "mississippi-senate-election-winner"
+ },
+ "2026-senate-mt": {
+  "office": "senate",
+  "state": "MT",
+  "district": null,
+  "label": "MT Senate",
+  "event_id": "57660",
+  "event_slug": "montana-senate-election-winner"
+ },
+ "2026-senate-nc": {
+  "office": "senate",
+  "state": "NC",
+  "district": null,
+  "label": "NC Senate",
+  "event_id": "57664",
+  "event_slug": "north-carolina-senate-election-winner"
+ },
+ "2026-senate-ne": {
+  "office": "senate",
+  "state": "NE",
+  "district": null,
+  "label": "NE Senate",
+  "event_id": "59204",
+  "event_slug": "nebraska-senate-election-winner"
+ },
+ "2026-senate-nh": {
+  "office": "senate",
+  "state": "NH",
+  "district": null,
+  "label": "NH Senate",
+  "event_id": "57661",
+  "event_slug": "new-hampshire-senate-election-winner"
+ },
+ "2026-senate-nj": {
+  "office": "senate",
+  "state": "NJ",
+  "district": null,
+  "label": "NJ Senate",
+  "event_id": "57662",
+  "event_slug": "new-jersey-senate-election-winner"
+ },
+ "2026-senate-nm": {
+  "office": "senate",
+  "state": "NM",
+  "district": null,
+  "label": "NM Senate",
+  "event_id": "57663",
+  "event_slug": "new-mexico-senate-election-winner"
+ },
+ "2026-senate-oh": {
+  "office": "senate",
+  "state": "OH",
+  "district": null,
+  "label": "OH Senate",
+  "event_id": "57682",
+  "event_slug": "ohio-senate-election-winner"
+ },
+ "2026-senate-ok": {
+  "office": "senate",
+  "state": "OK",
+  "district": null,
+  "label": "OK Senate",
+  "event_id": "57679",
+  "event_slug": "oklahoma-senate-election-winner"
+ },
+ "2026-senate-or": {
+  "office": "senate",
+  "state": "OR",
+  "district": null,
+  "label": "OR Senate",
+  "event_id": "57667",
+  "event_slug": "oregon-senate-election-winner"
+ },
+ "2026-senate-ri": {
+  "office": "senate",
+  "state": "RI",
+  "district": null,
+  "label": "RI Senate",
+  "event_id": "57668",
+  "event_slug": "rhode-island-senate-election-winner"
+ },
+ "2026-senate-sc": {
+  "office": "senate",
+  "state": "SC",
+  "district": null,
+  "label": "SC Senate",
+  "event_id": "57669",
+  "event_slug": "south-carolina-senate-election-winner"
+ },
+ "2026-senate-sd": {
+  "office": "senate",
+  "state": "SD",
+  "district": null,
+  "label": "SD Senate",
+  "event_id": "57670",
+  "event_slug": "south-dakota-senate-election-winner"
+ },
+ "2026-senate-tn": {
+  "office": "senate",
+  "state": "TN",
+  "district": null,
+  "label": "TN Senate",
+  "event_id": "57671",
+  "event_slug": "tennessee-senate-election-winner"
+ },
+ "2026-senate-tx": {
+  "office": "senate",
+  "state": "TX",
+  "district": null,
+  "label": "TX Senate",
+  "event_id": "57672",
+  "event_slug": "texas-senate-election-winner"
+ },
+ "2026-senate-va": {
+  "office": "senate",
+  "state": "VA",
+  "district": null,
+  "label": "VA Senate",
+  "event_id": "57673",
+  "event_slug": "virginia-senate-election-winner"
+ },
+ "2026-senate-wv": {
+  "office": "senate",
+  "state": "WV",
+  "district": null,
+  "label": "WV Senate",
+  "event_id": "57674",
+  "event_slug": "west-virginia-senate-election-winner"
+ },
+ "2026-senate-wy": {
+  "office": "senate",
+  "state": "WY",
+  "district": null,
+  "label": "WY Senate",
+  "event_id": "57675",
+  "event_slug": "wyoming-senate-election-winner"
+ }
+}
