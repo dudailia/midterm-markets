@@ -55,7 +55,7 @@ A coin flip scores 0.25 on Brier.
 
 ## Post-hoc additions (not part of the pre-registered analysis)
 
-Added on 2026-12-01, after the results above were published. No verdict uses them, and [`DEVIATIONS.md`](DEVIATIONS.md) records them (entries 7 and 8). The numbers are in `results/summary.json` under `post_hoc`.
+Added on 2026-12-01, after the results above were published. No verdict uses them, and [`DEVIATIONS.md`](DEVIATIONS.md) records them (entries 7 to 9). The numbers are in `results/summary.json` under `post_hoc`.
 
 **H2 counted once per race.** Contracts in the same race are not independent: their prices sum to about one and exactly one of them wins. In a two-way race both contracts add the same term to the Spiegelhalter statistic, so the pre-registered test counts each race about twice. Counting each contested race once, through its T-0 favorite (75 contracts):
 
@@ -75,6 +75,36 @@ The H2 verdict is unchanged: still no significant miscalibration, and with half 
 | Safe (0.90 or higher) | 0.973 | 399 of 400 (99.75%) | 98.60% to 99.96% |
 
 In contested races the favorites won about as often as their prices implied. In safe races they won slightly more often than implied: the interval sits entirely above the 0.973 average price. That is consistent with the known favorite-longshot pattern, but it was not tested.
+
+**Upsets** (descriptive). The 25 races where the T-0 favorite lost, from the most confident favorite down. The winner's price is its own last trade at or before T-0, so the two prices need not sum to one. Candidate names, with Polymarket's own outcome labels kept verbatim, are in `summary.json` under `post_hoc.upsets`.
+
+| # | Race | Group at T-0 | Favorite's price | Winner's price |
+| - | - | - | - | - |
+| 1 | TN-04 House | safe | 0.98 | 0.02 |
+| 2 | MS Senate | in between | 0.87 | 0.13 |
+| 3 | NC-06 House | in between | 0.86 | 0.15 |
+| 4 | NC-05 House | contested | 0.81 | 0.19 |
+| 5 | IN-05 House | contested | 0.81 | 0.25 |
+| 6 | NC-14 House | contested | 0.78 | 0.21 |
+| 7 | TX-09 House | contested | 0.73 | 0.27 |
+| 8 | OH-10 House | contested | 0.72 | 0.28 |
+| 9 | SC Senate | contested | 0.71 | 0.30 |
+| 10 | CO-04 House | contested | 0.67 | 0.31 |
+| 11 | TX Governor | contested | 0.66 | 0.35 |
+| 12 | NC-09 House | contested | 0.65 | 0.35 |
+| 13 | KS Governor | contested | 0.64 | 0.36 |
+| 14 | FL-09 House | contested | 0.63 | 0.37 |
+| 15 | TX-23 House | contested | 0.63 | 0.36 |
+| 16 | MO-02 House | contested | 0.61 | 0.40 |
+| 17 | OH-15 House | contested | 0.59 | 0.42 |
+| 18 | NC-13 House | contested | 0.59 | 0.40 |
+| 19 | NC-03 House | contested | 0.57 | 0.42 |
+| 20 | NJ-02 House | contested | 0.55 | 0.46 |
+| 21 | NY-17 House | contested | 0.53 | 0.49 |
+| 22 | CA-40 House | contested | 0.53 | 0.46 |
+| 23 | CO-05 House | contested | 0.53 | 0.47 |
+| 24 | NV-02 House | contested | 0.53 | 0.48 |
+| 25 | SC-01 House | contested | 0.52 | 0.49 |
 
 ## Limitations
 

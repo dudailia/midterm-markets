@@ -147,9 +147,8 @@ def core(contracts_all, include_key, price_key, with_mde=True):
     """All primary metrics at T-0 for one choice of contract set and price source."""
     fav0 = race_favorites(contracts_all, price_key, "t0")
     inc = [c for c in contracts_all if c[include_key] and c[price_key]["t0"] is not None]
-    for c in inc:
-        c["_band_t0"] = fav0.get(c["race_id"], {}).get("band")
-    contested = [c for c in inc if c["_band_t0"] == "contested"]
+    band_t0 = {c["contract_id"]: fav0.get(c["race_id"], {}).get("band") for c in inc}  # no mutation of the inputs
+    contested = [c for c in inc if band_t0[c["contract_id"]] == "contested"]
     p_all = [c[price_key]["t0"] for c in inc]
     y_all = [float(c["won"]) for c in inc]
     p_c = np.array([c[price_key]["t0"] for c in contested], float)
@@ -158,8 +157,8 @@ def core(contracts_all, include_key, price_key, with_mde=True):
         "h1": h1_block(fav0),
         "contracts_all": contract_metrics(p_all, y_all),
         "contracts_contested": contract_metrics(p_c, y_c),
-        "contracts_safe": contract_metrics([c[price_key]["t0"] for c in inc if c["_band_t0"] == "safe"],
-                                           [float(c["won"]) for c in inc if c["_band_t0"] == "safe"]),
+        "contracts_safe": contract_metrics([c[price_key]["t0"] for c in inc if band_t0[c["contract_id"]] == "safe"],
+                                           [float(c["won"]) for c in inc if band_t0[c["contract_id"]] == "safe"]),
         "h3": h3_block(contested, price_key=price_key),
     }
     out["h2"] = h2_block(p_c, y_c) if with_mde else {"n": int(len(p_c)), **dict(zip(["z", "p_value"], stats.spiegelhalter(p_c, y_c)))}
@@ -227,7 +226,22 @@ def race_clustered_spiegelhalter(contracts_by_race):
     return float(z), float(2 * stats.norm.sf(abs(z)))
 
 
-def post_hoc_block(fav0, contested_contracts, h2_verdict):
+def upsets(fav0, contracts, races_built):
+    """Every race whose single T-0 favorite lost, most confident favorite first. Descriptive."""
+    by_id = {c["contract_id"]: c for c in contracts}
+    winner = {c["race_id"]: c for c in contracts if c["won"]}
+    out = []
+    for rid, f in fav0.items():
+        if f["status"] != "ok" or f["won"]:
+            continue
+        fc, w = by_id[f["contract_id"]], winner[rid]
+        out.append({"race_id": rid, "label": races_built[rid]["label"], "band_t0": f["band"],
+                    "favorite_outcome_label": fc["outcome_label"], "favorite_p_t0": f["price"],
+                    "winner_outcome_label": w["outcome_label"], "winner_p_t0": w["p"]["t0"]})
+    return sorted(out, key=lambda r: (-r["favorite_p_t0"], r["race_id"]))
+
+
+def post_hoc_block(fav0, contested_contracts, h2_verdict, contracts, races_built):
     """Post-hoc additions: H2 counted once per race, and implied vs actual favorite win rates by band."""
     con = sorted((f for f in fav0.values() if f["status"] == "ok" and f["band"] == "contested"), key=lambda f: f["contract_id"])
     p = np.array([f["price"] for f in con], float)
@@ -262,6 +276,7 @@ def post_hoc_block(fav0, contested_contracts, h2_verdict):
                                      "definition": "all contested contracts, null variance taken per race (one winner per race)"},
         },
         "implied_vs_actual": implied,
+        "upsets": upsets(fav0, contracts, races_built),
     }
 
 
@@ -340,7 +355,7 @@ def main():
         },
         "power_note": power_note(primary["h2"]),
         "post_hoc": post_hoc_block(fav0, [c for c in inc if fav0.get(c["race_id"], {}).get("band") == "contested"],
-                                   primary["h2"]["verdict"]),
+                                   primary["h2"]["verdict"], contracts, races_built),
         "verdicts": {"h1": primary["h1"]["verdict"], "h2": primary["h2"]["verdict"], "h3": primary["h3"]["verdict"]},
         "races": race_rows,
         "contracts": contract_rows,

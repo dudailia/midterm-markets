@@ -273,3 +273,22 @@ def test_post_hoc_implied_vs_actual(summary):
         assert row["mean_favorite_price"] == pytest.approx(sum(p for p, _ in xs) / len(xs))
         assert row["wins"] == sum(1 for _, w in xs if w) == h1[f"accuracy_{band}"]["k"]
         assert row["ci"] == h1[f"accuracy_{band}"]["ci"]
+
+
+def test_post_hoc_upsets_are_every_losing_favorite(summary):
+    u = summary["post_hoc"]["upsets"]
+    lost = {r["race_id"]: r for r in summary["races"] if r["favorite_status_t0"] == "ok" and r["favorite_won_t0"] is False}
+    h1 = summary["primary_t0"]["h1"]["accuracy_all"]
+    assert len(u) == len(lost) == h1["n"] - h1["k"]
+    assert [r["favorite_p_t0"] for r in u] == sorted((r["favorite_p_t0"] for r in u), reverse=True)
+    for r in u:
+        assert r["favorite_p_t0"] == lost[r["race_id"]]["favorite_p_t0"]
+        assert r["winner_p_t0"] == lost[r["race_id"]]["winner_p"]["t0"]
+        assert r["band_t0"] == lost[r["race_id"]]["band_t0"]
+
+
+def test_core_does_not_mutate_its_inputs(contracts):
+    import copy
+    rows = copy.deepcopy(contracts)
+    analyze.core(rows, "included_24h", "p", with_mde=False)
+    assert rows == contracts
