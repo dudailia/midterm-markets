@@ -83,7 +83,7 @@ wrote results/figures/a-safe-vs-contested.png
 wrote results/figures/b-reliability-t0.png
 wrote results/figures/c-convergence.png
 site-data -> ~/iliaduda-site/public/data
-wrote ~/iliaduda-site/public/data/midterm-markets.json (0.47 MB) and series (1.21 MB); 130110 traced numbers; research_commit 6c77556cba
+wrote ~/iliaduda-site/public/data/midterm-markets.json (0.47 MB) and series (1.21 MB); 130134 traced numbers; research_commit 8075be36bf
 PYTHONPATH=src uv run pytest -q
-........................................................                 [100%]
-56 passed in 34.61s
+.............................................................            [100%]
+61 passed in 56.81s

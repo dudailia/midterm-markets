@@ -2,8 +2,8 @@
  "meta": {
   "prereg_tag": "prereg-v1",
   "prereg_commit": "6865964350472b64f7509befc4a795b1b6658f52",
-  "analysis_commit": "6c77556cba217ab3b93ef48c1ae9172dbb47362a",
-  "generated_at": "2026-12-02T03:22:07.898372Z",
+  "analysis_commit": "8075be36bf0941f847f4fb4d9ce86e68e83c9c6a",
+  "generated_at": "2026-12-02T04:35:39.984915Z",
   "data_pulled_at": "2026-12-01T03:24:04.335117+00:00",
   "data_pull_started_at": "2026-12-01T03:19:35.288874+00:00",
   "snapshots": {
@@ -2817,6 +2817,96 @@
   }
  },
  "power_note": "With 154 contested contracts, the smallest overconfidence shift the test detects with 80% power is 0.110 (prices pulled that far toward 0.5).",
+ "post_hoc": {
+  "note": "Post-hoc, not part of the pre-registered analysis. Added 2026-12-01, after the results were published, and not used for any verdict. See DEVIATIONS.md.",
+  "h2_per_race": {
+   "unit": "one contract per contested race: the T-0 favorite",
+   "n": 75,
+   "z": -0.9868291486567932,
+   "p_value": 0.32372640251248086,
+   "mde": 0.17,
+   "power_curve": {
+    "0.005": 0.054,
+    "0.01": 0.0545,
+    "0.015": 0.067,
+    "0.02": 0.0625,
+    "0.025": 0.084,
+    "0.03": 0.1035,
+    "0.035": 0.1095,
+    "0.04": 0.137,
+    "0.045": 0.145,
+    "0.05": 0.156,
+    "0.055": 0.1755,
+    "0.06": 0.2245,
+    "0.065": 0.2365,
+    "0.07": 0.2735,
+    "0.075": 0.3015,
+    "0.08": 0.3185,
+    "0.085": 0.356,
+    "0.09": 0.38,
+    "0.095": 0.4225,
+    "0.1": 0.4475,
+    "0.105": 0.478,
+    "0.11": 0.5215,
+    "0.115": 0.5505,
+    "0.12": 0.556,
+    "0.125": 0.6075,
+    "0.13": 0.6405,
+    "0.135": 0.665,
+    "0.14": 0.69,
+    "0.145": 0.719,
+    "0.15": 0.7225,
+    "0.155": 0.7545,
+    "0.16": 0.783,
+    "0.165": 0.7975,
+    "0.17": 0.811
+   },
+   "mean_price": 0.6988311022413333,
+   "win_rate": 0.7066666666666667,
+   "verdict_under_h2_rule": "inconclusive-low-power",
+   "h2_verdict": "inconclusive-low-power",
+   "h2_verdict_unchanged": true,
+   "check_race_clustered": {
+    "n_contracts": 154,
+    "n_races": 75,
+    "z": -1.0208417110686354,
+    "p_value": 0.3073294389287732,
+    "definition": "all contested contracts, null variance taken per race (one winner per race)"
+   }
+  },
+  "implied_vs_actual": {
+   "contested": {
+    "n": 75,
+    "mean_favorite_price": 0.6988311022413333,
+    "wins": 53,
+    "win_rate": 0.7066666666666667,
+    "ci": [
+     0.5955955483261394,
+     0.7975985967809675
+    ]
+   },
+   "between": {
+    "n": 27,
+    "mean_favorite_price": 0.8722222215592593,
+    "wins": 25,
+    "win_rate": 0.9259259259259259,
+    "ci": [
+     0.7663040731697686,
+     0.9794453459390113
+    ]
+   },
+   "safe": {
+    "n": 400,
+    "mean_favorite_price": 0.972945875936,
+    "wins": 399,
+    "win_rate": 0.9975,
+    "ci": [
+     0.9859767149241766,
+     0.9995585522131983
+    ]
+   }
+  }
+ },
  "verdicts": {
   "h1": "supported",
   "h2": "inconclusive-low-power",
