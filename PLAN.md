@@ -59,7 +59,7 @@ tests/
 
 ## Makefile targets
 
-`data` (discover + races + pull_prices + verify_raw), `build`, `analyze`, `figures`, `site-data`, `test`, `all`. `PYTHONPATH=src` is set in the Makefile.
+`data` (discover + races + pull_prices + verify_raw), `build`, `analyze`, `figures`, `site-data`, `test`, `all`, and `summary` (the one-page PDF, added 2026-12-01). `PYTHONPATH=src` is set in the Makefile.
 
 ## Tests
 
@@ -76,12 +76,12 @@ tests/
 | - | - | - |
 | Docs, probes, discovery, universe, blind pull | 40 min | done |
 | Owner approval, commit, tag `prereg-v1` | 5 min | done |
-| build.py + settlement and snapshot tests | 30 min | |
-| stats.py + unit tests | 20 min | |
-| analyze.py -> summary.json, verdict cards | 20 min | |
-| Ground-truth check (20 races vs AP-attributed reports) | 15 min | |
-| site_data.py + schema, trace and synthetic tests | 20 min | |
-| figures.py | 10 min | |
-| make all from clean, DEVIATIONS, README | 10 min | |
+| build.py + settlement and snapshot tests | 30 min | done |
+| stats.py + unit tests | 20 min | done |
+| analyze.py -> summary.json, verdict cards | 20 min | done |
+| Ground-truth check (20 races vs AP-attributed reports) | 15 min | done |
+| site_data.py + schema, trace and synthetic tests | 20 min | done |
+| figures.py | 10 min | done |
+| make all from clean, DEVIATIONS, README | 10 min | done |
 
 Cut first if it runs long: (1) the robustness checks (168-hour window, Polymarket series); (2) the T-1 and T-7 calibration panels (keep T-0 and T-30); (3) figure polish. Never cut: the five required tests or the ground-truth check.
