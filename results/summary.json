@@ -2,8 +2,8 @@
  "meta": {
   "prereg_tag": "prereg-v1",
   "prereg_commit": "6865964350472b64f7509befc4a795b1b6658f52",
-  "analysis_commit": "8075be36bf0941f847f4fb4d9ce86e68e83c9c6a",
-  "generated_at": "2026-12-02T04:35:39.984915Z",
+  "analysis_commit": "9f8d62eb5e478c68f3c10e77a4adae1dd4ca267e",
+  "generated_at": "2026-12-02T04:42:20.853070Z",
   "data_pulled_at": "2026-12-01T03:24:04.335117+00:00",
   "data_pull_started_at": "2026-12-01T03:19:35.288874+00:00",
   "snapshots": {
@@ -2905,7 +2905,234 @@
      0.9995585522131983
     ]
    }
-  }
+  },
+  "upsets": [
+   {
+    "race_id": "2026-house-tn-04",
+    "label": "TN-04 House",
+    "band_t0": "safe",
+    "favorite_outcome_label": "Scott DesJarlais (R)",
+    "favorite_p_t0": 0.98,
+    "winner_outcome_label": "Victoria Broderick (D)",
+    "winner_p_t0": 0.023
+   },
+   {
+    "race_id": "2026-senate-ms",
+    "label": "MS Senate",
+    "band_t0": "between",
+    "favorite_outcome_label": "Cindy Hyde-Smith (R)",
+    "favorite_p_t0": 0.869999998,
+    "winner_outcome_label": "Scott Colom (D)",
+    "winner_p_t0": 0.13
+   },
+   {
+    "race_id": "2026-house-nc-06",
+    "label": "NC-06 House",
+    "band_t0": "between",
+    "favorite_outcome_label": "Addison McDowell (R)",
+    "favorite_p_t0": 0.86,
+    "winner_outcome_label": "Cyril Jefferson (D)",
+    "winner_p_t0": 0.15
+   },
+   {
+    "race_id": "2026-house-nc-05",
+    "label": "NC-05 House",
+    "band_t0": "contested",
+    "favorite_outcome_label": "Virginia Foxx (R)",
+    "favorite_p_t0": 0.81,
+    "winner_outcome_label": "Chuck Hubbard (D)",
+    "winner_p_t0": 0.1889999868
+   },
+   {
+    "race_id": "2026-house-in-05",
+    "label": "IN-05 House",
+    "band_t0": "contested",
+    "favorite_outcome_label": "Victoria Spartz (R)",
+    "favorite_p_t0": 0.809999994,
+    "winner_outcome_label": "J. D. Ford (D)",
+    "winner_p_t0": 0.25
+   },
+   {
+    "race_id": "2026-house-nc-14",
+    "label": "NC-14 House",
+    "band_t0": "contested",
+    "favorite_outcome_label": "Tim Moore (R)",
+    "favorite_p_t0": 0.78,
+    "winner_outcome_label": "Lakesha Womack (D)",
+    "winner_p_t0": 0.20999999999999996
+   },
+   {
+    "race_id": "2026-house-tx-09",
+    "label": "TX-09 House",
+    "band_t0": "contested",
+    "favorite_outcome_label": "Alex Mealer (R)",
+    "favorite_p_t0": 0.730000007,
+    "winner_outcome_label": "Leticia Gutierrez (D)",
+    "winner_p_t0": 0.2699999995
+   },
+   {
+    "race_id": "2026-house-oh-10",
+    "label": "OH-10 House",
+    "band_t0": "contested",
+    "favorite_outcome_label": "Mike Turner (R)",
+    "favorite_p_t0": 0.72,
+    "winner_outcome_label": "Kristina Knickerbocker (D)",
+    "winner_p_t0": 0.2799999933
+   },
+   {
+    "race_id": "2026-senate-sc",
+    "label": "SC Senate",
+    "band_t0": "contested",
+    "favorite_outcome_label": "Darline Graham Nordone (R)",
+    "favorite_p_t0": 0.7099998509,
+    "winner_outcome_label": "Annie Andrews (D)",
+    "winner_p_t0": 0.3
+   },
+   {
+    "race_id": "2026-house-co-04",
+    "label": "CO-04 House",
+    "band_t0": "contested",
+    "favorite_outcome_label": "Lauren Boebert (R)",
+    "favorite_p_t0": 0.6699999956,
+    "winner_outcome_label": "Eileen Laubacher (D)",
+    "winner_p_t0": 0.31000000000000005
+   },
+   {
+    "race_id": "2026-governor-tx",
+    "label": "TX Governor",
+    "band_t0": "contested",
+    "favorite_outcome_label": "Greg Abbott (R)",
+    "favorite_p_t0": 0.6589999988,
+    "winner_outcome_label": "Gina Hinojosa (D) ",
+    "winner_p_t0": 0.35
+   },
+   {
+    "race_id": "2026-house-nc-09",
+    "label": "NC-09 House",
+    "band_t0": "contested",
+    "favorite_outcome_label": "Richard Hudson (R)",
+    "favorite_p_t0": 0.6499999946,
+    "winner_outcome_label": "Richard Ojeda (D)",
+    "winner_p_t0": 0.35
+   },
+   {
+    "race_id": "2026-governor-ks",
+    "label": "KS Governor",
+    "band_t0": "contested",
+    "favorite_outcome_label": "Ty Masterson (R)",
+    "favorite_p_t0": 0.64,
+    "winner_outcome_label": "Cindy Holscher (D)",
+    "winner_p_t0": 0.3599999971
+   },
+   {
+    "race_id": "2026-house-fl-09",
+    "label": "FL-09 House",
+    "band_t0": "contested",
+    "favorite_outcome_label": "Dan Green (R)",
+    "favorite_p_t0": 0.63,
+    "winner_outcome_label": "Darren Soto (D)",
+    "winner_p_t0": 0.37
+   },
+   {
+    "race_id": "2026-house-tx-23",
+    "label": "TX-23 House",
+    "band_t0": "contested",
+    "favorite_outcome_label": "Brandon Herrera (R)",
+    "favorite_p_t0": 0.6299998362,
+    "winner_outcome_label": "Katy Padilla Stout (D)",
+    "winner_p_t0": 0.36
+   },
+   {
+    "race_id": "2026-house-mo-02",
+    "label": "MO-02 House",
+    "band_t0": "contested",
+    "favorite_outcome_label": "Ann Wagner (R)",
+    "favorite_p_t0": 0.61,
+    "winner_outcome_label": "Fred Wellman (D)",
+    "winner_p_t0": 0.401960784
+   },
+   {
+    "race_id": "2026-house-oh-15",
+    "label": "OH-15 House",
+    "band_t0": "contested",
+    "favorite_outcome_label": "Mike Carey (R)",
+    "favorite_p_t0": 0.5900000000000001,
+    "winner_outcome_label": "Don Leonard (D)",
+    "winner_p_t0": 0.42000000000000004
+   },
+   {
+    "race_id": "2026-house-nc-13",
+    "label": "NC-13 House",
+    "band_t0": "contested",
+    "favorite_outcome_label": "Brad Knott (R)",
+    "favorite_p_t0": 0.59,
+    "winner_outcome_label": "Paul Barringer (D)",
+    "winner_p_t0": 0.4
+   },
+   {
+    "race_id": "2026-house-nc-03",
+    "label": "NC-03 House",
+    "band_t0": "contested",
+    "favorite_outcome_label": "Greg Murphy (R)",
+    "favorite_p_t0": 0.57,
+    "winner_outcome_label": "Raymond Smith Jr. (D)",
+    "winner_p_t0": 0.420000005
+   },
+   {
+    "race_id": "2026-house-nj-02",
+    "label": "NJ-02 House",
+    "band_t0": "contested",
+    "favorite_outcome_label": "Jeff Van Drew (R)",
+    "favorite_p_t0": 0.55,
+    "winner_outcome_label": "Zack Mullock (D)",
+    "winner_p_t0": 0.46
+   },
+   {
+    "race_id": "2026-house-ny-17",
+    "label": "NY-17 House",
+    "band_t0": "contested",
+    "favorite_outcome_label": "Mike Lawler (R)",
+    "favorite_p_t0": 0.53,
+    "winner_outcome_label": "Cait Conley (D)",
+    "winner_p_t0": 0.4899999989
+   },
+   {
+    "race_id": "2026-house-ca-40",
+    "label": "CA-40 House",
+    "band_t0": "contested",
+    "favorite_outcome_label": "Young Kim",
+    "favorite_p_t0": 0.5299999961,
+    "winner_outcome_label": "Ken Calvert",
+    "winner_p_t0": 0.46
+   },
+   {
+    "race_id": "2026-house-co-05",
+    "label": "CO-05 House",
+    "band_t0": "contested",
+    "favorite_outcome_label": "Jeff Crank (R)",
+    "favorite_p_t0": 0.5299999889,
+    "winner_outcome_label": "Jessica Killin (D)",
+    "winner_p_t0": 0.47
+   },
+   {
+    "race_id": "2026-house-nv-02",
+    "label": "NV-02 House",
+    "band_t0": "contested",
+    "favorite_outcome_label": "David Flippo (R)",
+    "favorite_p_t0": 0.5299999399,
+    "winner_outcome_label": "Teresa Benitez-Thompson (D)",
+    "winner_p_t0": 0.48
+   },
+   {
+    "race_id": "2026-house-sc-01",
+    "label": "SC-01 House",
+    "band_t0": "contested",
+    "favorite_outcome_label": "Jenny Costa Honeycutt (R)",
+    "favorite_p_t0": 0.5199999659,
+    "winner_outcome_label": "Nancy Lacore (D)",
+    "winner_p_t0": 0.49
+   }
+  ]
  },
  "verdicts": {
   "h1": "supported",
