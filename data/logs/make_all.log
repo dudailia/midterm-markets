@@ -82,8 +82,8 @@ PYTHONPATH=src uv run python -m mm.figures
 wrote results/figures/a-safe-vs-contested.png
 wrote results/figures/b-reliability-t0.png
 wrote results/figures/c-convergence.png
-SITE_DATA_DIR=~/iliaduda-site/public/data PYTHONPATH=src uv run python -m mm.site_data
-wrote ~/iliaduda-site/public/data/midterm-markets.json (0.47 MB) and series (1.21 MB); 130110 traced numbers; research_commit 56536ed9f0
+site-data -> ~/iliaduda-site/public/data
+wrote ~/iliaduda-site/public/data/midterm-markets.json (0.47 MB) and series (1.21 MB); 130110 traced numbers; research_commit 6c77556cba
 PYTHONPATH=src uv run pytest -q
 ........................................................                 [100%]
-56 passed in 42.74s
+56 passed in 34.61s
