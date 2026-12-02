@@ -23,7 +23,8 @@ figures:
 	$(PY) -m mm.figures
 
 site-data:
-	SITE_DATA_DIR=$(SITE_DATA_DIR) $(PY) -m mm.site_data
+	@echo "site-data -> $(subst $(HOME),~,$(SITE_DATA_DIR))"
+	@SITE_DATA_DIR=$(SITE_DATA_DIR) $(PY) -m mm.site_data
 
 test:
 	PYTHONPATH=src uv run pytest -q

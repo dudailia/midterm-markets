@@ -2,7 +2,7 @@
 
 Working plan for the 2.5-hour study. The pre-registration is the contract; this file is the how.
 
-Scope (owner decision 2026-11-30): Polymarket international only. Kalshi was dropped over its data terms (see TERMS.md); Polymarket US is a coverage limit.
+Scope (owner decision 2026-11-30): Polymarket international only. Kalshi was dropped over its data terms (its API use is limited to a member's own trading); Polymarket US is a coverage limit.
 
 ## Measured on real requests (2026-11-30 / 2026-12-01 UTC)
 

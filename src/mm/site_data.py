@@ -183,7 +183,7 @@ def main():
         (d / "midterm-markets.json").write_text(b_txt)
         (d / "midterm-markets-series.json").write_text(s_txt)
     (local / "trace.json").write_text(json.dumps(trace) + "\n")
-    print(f"wrote {out_dir}/midterm-markets.json ({len(b_txt)/1e6:.2f} MB) and series ({len(s_txt)/1e6:.2f} MB); "
+    print(f"wrote {str(out_dir).replace(str(Path.home()), '~')}/midterm-markets.json ({len(b_txt)/1e6:.2f} MB) and series ({len(s_txt)/1e6:.2f} MB); "
           f"{len(trace)} traced numbers; research_commit {commit[:10]}")
 
 
