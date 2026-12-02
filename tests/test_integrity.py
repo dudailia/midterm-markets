@@ -219,3 +219,14 @@ def test_groundtruth_all_match():
     rows = list(csv.DictReader((RESULTS / "groundtruth_check.csv").open()))
     assert len(rows) == 20 and all(r["match"] == "yes" for r in rows)
     assert all(r["url"].startswith("https://") for r in rows)
+
+
+def test_summary_page_numbers_come_from_summary(summary):
+    from mm import summary_pdf
+
+    page = summary_pdf.html(summary)
+    h1 = summary["primary_t0"]["h1"]
+    for x in (f"{100 * h1['accuracy_all']['value']:.1f}%", f"{100 * h1['accuracy_contested']['value']:.1f}%",
+              f"{100 * h1['share_safe']['value']:.1f}%", f"p = {summary['primary_t0']['h2']['p_value']:.2f}"):
+        assert x in page, x
+    assert (ROOT / "SUMMARY.pdf").exists()

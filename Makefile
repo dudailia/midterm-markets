@@ -1,7 +1,7 @@
 PY := PYTHONPATH=src uv run python
 SITE_DATA_DIR ?= $(HOME)/iliaduda-site/public/data
 
-.PHONY: data build analyze figures site-data test all groundtruth
+.PHONY: data build analyze figures site-data summary test all groundtruth
 
 data:
 	$(PY) -m mm.discover
@@ -25,6 +25,9 @@ figures:
 site-data:
 	@echo "site-data -> $(subst $(HOME),~,$(SITE_DATA_DIR))"
 	@SITE_DATA_DIR=$(SITE_DATA_DIR) $(PY) -m mm.site_data
+
+summary:
+	$(PY) -m mm.summary_pdf
 
 test:
 	PYTHONPATH=src uv run pytest -q
