@@ -1,8 +1,9 @@
-"""Three static PNGs for LinkedIn, 2160 x 2700 px. Every number comes from results/summary.json.
+"""Static PNGs for LinkedIn, 2160 x 2700 px. Every number comes from results/summary.json.
 
 (a) safe vs contested: share of races and favorite accuracy per group
 (b) reliability diagram at T-0: all contracts vs contested-race contracts
 (c) convergence from T-30 to T-0: the eventual winner's price, contested vs safe races
+(d) post-hoc, descriptive: the favorite's implied win rate (mean T-0 price) against how often it won, by band
 
 Palette (validated with the dataviz validator, light surface): teal #008573 marks
 contested races; neutral gray marks everything else. No red, blue or purple.
@@ -53,12 +54,14 @@ def frame(fig, title, subtitle, source):
     fig.text(0.07, 0.022, source, fontsize=8.2, color=INK2, va="bottom", linespacing=1.5)
 
 
-def source_line(s):
+def source_line(s, post_hoc=False):
     m = s["meta"]
+    status = ("Post-hoc, descriptive, not pre-registered"
+              if post_hoc else "Pre-registered (tag prereg-v1)")
     return ("Source: Polymarket public API, international exchange only. Kalshi and Polymarket US not covered.\n"
             f"Data pulled {m['data_pulled_at'][:10]}. Price: last trade at or before T-0 (2026-11-03 18:00 ET).\n"
             "Outcomes: contract settlement; a random 20-race sample matched AP-attributed reports.\n"
-            f"Pre-registered (tag prereg-v1), analysis commit {m['analysis_commit'][:7]}. Ilia Duda, iliaduda.com")
+            f"{status}, analysis commit {m['analysis_commit'][:7]}. Ilia Duda, iliaduda.com")
 
 
 def fig_a(s):
@@ -202,10 +205,56 @@ def fig_c(s):
     return fig
 
 
+def fig_d(s):
+    iv = s["post_hoc"]["implied_vs_actual"]
+    rows = [("Safe: favorite at 0.90 or higher", iv["safe"], GRAY),
+            ("In between: 0.85 to 0.90", iv["between"], GRAY),
+            ("Contested: favorite below 0.85", iv["contested"], TEAL)]
+    c, sf = iv["contested"], iv["safe"]
+    fig = plt.figure(figsize=(W_IN, H_IN), dpi=DPI)
+    frame(fig, "In contested races, favorites won\nabout as often as their prices said.",
+          f"For each group of races: the favorite's average price at T-0 (the win rate the market\n"
+          f"implied) against how often the favorite actually won. Contested: priced at {pct(c['mean_favorite_price'])},\n"
+          f"won {pct(c['win_rate'])}. Safe: priced at {pct(sf['mean_favorite_price'])}, won {pct(sf['win_rate'], 2)}.\n"
+          "Post-hoc and descriptive: not part of the pre-registered analysis, and not tested.",
+          source_line(s, post_hoc=True))
+    ax = fig.add_axes([0.07, 0.30, 0.86, 0.42])
+    lo_x = 0.5
+    y = np.arange(len(rows))[::-1]
+    for yi, (label, r, col) in zip(y, rows):
+        ax.plot(r["ci"], [yi, yi], color=col, lw=2.2, zorder=2, solid_capstyle="butt")
+        for x in r["ci"]:
+            ax.plot([x, x], [yi - 0.07, yi + 0.07], color=col, lw=2.2, zorder=2)
+        ax.scatter([r["win_rate"]], [yi], s=150, color=col, zorder=4, edgecolor=PAPER, linewidth=2)
+        ax.plot([r["mean_favorite_price"]] * 2, [yi - 0.2, yi + 0.2], color=INK, lw=2.4, zorder=3, solid_capstyle="butt")
+        ax.text(lo_x, yi + 0.34, f"{label}  ({r['n']} races)", fontsize=11.5, color=INK, va="bottom")
+        won = f"{pct(r['win_rate'], 2 if r['win_rate'] > 0.99 else 1)}"
+        ax.text(1.012, yi + 0.34, f"implied {pct(r['mean_favorite_price'])}   won {won}", fontsize=11.5, color=INK,
+                va="bottom", ha="right", fontweight="bold" if col == TEAL else "normal")
+    ax.set_xlim(lo_x, 1.012)
+    ax.set_ylim(-0.6, len(rows) - 0.25)
+    ax.set_yticks([])
+    ticks = [0.5, 0.6, 0.7, 0.8, 0.9, 1.0]
+    ax.set_xticks(ticks, [f"{int(round(t * 100))}%" for t in ticks])
+    ax.grid(axis="x", color=GRID, lw=0.8, zorder=0)
+    ax.spines["left"].set_visible(False)
+    ax.set_xlabel("Favorite's win rate", fontsize=11)
+    ax.plot([], [], color=INK, lw=2.4, label="Implied: favorite's average T-0 price")
+    ax.scatter([], [], s=90, color=GRAY, label="Actual: share of favorites that won, with 95% Wilson interval")
+    leg = ax.legend(loc="upper left", bbox_to_anchor=(0, -0.13), frameon=False, fontsize=10, handletextpad=0.6)
+    for t in leg.get_texts():
+        t.set_color(INK)
+    fig.text(0.07, 0.175, f"Races are grouped by their favorite's T-0 price. The axis starts at 50%. Safe favorites won\n"
+             f"{sf['wins']} of {sf['n']}; the interval ({pct(sf['ci'][0], 2)} to {pct(sf['ci'][1], 2)}) lies above their "
+             f"{pct(sf['mean_favorite_price'])} average price.", fontsize=10, color=INK2, va="top", linespacing=1.45)
+    return fig
+
+
 def main():
     s = json.loads((RESULTS / "summary.json").read_text())
     OUT.mkdir(parents=True, exist_ok=True)
-    for name, fn in (("a-safe-vs-contested", fig_a), ("b-reliability-t0", fig_b), ("c-convergence", fig_c)):
+    for name, fn in (("a-safe-vs-contested", fig_a), ("b-reliability-t0", fig_b), ("c-convergence", fig_c),
+                     ("d-implied-vs-actual", fig_d)):
         fig = fn(s)
         path = OUT / f"{name}.png"
         fig.savefig(path, dpi=DPI)

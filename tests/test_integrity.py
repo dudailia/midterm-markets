@@ -201,7 +201,7 @@ def test_h3_terciles_are_ordered_and_balanced(summary):
 def test_figures_exist_at_linkedin_size():
     from matplotlib.image import imread
 
-    for name in ("a-safe-vs-contested", "b-reliability-t0", "c-convergence"):
+    for name in ("a-safe-vs-contested", "b-reliability-t0", "c-convergence", "d-implied-vs-actual"):
         p = RESULTS / "figures" / f"{name}.png"
         assert p.exists(), name
         h, w = imread(p).shape[:2]
