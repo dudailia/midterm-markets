@@ -98,7 +98,7 @@ def step_pm_asof() -> None:
 
 
 def step_pm3h() -> None:
-    """3-hour buckets, full market life. Permanent per docs; used for the 6-hour series."""
+    """3-hour buckets, full market life. Permanent per docs; used for the on-chain payout (settlement) check."""
     url = f"{PM_DATA}/v2/prices-history"
     jobs = [(_paged_pm, ("pm_hist_10800", url, {"token_id": r["yes_token"], "interval": "max", "bucket_seconds": 10800})) for r in pm_tokens()]
     run(jobs, 12, "pm3h")

@@ -131,9 +131,24 @@ make summary  # SUMMARY.pdf (needs Google Chrome)
 
 `make site-data` also copies the site bundle to `$SITE_DATA_DIR`, which defaults to `~/iliaduda-site/public/data` (the author's site repo). Set `SITE_DATA_DIR` to another folder when you run it yourself.
 
-Raw API responses are not in this repo (Polymarket's terms; see `data/raw/`, which is gitignored). [`data/manifest/polymarket.jsonl`](data/manifest/polymarket.jsonl) lists every request, with URL, parameters, fetch time and the SHA-256 of the response. `make data` is resume-safe and re-fetches what is missing. On a fresh clone it fetches the market listing as it is today, which may differ from the frozen one; the tests fail if `data/universe/chosen_events.json` no longer matches the tag. Polymarket keeps 5-minute price history for about 60 days, so a fresh pull after early December 2026 will not recover the 5-minute series around T-30. The trade records behind every verdict are kept much longer.
+### What is in this repo, what is only local, and what can no longer be fetched
 
-Tests: the site bundle's numbers trace to `summary.json`; the site-data step refuses synthetic or fixture input; settlements are exactly 0 or 1; no price uses information after its snapshot; the bundle validates against [`SCHEMA.md`](SCHEMA.md).
+**In the repo:** the code, the request manifest ([`data/manifest/polymarket.jsonl`](data/manifest/polymarket.jsonl): URL, parameters, fetch time and SHA-256 of every response), the market lists frozen at the tag (`data/universe/`, listing metadata only), and every derived output (`results/`, including each included contract's snapshot prices and 6-hour price path, the site bundle and the figures).
+
+**Only on the author's machine:** the raw API responses (`data/raw/`, about 1.6 GB) and the tables built from them (`data/derived/`). They are not published, because of Polymarket's terms. Without them you can check that every published number traces to `results/summary.json` and that the headline numbers recompute from its per-race rows (the CI run does this: the tests that need raw data skip and say why). You cannot rebuild `summary.json` itself without re-fetching.
+
+**Re-fetching** (`make data`, resume-safe, no API key, about 10,000 requests). What a pull made today can and cannot recover:
+
+| Data | Used for | Can it be re-fetched? |
+| - | - | - |
+| Market listing (Gamma) | the race and contract lists, settlements | Yes, but as it is today. Markets may have been added or edited, so `make data` rewrites `data/universe/`; the tests fail if `chosen_events.json` no longer matches the tag. Compare with the committed lists. |
+| Every trade (`/v2/trades`) | every price and volume behind the verdicts | Probably. The API returned each market's full history when pulled, Polymarket documents no expiry, and the fills are on-chain on Polygon. Not tested over time. |
+| 3-hour price history | the on-chain settlement check | Yes. Polymarket keeps 3-hour and 12-hour history permanently. |
+| 5-minute price history (range and `as_of` queries) | the secondary price-series check and the 6-hour price paths (figure c, site series) | **No, not in full.** Polymarket keeps 5-minute history for about 60 days. The window around T-30 (2026-10-04) ages out in early December 2026, and T-0 (2026-11-03) in early January 2027. After that, a fresh pull cannot reproduce the secondary check or the price paths. |
+
+So the pre-registered verdicts rest only on data that should stay available: the listing (frozen here) and the trades. The secondary check and the price paths rest on data that is expiring, and only the hashes in the manifest will remain to show what was fetched.
+
+Tests: the site bundle's numbers trace to `summary.json`; the site-data step refuses synthetic or fixture input; settlements are exactly 0 or 1; no price uses information after its snapshot; the bundle validates against [`SCHEMA.md`](SCHEMA.md); the headline numbers and the post-hoc additions are recomputed with separate code.
 
 ## Files
 
