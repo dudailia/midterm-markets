@@ -8,11 +8,11 @@ This is a small pre-registered study on real data. The plan, thresholds and test
 
 Nothing here is investment advice. Nobody traded on this. The study is about market accuracy, not parties or candidates.
 
-## Why the headline number misleads
+## What the headline number is made of
 
-After election night, the venues and the press reported that market favorites won about 98% of settled races. Polymarket's own claim was that its favorites were right in 419 of 426 settled markets.
+After election night, the venues and the press reported that market favorites won about 98% of settled races. Polymarket's own claim was that its favorites were right in 419 of 426 settled markets. The press sources are listed, with links, in [`results/press_context.json`](results/press_context.json).
 
-On Polymarket's Senate, House and governor race-winner markets, priced at the last trade before the first polls closed (2026-11-03 18:00 ET), the favorite won 477 of 502 races: **95.0%** (95% interval 92.8% to 96.6%). The 503rd race, Iowa Senate, was an exact tie at 0.50 and has no favorite. The set of markets and the snapshot differ from the press figures, so the two numbers are not directly comparable.
+On Polymarket's Senate, House and governor race-winner markets, priced at the last trade at or before 2026-11-03 18:00 ET (when the first polls closed), the favorite won 477 of 502 races: **95.0%** (95% interval 92.8% to 96.6%). The 503rd race, Iowa Senate, was an exact tie at 0.50 and has no favorite. The set of markets and the snapshot differ from the press figures, so the two numbers are not directly comparable.
 
 Most of those races were never close. 400 of the 502 (79.7%) had a favorite priced at 0.90 or higher, and the favorite won 399 of them. In the 75 races where the favorite was priced below 0.85, the favorite won 53: **70.7%** (59.6% to 79.8%).
 
@@ -21,7 +21,7 @@ Most of those races were never close. 400 of the 502 (79.7%) had a favorite pric
 ## Method
 
 - **Venue.** Polymarket, international exchange, through its public Gamma, Data and CLOB APIs. Kalshi was dropped because its API terms limit use to a member's own trading. Polymarket US is a separate exchange and is not covered.
-- **Markets.** Race-winner markets for the 2026-11-03 general election: 35 Senate, 36 governor and 432 House races. One event per race. Contracts that never traded (placeholder outcomes) are excluded. So are unsettled ones (MN-01) and duplicate listings of the same race. That leaves 1,060 traded contracts in 503 races, and race-level accuracy uses all of them. The contract-level results (Brier, calibration, H2, H3) also drop contracts with no trade in the 24 hours before T-0, which leaves 810.
+- **Markets.** Race-winner markets for the 2026-11-03 general election: 35 Senate, 36 governor and 432 House races. One event per race. Three House seats are missing: LA-05 and LA-06 had only first-round markets on Polymarket, which are out of scope, and MN-01 had not settled. Contracts that never traded (placeholder outcomes) are excluded. So are unsettled ones (MN-01) and duplicate listings of the same race. That leaves 1,060 traded contracts in 503 races, and race-level accuracy uses all of them. The contract-level results (Brier, calibration, H2, H3) also drop contracts with no trade in the 24 hours before T-0, which leaves 810.
 - **Price.** Last trade at or before each snapshot, from Polymarket's trade records, with a trade on the NO token converted to 1 minus its price. Snapshots: T-0 = 2026-11-03 18:00 ET, and 1, 7 and 30 days before.
 - **Groups.** A race is safe when its favorite is priced at 0.90 or higher, and contested when the favorite is below 0.85.
 - **Outcomes.** Each contract's settlement (exactly 0 or 1). It matched the on-chain payout for all 1,060 traded contracts. In a random sample of 20 races (seed 20261104), every settlement matched AP-attributed reporting ([`results/groundtruth_check.csv`](results/groundtruth_check.csv)).
@@ -111,12 +111,14 @@ In contested races the favorites won about as often as their prices implied. In 
 ## Limitations
 
 - **Power.** Only 75 races were contested at T-0, with 154 contracts. H2 and H3 are inconclusive for that reason, and the intervals are wide.
+- **Last trade, not a quote.** Polymarket's public history has no bid or ask series, so each price is the last trade, and one small trade can set it. The thinnest contested contract had $1.77 of volume in the 24 hours before T-0. The secondary check with Polymarket's own price series gives the same verdicts.
 - **Thin markets.** Many House contracts traded little. 250 traded contracts had no trade in the 24 hours before T-0 and are left out of the contract-level results. Their races still count for the race-level favorite. The median included contract's last trade was about 2.9 hours before T-0.
 - **One venue, one market set.** Polymarket lists different races from other venues, and the press figures use different market sets and snapshots, so the 95.0% here and the reported 98% are not computed on the same races.
 - **Exchange coverage.** Polymarket international only. Polymarket US is not covered.
+- **Ground truth.** 20 of 20 sampled settlements matching AP reporting rules out only a high error rate (roughly above 15%). The stronger check is that every one of the 1,060 settlements matched the on-chain payout.
 - **Ties.** The Iowa Senate race had both contracts at exactly 0.50 at T-0 and is left out of race-level accuracy, as pre-registered.
 - **Price series.** Polymarket's price-history endpoint has no documented definition. Its range and point-in-time forms disagree by up to 0.04 on the same 5-minute bucket. It is used only for the secondary check and the price paths, never for a verdict.
-- **Independence.** Contracts in the same race are not independent (their prices roughly sum to one), and the tests treat them as if they were. In a two-way race both contracts add the same term to the Spiegelhalter statistic, so the H2 test overstates the evidence and its MDE is too small. Both errors push toward a significant result or a "supported" verdict; neither happened. The post-hoc per-race version above confirms the H2 verdict does not change. The two contracts of a race can also fall in different H3 terciles, so the H3 interval is somewhat too narrow. Races in the same election are correlated too, through the national environment.
+- **Independence.** Contracts in the same race are not independent (their prices roughly sum to one), and the tests treat them as if they were. In a two-way race both contracts add the same term to the Spiegelhalter statistic, so the H2 test overstates the evidence and its MDE is too small. Both errors push toward a significant result or a "supported" verdict; neither happened. The post-hoc per-race version above confirms the H2 verdict does not change. The two contracts of a race can also fall in different H3 terciles, so the H3 interval is somewhat too narrow. Races in the same election are correlated too, through the national environment, so the effective sample is smaller than the race count and every interval here is, if anything, too narrow.
 
 ## Reproduce
 
