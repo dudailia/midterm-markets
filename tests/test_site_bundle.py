@@ -121,7 +121,7 @@ def test_site_copy_is_identical(bundle):
 
     d = Path(os.environ.get("SITE_DATA_DIR", Path.home() / "iliaduda-site" / "public" / "data"))
     if not (d / "midterm-markets.json").exists():
-        pytest.skip("site directory not present")
+        pytest.skip(f"skipped: site copy not checked; {d} is not present (the author's site repo; set SITE_DATA_DIR to check another copy)")
     assert json.loads((d / "midterm-markets.json").read_text()) == bundle
 
 

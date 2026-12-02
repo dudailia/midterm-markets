@@ -1,0 +1,21 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # the pre-registration tests diff against the prereg-v1 tag
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+      - run: uv sync
+      - name: Tests that do not need the raw data
+        # data/raw/ and data/derived/ are local only (Polymarket's terms), so tests that need them
+        # skip and print why (-rs). Everything else runs against the committed outputs.
+        run: PYTHONPATH=src uv run pytest -q -rs

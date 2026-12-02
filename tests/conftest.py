@@ -9,9 +9,17 @@ RESULTS = ROOT / "results"
 UNIVERSE = ROOT / "data" / "universe"
 
 
+NOT_IN_REPO = {
+    "data/derived": "built by `make build` from the raw API cache in data/raw/, which is local only and not in the repo "
+                    "(Polymarket's terms); this test needs the raw data",
+}
+
+
 def _need(p: Path):
     if not p.exists():
-        pytest.skip(f"{p.relative_to(ROOT)} not built; run make build / make analyze")
+        rel = p.relative_to(ROOT).as_posix()
+        why = next((v for k, v in NOT_IN_REPO.items() if rel.startswith(k)), "run make analyze")
+        pytest.skip(f"skipped: {rel} is missing; {why}")
     return p
 
 

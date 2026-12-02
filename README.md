@@ -1,5 +1,7 @@
 # midterm-markets
 
+[![tests](https://github.com/dudailia/midterm-markets/actions/workflows/tests.yml/badge.svg)](https://github.com/dudailia/midterm-markets/actions/workflows/tests.yml)
+
 How accurate was Polymarket at the 2026 US midterms once the races that were never in doubt are set aside?
 
 This is a small pre-registered study on real data. The plan, thresholds and tests in [`PREREGISTRATION.md`](PREREGISTRATION.md) were committed and tagged [`prereg-v1`](https://github.com/dudailia/midterm-markets/tree/prereg-v1) at commit `6865964` before any prices were analyzed. Raw price history was downloaded and cached blind before the tag, because Polymarket's fine-grained history expires. While API coverage was being checked, before that download, a few prices for one contract (Ohio Senate) were seen; the pre-registration discloses exactly which. The tag was made locally and became public only when this repo was published, so its timestamp is self-reported. Changes after the tag are in [`DEVIATIONS.md`](DEVIATIONS.md).
