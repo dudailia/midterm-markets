@@ -205,6 +205,66 @@ def by_office(fav0):
     return out
 
 
+POST_HOC_NOTE = ("Post-hoc, not part of the pre-registered analysis. Added 2026-12-01, after the results were "
+                 "published, and not used for any verdict. See DEVIATIONS.md.")
+
+
+def race_clustered_spiegelhalter(contracts_by_race):
+    """Spiegelhalter z with the null variance taken per race: exactly one contract in a race wins, with
+    probabilities proportional to the prices. Races with one included contract use the binomial variance."""
+    num = var = 0.0
+    for xs in contracts_by_race.values():
+        p = np.array([x[0] for x in xs], float)
+        y = np.array([x[1] for x in xs], float)
+        a = 1 - 2 * p
+        num += float(np.sum((y - p) * a))
+        if len(p) == 1:
+            var += float(a[0] ** 2 * p[0] * (1 - p[0]))
+        else:
+            q = p / p.sum()
+            var += float(np.sum(a * a * q) - np.sum(a * q) ** 2)
+    z = num / np.sqrt(var)
+    return float(z), float(2 * stats.norm.sf(abs(z)))
+
+
+def post_hoc_block(fav0, contested_contracts, h2_verdict):
+    """Post-hoc additions: H2 counted once per race, and implied vs actual favorite win rates by band."""
+    con = sorted((f for f in fav0.values() if f["status"] == "ok" and f["band"] == "contested"), key=lambda f: f["contract_id"])
+    p = np.array([f["price"] for f in con], float)
+    y = np.array([float(f["won"]) for f in con], float)
+    z, pval = stats.spiegelhalter(p, y)
+    mde, powers = stats.mde_overconfidence(p, sims=2000, seed=SEED)
+    if pval is not None and pval < 0.05:
+        verdict = "not-supported"
+    elif mde is not None and mde <= 0.10:
+        verdict = "supported"
+    else:
+        verdict = "inconclusive-low-power"
+    by_race = defaultdict(list)
+    for c in contested_contracts:
+        by_race[c["race_id"]].append((c["p"]["t0"], float(c["won"])))
+    zc, pc = race_clustered_spiegelhalter(by_race)
+    implied = {}
+    for b in ("contested", "between", "safe"):
+        fs = [f for f in fav0.values() if f["status"] == "ok" and f["band"] == b]
+        a = acc_block([f["won"] for f in fs])
+        implied[b] = {"n": a["n"], "mean_favorite_price": float(np.mean([f["price"] for f in fs])),
+                      "wins": a["k"], "win_rate": a["value"], "ci": a["ci"]}
+    return {
+        "note": POST_HOC_NOTE,
+        "h2_per_race": {
+            "unit": "one contract per contested race: the T-0 favorite",
+            "n": int(len(p)), "z": z, "p_value": pval, "mde": mde, "power_curve": powers,
+            "mean_price": float(p.mean()), "win_rate": float(y.mean()),
+            "verdict_under_h2_rule": verdict, "h2_verdict": h2_verdict, "h2_verdict_unchanged": verdict == h2_verdict,
+            "check_race_clustered": {"n_contracts": sum(len(v) for v in by_race.values()), "n_races": len(by_race),
+                                     "z": zc, "p_value": pc,
+                                     "definition": "all contested contracts, null variance taken per race (one winner per race)"},
+        },
+        "implied_vs_actual": implied,
+    }
+
+
 def main():
     contracts = json.loads((DERIVED / "contracts.json").read_text())
     races_built = json.loads((DERIVED / "races.json").read_text())
@@ -279,6 +339,8 @@ def main():
             "price_history_series": rob_hist,
         },
         "power_note": power_note(primary["h2"]),
+        "post_hoc": post_hoc_block(fav0, [c for c in inc if fav0.get(c["race_id"], {}).get("band") == "contested"],
+                                   primary["h2"]["verdict"]),
         "verdicts": {"h1": primary["h1"]["verdict"], "h2": primary["h2"]["verdict"], "h3": primary["h3"]["verdict"]},
         "races": race_rows,
         "contracts": contract_rows,

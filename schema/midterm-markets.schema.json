@@ -11,7 +11,8 @@
   "verdicts",
   "power",
   "races",
-  "contracts"
+  "contracts",
+  "post_hoc"
  ],
  "properties": {
   "meta": {
@@ -1266,6 +1267,201 @@
        "null"
       ],
       "minimum": 0
+     }
+    }
+   }
+  },
+  "post_hoc": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "label",
+    "note",
+    "h2_per_race",
+    "implied_vs_actual"
+   ],
+   "properties": {
+    "label": {
+     "type": "string"
+    },
+    "note": {
+     "type": "string"
+    },
+    "h2_per_race": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "n",
+      "z",
+      "p_value",
+      "mde",
+      "mean_price",
+      "win_rate",
+      "unit",
+      "verdict_unchanged"
+     ],
+     "properties": {
+      "n": {
+       "type": "integer"
+      },
+      "z": {
+       "type": "number"
+      },
+      "p_value": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      },
+      "mde": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "mean_price": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      },
+      "win_rate": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      },
+      "unit": {
+       "type": "string"
+      },
+      "verdict_unchanged": {
+       "type": "boolean"
+      }
+     }
+    },
+    "implied_vs_actual": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "contested",
+      "between",
+      "safe"
+     ],
+     "properties": {
+      "contested": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "n",
+        "mean_favorite_price",
+        "wins",
+        "win_rate",
+        "ci"
+       ],
+       "properties": {
+        "n": {
+         "type": "integer"
+        },
+        "mean_favorite_price": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 1
+        },
+        "wins": {
+         "type": "integer"
+        },
+        "win_rate": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 1
+        },
+        "ci": {
+         "type": "array",
+         "items": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+         },
+         "minItems": 2,
+         "maxItems": 2
+        }
+       }
+      },
+      "between": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "n",
+        "mean_favorite_price",
+        "wins",
+        "win_rate",
+        "ci"
+       ],
+       "properties": {
+        "n": {
+         "type": "integer"
+        },
+        "mean_favorite_price": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 1
+        },
+        "wins": {
+         "type": "integer"
+        },
+        "win_rate": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 1
+        },
+        "ci": {
+         "type": "array",
+         "items": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+         },
+         "minItems": 2,
+         "maxItems": 2
+        }
+       }
+      },
+      "safe": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "n",
+        "mean_favorite_price",
+        "wins",
+        "win_rate",
+        "ci"
+       ],
+       "properties": {
+        "n": {
+         "type": "integer"
+        },
+        "mean_favorite_price": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 1
+        },
+        "wins": {
+         "type": "integer"
+        },
+        "win_rate": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 1
+        },
+        "ci": {
+         "type": "array",
+         "items": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+         },
+         "minItems": 2,
+         "maxItems": 2
+        }
+       }
+      }
      }
     }
    }

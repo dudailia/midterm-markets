@@ -174,3 +174,8 @@ def test_race_fields_reproduce_safe_share_and_contested(bundle):
         assert r["contested_t0"] == (r["favorite_p_t0"] < 0.85)
         if r["favorite_won_t0"]:
             assert r["winner_p"]["t0"] == r["favorite_p_t0"]
+
+
+def test_post_hoc_is_labelled_in_the_bundle(bundle):
+    assert bundle["post_hoc"]["label"] == "post-hoc, not part of the pre-registered analysis"
+    assert bundle["post_hoc"]["h2_per_race"]["verdict_unchanged"] is True

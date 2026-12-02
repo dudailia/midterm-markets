@@ -230,3 +230,46 @@ def test_summary_page_numbers_come_from_summary(summary):
               f"{100 * h1['share_safe']['value']:.1f}%", f"p = {summary['primary_t0']['h2']['p_value']:.2f}"):
         assert x in page, x
     assert (ROOT / "SUMMARY.pdf").exists()
+
+
+# ---- post-hoc additions (not pre-registered), recomputed with separate plain code ----
+
+def _race_favorites_t0(summary, band):
+    return [(r["favorite_p_t0"], r["favorite_won_t0"]) for r in summary["races"]
+            if r["favorite_status_t0"] == "ok" and r["band_t0"] == band]
+
+
+def test_post_hoc_h2_once_per_race(summary):
+    """Spiegelhalter z with one contract per contested race (the T-0 favorite), computed by hand."""
+    xs = _race_favorites_t0(summary, "contested")
+    num = sum((float(w) - p) * (1 - 2 * p) for p, w in xs)
+    var = sum((1 - 2 * p) ** 2 * p * (1 - p) for p, w in xs)
+    z = num / math.sqrt(var)
+    pval = math.erfc(abs(z) / math.sqrt(2))
+    h = summary["post_hoc"]["h2_per_race"]
+    assert h["n"] == len(xs) == summary["primary_t0"]["h1"]["accuracy_contested"]["n"]
+    assert h["z"] == pytest.approx(z) and h["p_value"] == pytest.approx(pval)
+    from mm import stats
+    mde, _ = stats.mde_overconfidence(np.array([p for p, _ in xs]), sims=2000, seed=20261103)
+    assert h["mde"] == mde
+    # the pre-registered H2 rule applied to this sample gives the same card as the published H2 verdict
+    card = "not-supported" if pval < 0.05 else ("supported" if mde is not None and mde <= 0.10 else "inconclusive-low-power")
+    assert card == h["verdict_under_h2_rule"] == summary["verdicts"]["h2"] and h["h2_verdict_unchanged"] is True
+    assert "post-hoc" in summary["post_hoc"]["note"].lower()
+
+
+def test_post_hoc_race_clustered_check_uses_the_h2_contracts(summary):
+    c = summary["post_hoc"]["h2_per_race"]["check_race_clustered"]
+    assert c["n_contracts"] == summary["primary_t0"]["h2"]["n"]
+    assert c["n_races"] == summary["primary_t0"]["h1"]["accuracy_contested"]["n"]
+
+
+def test_post_hoc_implied_vs_actual(summary):
+    h1 = summary["primary_t0"]["h1"]
+    for band in ("contested", "between", "safe"):
+        xs = _race_favorites_t0(summary, band)
+        row = summary["post_hoc"]["implied_vs_actual"][band]
+        assert row["n"] == len(xs) == h1[f"accuracy_{band}"]["n"]
+        assert row["mean_favorite_price"] == pytest.approx(sum(p for p, _ in xs) / len(xs))
+        assert row["wins"] == sum(1 for _, w in xs if w) == h1[f"accuracy_{band}"]["k"]
+        assert row["ci"] == h1[f"accuracy_{band}"]["ci"]

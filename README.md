@@ -53,6 +53,29 @@ A coin flip scores 0.25 on Brier.
 
 **Secondary checks** (pre-registered, not used for verdicts): with a 168-hour no-trade window instead of 24 hours, and with Polymarket's own price-history series in place of the last trade, all three verdicts stay the same.
 
+## Post-hoc additions (not part of the pre-registered analysis)
+
+Added on 2026-12-01, after the results above were published. No verdict uses them, and [`DEVIATIONS.md`](DEVIATIONS.md) records them (entries 7 and 8). The numbers are in `results/summary.json` under `post_hoc`.
+
+**H2 counted once per race.** Contracts in the same race are not independent: their prices sum to about one and exactly one of them wins. In a two-way race both contracts add the same term to the Spiegelhalter statistic, so the pre-registered test counts each race about twice. Counting each contested race once, through its T-0 favorite (75 contracts):
+
+| | Contracts | z | p | Smallest overconfidence detected with 80% power |
+| - | - | - | - | - |
+| Pre-registered H2 (every contested contract) | 154 | -1.44 | 0.15 | 0.11 |
+| Post-hoc, one contract per race | 75 | -0.99 | 0.32 | 0.17 |
+
+The H2 verdict is unchanged: still no significant miscalibration, and with half the units the test is even less able to rule out an error of 0.10, so the card stays "inconclusive (low power)". As a check, keeping all 154 contracts but taking the null variance per race gives z = -1.02, p = 0.31.
+
+**Implied against actual** (descriptive). For each group of races, the favorite's average T-0 price, which is the win rate the market implied, against how often the favorite actually won:
+
+| Races | Favorite's average price | Favorite won | 95% interval |
+| - | - | - | - |
+| Contested (below 0.85) | 0.699 | 53 of 75 (70.7%) | 59.6% to 79.8% |
+| In between (0.85 to 0.90) | 0.872 | 25 of 27 (92.6%) | 76.6% to 97.9% |
+| Safe (0.90 or higher) | 0.973 | 399 of 400 (99.75%) | 98.60% to 99.96% |
+
+In contested races the favorites won about as often as their prices implied. In safe races they won slightly more often than implied: the interval sits entirely above the 0.973 average price. That is consistent with the known favorite-longshot pattern, but it was not tested.
+
 ## Limitations
 
 - **Power.** Only 75 races were contested at T-0, with 154 contracts. H2 and H3 are inconclusive for that reason, and the intervals are wide.
@@ -61,7 +84,7 @@ A coin flip scores 0.25 on Brier.
 - **Exchange coverage.** Polymarket international only. Polymarket US is not covered.
 - **Ties.** The Iowa Senate race had both contracts at exactly 0.50 at T-0 and is left out of race-level accuracy, as pre-registered.
 - **Price series.** Polymarket's price-history endpoint has no documented definition. Its range and point-in-time forms disagree by up to 0.04 on the same 5-minute bucket. It is used only for the secondary check and the price paths, never for a verdict.
-- **Independence.** Contracts in the same race are not independent (their prices roughly sum to one), and the tests treat them as if they were. In a two-way race both contracts add the same term to the Spiegelhalter statistic, so the H2 test overstates the evidence and its MDE is too small. Both errors push toward a significant result or a "supported" verdict; neither happened, so the H2 verdict would not change. The two contracts of a race can also fall in different H3 terciles, so the H3 interval is somewhat too narrow. Races in the same election are correlated too, through the national environment.
+- **Independence.** Contracts in the same race are not independent (their prices roughly sum to one), and the tests treat them as if they were. In a two-way race both contracts add the same term to the Spiegelhalter statistic, so the H2 test overstates the evidence and its MDE is too small. Both errors push toward a significant result or a "supported" verdict; neither happened. The post-hoc per-race version above confirms the H2 verdict does not change. The two contracts of a race can also fall in different H3 terciles, so the H3 interval is somewhat too narrow. Races in the same election are correlated too, through the national environment.
 
 ## Reproduce
 

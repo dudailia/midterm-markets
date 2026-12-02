@@ -124,6 +124,21 @@ def build_bundle(summary: dict, press: list[dict], research_commit: str):
         "power": {"h2_mde": t.copy(["power", "h2_mde"], P + ["h2", "mde"]), "note": summary["power_note"]},
         "races": [],
         "contracts": [],
+        "post_hoc": {
+            "label": "post-hoc, not part of the pre-registered analysis",
+            "note": summary["post_hoc"]["note"],
+            "h2_per_race": {
+                **{k: t.copy(["post_hoc", "h2_per_race", k], ["post_hoc", "h2_per_race", k])
+                   for k in ("n", "z", "p_value", "mde", "mean_price", "win_rate")},
+                "unit": summary["post_hoc"]["h2_per_race"]["unit"],
+                "verdict_unchanged": summary["post_hoc"]["h2_per_race"]["h2_verdict_unchanged"],
+            },
+            "implied_vs_actual": {
+                b: {k: t.copy(["post_hoc", "implied_vs_actual", b, k], ["post_hoc", "implied_vs_actual", b, k])
+                    for k in ("n", "mean_favorite_price", "wins", "win_rate", "ci")}
+                for b in ("contested", "between", "safe")
+            },
+        },
     }
     for i, tr in enumerate(summary[P[0]]["h3"]["terciles"]):
         sp = P + ["h3", "terciles", i]
