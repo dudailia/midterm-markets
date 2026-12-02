@@ -19,7 +19,7 @@ Most of those races were never close. 400 of the 502 (79.7%) had a favorite pric
 ## Method
 
 - **Venue.** Polymarket, international exchange, through its public Gamma, Data and CLOB APIs. Kalshi was dropped because its API terms limit use to a member's own trading. Polymarket US is a separate exchange and is not covered.
-- **Markets.** Race-winner markets for the 2026-11-03 general election: 35 Senate, 36 governor and 432 House races. One event per race. Contracts that never traded (placeholder outcomes) are excluded. So are unsettled ones (MN-01) and those with no trade in the 24 hours before T-0. That leaves 810 contracts in 503 races.
+- **Markets.** Race-winner markets for the 2026-11-03 general election: 35 Senate, 36 governor and 432 House races. One event per race. Contracts that never traded (placeholder outcomes) are excluded. So are unsettled ones (MN-01) and duplicate listings of the same race. That leaves 1,060 traded contracts in 503 races, and race-level accuracy uses all of them. The contract-level results (Brier, calibration, H2, H3) also drop contracts with no trade in the 24 hours before T-0, which leaves 810.
 - **Price.** Last trade at or before each snapshot, from Polymarket's trade records, with a trade on the NO token converted to 1 minus its price. Snapshots: T-0 = 2026-11-03 18:00 ET, and 1, 7 and 30 days before.
 - **Groups.** A race is safe when its favorite is priced at 0.90 or higher, and contested when the favorite is below 0.85.
 - **Outcomes.** Each contract's settlement (exactly 0 or 1). It matched the on-chain payout for all 1,060 traded contracts. In a random sample of 20 races (seed 20261104), every settlement matched AP-attributed reporting ([`results/groundtruth_check.csv`](results/groundtruth_check.csv)).
@@ -39,7 +39,7 @@ A coin flip scores 0.25 on Brier.
 
 **H1, the headline is mostly safe seats: supported.** 79.7% of races were safe at T-0. Accuracy in contested races was 24.4 points below overall accuracy (95% bootstrap interval 15.9 to 33.5 points below).
 
-**H2, calibration in contested races: inconclusive (low power).** Contested contracts averaged a price of 0.487 and won 48.7% of the time. The Spiegelhalter test finds no significant miscalibration (z = -1.44, p = 0.15). But with 154 contracts, the smallest overconfidence the test detects with 80% power is 0.11, which is above the pre-registered bar of 0.10. So the test cannot rule out a miscalibration of about that size.
+**H2, calibration in contested races: inconclusive (low power).** Contested contracts averaged a price of 0.487 and won 48.7% of the time. That match is close to automatic, not evidence: each race's prices sum to about one and exactly one contract wins. The Spiegelhalter test finds no significant miscalibration (z = -1.44, p = 0.15). But with 154 contracts, the smallest overconfidence the test detects with 80% power is 0.11, which is above the pre-registered bar of 0.10. So the test cannot rule out a miscalibration of about that size.
 
 ![Reliability diagram at T-0](results/figures/b-reliability-t0.png)
 
@@ -61,7 +61,7 @@ A coin flip scores 0.25 on Brier.
 - **Exchange coverage.** Polymarket international only. Polymarket US is not covered.
 - **Ties.** The Iowa Senate race had both contracts at exactly 0.50 at T-0 and is left out of race-level accuracy, as pre-registered.
 - **Price series.** Polymarket's price-history endpoint has no documented definition. Its range and point-in-time forms disagree by up to 0.04 on the same 5-minute bucket. It is used only for the secondary check and the price paths, never for a verdict.
-- **Independence.** Contracts in the same race are not independent (their prices roughly sum to one), and the tests treat them as if they were.
+- **Independence.** Contracts in the same race are not independent (their prices roughly sum to one), and the tests treat them as if they were. In a two-way race both contracts add the same term to the Spiegelhalter statistic, so the H2 test overstates the evidence and its MDE is too small. Both errors push toward a significant result or a "supported" verdict; neither happened, so the H2 verdict would not change. The two contracts of a race can also fall in different H3 terciles, so the H3 interval is somewhat too narrow. Races in the same election are correlated too, through the national environment.
 
 ## Reproduce
 
@@ -71,14 +71,18 @@ Python 3.12 and [uv](https://docs.astral.sh/uv/).
 uv sync
 make all      # data, build, analyze, figures, site-data, test
 make test     # the test suite alone
+make summary  # SUMMARY.pdf (needs Google Chrome)
 ```
 
-Raw API responses are not in this repo (Polymarket's terms; see `data/raw/`, which is gitignored). [`data/manifest/polymarket.jsonl`](data/manifest/polymarket.jsonl) lists every request, with URL, parameters, fetch time and the SHA-256 of the response. `make data` is resume-safe and re-fetches what is missing. Polymarket keeps 5-minute price history for about 60 days, so a fresh pull after early December 2026 will not recover the 5-minute series around T-30. The trade records behind every verdict are kept much longer.
+`make site-data` also copies the site bundle to `$SITE_DATA_DIR`, which defaults to `~/iliaduda-site/public/data` (the author's site repo). Set `SITE_DATA_DIR` to another folder when you run it yourself.
+
+Raw API responses are not in this repo (Polymarket's terms; see `data/raw/`, which is gitignored). [`data/manifest/polymarket.jsonl`](data/manifest/polymarket.jsonl) lists every request, with URL, parameters, fetch time and the SHA-256 of the response. `make data` is resume-safe and re-fetches what is missing. On a fresh clone it fetches the market listing as it is today, which may differ from the frozen one; the tests fail if `data/universe/chosen_events.json` no longer matches the tag. Polymarket keeps 5-minute price history for about 60 days, so a fresh pull after early December 2026 will not recover the 5-minute series around T-30. The trade records behind every verdict are kept much longer.
 
 Tests: the site bundle's numbers trace to `summary.json`; the site-data step refuses synthetic or fixture input; settlements are exactly 0 or 1; no price uses information after its snapshot; the bundle validates against [`SCHEMA.md`](SCHEMA.md).
 
 ## Files
 
+- [`SUMMARY.pdf`](SUMMARY.pdf): a one-page plain-English summary
 - [`PREREGISTRATION.md`](PREREGISTRATION.md), [`DEVIATIONS.md`](DEVIATIONS.md), [`DECISIONS.md`](DECISIONS.md)
 - [`results/summary.json`](results/summary.json): every number in this README and on the site
 - [`results/exclusions.csv`](results/exclusions.csv) and [`results/exclusions_counts.csv`](results/exclusions_counts.csv)
