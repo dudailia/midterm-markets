@@ -8,9 +8,9 @@ Nothing here is investment advice. Nobody traded on this. The study is about mar
 
 ## Why the headline number misleads
 
-After election night, the venues and the press reported that market favorites won about 98% of settled races. Polymarket's own figure was 419 of 426 settled markets.
+After election night, the venues and the press reported that market favorites won about 98% of settled races. Polymarket's own claim was that its favorites were right in 419 of 426 settled markets.
 
-On Polymarket's Senate, House and governor race-winner markets, priced at the last trade before the first polls closed (2026-11-03 18:00 ET), the favorite won 477 of 502 races: **95.0%** (95% interval 92.8% to 96.6%). The set of markets and the snapshot differ from the press figures, so the two numbers are not directly comparable.
+On Polymarket's Senate, House and governor race-winner markets, priced at the last trade before the first polls closed (2026-11-03 18:00 ET), the favorite won 477 of 502 races: **95.0%** (95% interval 92.8% to 96.6%). The 503rd race, Iowa Senate, was an exact tie at 0.50 and has no favorite. The set of markets and the snapshot differ from the press figures, so the two numbers are not directly comparable.
 
 Most of those races were never close. 400 of the 502 (79.7%) had a favorite priced at 0.90 or higher, and the favorite won 399 of them. In the 75 races where the favorite was priced below 0.85, the favorite won 53: **70.7%** (59.6% to 79.8%).
 
@@ -37,7 +37,7 @@ All numbers are at T-0 and come from [`results/summary.json`](results/summary.js
 
 A coin flip scores 0.25 on Brier.
 
-**H1, the headline is mostly safe seats: supported.** 79.7% of races were safe at T-0. Accuracy in contested races was 24.4 points below overall accuracy (95% bootstrap interval 15.9 to 33.5 points below).
+**H1, the headline is mostly safe seats: supported.** 79.7% of races were safe at T-0. Accuracy in contested races was 24.4 points below overall accuracy (95% bootstrap interval 15.9 to 33.5 points below). This is partly true by construction: a favorite priced below 0.85 should lose more often than one priced at 0.95. H1 is about what the headline number is made of. Whether the prices were right where races were close is H2.
 
 **H2, calibration in contested races: inconclusive (low power).** Contested contracts averaged a price of 0.487 and won 48.7% of the time. That match is close to automatic, not evidence: each race's prices sum to about one and exactly one contract wins. The Spiegelhalter test finds no significant miscalibration (z = -1.44, p = 0.15). But with 154 contracts, the smallest overconfidence the test detects with 80% power is 0.11, which is above the pre-registered bar of 0.10. So the test cannot rule out a miscalibration of about that size.
 
